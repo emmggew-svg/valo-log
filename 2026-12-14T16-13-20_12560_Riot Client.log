@@ -1,0 +1,1136 @@
+000000.000| ALWAYS| Logging started at 2026-12-14T16:13:20.559
+000000.001| ALWAYS| Application Version: 144.0.3.5424
+000000.165|   OKAY| Sentry Enabled
+000000.166|   OKAY| Set default locale to en_US. Current locale is tr_TR.
+000000.167|  ERROR| datastore: Failed to load user settings file: "C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Config/RiotClientSettings.yaml".  Attempting to continue.
+000000.167|   OKAY| datastore: region_alias_fallback source=install_globals outcome=default_region region=NA1
+000000.193|   OKAY| Sending telemetry to schema riotclient__ClientAction__v22 with: {"actionType":"startFoundation","additionalFields":"{\r\n    \"cliArgs\": \"--launch-product=valorant --launch-patchline=live --force-auto-patch --shard=valorant:live:eu --locale=tr_TR --session-id=04b70c66-42fb-d04d-87fe-f53a184aad1f --install-flow --agent-pid=15156 --agent-port=53433 --agent-auth-token=<redacted> --app-root=C:/Riot Games/Riot Client --data-root=C:/ProgramData/Riot Games/Metadata --update-root=C:/ProgramData/Riot Games/Metadata/Riot Client/Update --log-root=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs --user-data-root=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client\"\r\n}","riotclientMetadata":{"appName":"Riot Client","machineId":"QX2PZgtdNkuucQksjAId2Q==","os":"windows","osVersion":"11 Home Single Language, x64","patchline":"KeystoneFoundationLiveWin","sessionId":"04b70c66-42fb-d04d-87fe-f53a184aad1f","version":"144.0.3.5424"}}
+000000.194| ALWAYS| XBGPServer: Windows 10+ -- Starting XBGP Server
+000000.194|   OKAY| Sending telemetry to schema startRCFull with: {"actionType":"startRCFull","riotclientMetadata":{"appName":"Riot Client","machineId":"QX2PZgtdNkuucQksjAId2Q==","os":"windows","osVersion":"11 Home Single Language, x64","patchline":"KeystoneFoundationLiveWin","sessionId":"04b70c66-42fb-d04d-87fe-f53a184aad1f","version":"144.0.3.5424"}}
+000000.194| ALWAYS| Command Line Arguments (Riot Client App):
+    --launch-product=valorant
+    --launch-patchline=live
+    --force-auto-patch
+    --shard=valorant:live:eu
+    --locale=tr_TR
+    --session-id=04b70c66-42fb-d04d-87fe-f53a184aad1f
+    --install-flow
+    --agent-pid=15156
+    --agent-port=53433
+    --agent-auth-token=<redacted>
+    --app-root=C:/Riot Games/Riot Client
+    --data-root=C:/ProgramData/Riot Games/Metadata
+    --update-root=C:/ProgramData/Riot Games/Metadata/Riot Client/Update
+    --log-root=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs
+    --user-data-root=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client
+000000.194| ALWAYS| App: Running Riot Client version 144.0.3.5424
+000000.194| ALWAYS| App: ================================================
+000000.194| ALWAYS| App:                                                 
+000000.194| ALWAYS| App:                                                 
+000000.194| ALWAYS| App:             We are now in AppFull               
+000000.194| ALWAYS| App:                                                 
+000000.194| ALWAYS| App:                                                 
+000000.194| ALWAYS| App: ================================================
+000000.194| ALWAYS| Command Line Arguments (SDKModule):
+    --launch-product=valorant
+    --launch-patchline=live
+    --force-auto-patch
+    --shard=valorant:live:eu
+    --locale=tr_TR
+    --session-id=04b70c66-42fb-d04d-87fe-f53a184aad1f
+    --install-flow
+    --agent-pid=15156
+    --agent-port=53433
+    --agent-auth-token=<redacted>
+    --app-root=C:/Riot Games/Riot Client
+    --data-root=C:/ProgramData/Riot Games/Metadata
+    --update-root=C:/ProgramData/Riot Games/Metadata/Riot Client/Update
+    --log-root=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs
+    --user-data-root=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client
+    --persistence-path=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client
+000000.908|   OKAY| ProcessSingleton: Acquired process singleton
+000000.922|   OKAY| SDK: Setting SDK configuration setting globals.launch-product from command-line argument --launch-product
+000000.922|   OKAY| SDK: Setting SDK configuration setting globals.launch-patchline from command-line argument --launch-patchline
+000000.922|   OKAY| SDK: Setting SDK configuration setting force-auto-patch from command-line argument --force-auto-patch
+000000.922|   OKAY| SDK: Setting SDK configuration setting launcher.shard from command-line argument --shard
+000000.922|   OKAY| SDK: Setting SDK configuration setting globals.locale from command-line argument --locale
+000000.922|   OKAY| SDK: Setting SDK configuration setting globals.session-id from command-line argument --session-id
+000000.922|   OKAY| SDK: Setting SDK configuration setting install-flow from command-line argument --install-flow
+000000.922|   OKAY| SDK: Setting SDK configuration setting agent.pid from command-line argument --agent-pid
+000000.922|   OKAY| SDK: Setting SDK configuration setting agent.port from command-line argument --agent-port
+000000.922|   OKAY| SDK: Setting SDK configuration setting agent.auth-token from command-line argument --agent-auth-token
+000000.922|   OKAY| SDK: Setting SDK configuration setting app.root from command-line argument --app-root
+000000.922|   OKAY| SDK: Setting SDK configuration setting globals.data-root from command-line argument --data-root
+000000.922|   OKAY| SDK: Setting SDK configuration setting globals.update-root from command-line argument --update-root
+000000.922|   OKAY| SDK: Setting SDK configuration setting globals.log.root from command-line argument --log-root
+000000.922|   OKAY| SDK: Setting SDK configuration setting globals.user-data-root from command-line argument --user-data-root
+000000.922|   OKAY| SDK: Setting SDK configuration setting riotgamesapi.persistence-path from command-line argument --persistence-path
+000000.926|   OKAY| SDK: system settings: {
+    "agent": {
+        "auth-token": "aI1TBCywbqvX-4tCMwOgtQ",
+        "pid": "15156",
+        "port": "53433"
+    },
+    "allow_insecure_content": true,
+    "allow_run_in_background": true,
+    "app": {
+        "app_name": "Riot Client",
+        "local_settings_file": "RiotClientSettings.yaml",
+        "log_dir": "Riot Client Logs",
+        "multitenant": true,
+        "project": "Keystone",
+        "respawn": {
+            "command": "RiotClientServices.exe",
+            "display_name": "Riot Client Services"
+        },
+        "root": "C:/Riot Games/Riot Client",
+        "splash": "riot",
+        "version": "144.0.3.5424"
+    },
+    "build": {
+        "patchline": "KeystoneFoundationLiveWin",
+        "patchline-visible-name": ""
+    },
+    "default_electron_product": {
+        "arguments": [
+            "--app-port={remoting-app-port}",
+            "--remoting-auth-token={remoting-auth-token}",
+            "--app-pid={foundation-pid}"
+        ],
+        "executable": "Riot Client.exe",
+        "id": "riot_client",
+        "relative_path": "RiotClientElectron"
+    },
+    "default_product": {
+        "arguments": [
+            "--app-port={remoting-app-port}",
+            "--remoting-auth-token={remoting-auth-token}",
+            "--app-pid={foundation-pid}"
+        ],
+        "executable": "RiotClientUx.exe",
+        "id": "KeystoneClient",
+        "relative_path": "UX"
+    },
+    "default_region": "NA1",
+    "developer": {
+        "product": "riot_client"
+    },
+    "enable_bug_reporter": true,
+    "enable_compatibility_mode_recovery": true,
+    "enable_crashpad": true,
+    "enable_direct_launch": true,
+    "enable_eula": true,
+    "enable_patching": true,
+    "enable_player_feedback_tool": true,
+    "enable_rail_integration_v1": false,
+    "enable_rail_integration_v2": false,
+    "enable_rcrpcs_integration": false,
+    "enable_remoting_trace": false,
+    "enable_riot_login": false,
+    "enable_self_update": true,
+    "enable_system_tray": true,
+    "enable_telemetry": true,
+    "enable_tssapi_integration": false,
+    "environment": {
+        "tags": [
+            "live"
+        ]
+    },
+    "expected_partner_launcher_arg": "",
+    "force-auto-patch": true,
+    "globals": {
+        "data-root": "C:/ProgramData/Riot Games/Metadata",
+        "launch-patchline": "live",
+        "launch-product": "valorant",
+        "locale": "tr_TR",
+        "log": {
+            "root": "C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs"
+        },
+        "login": {
+            "ext_str": null,
+            "gameSignature": null,
+            "sessionKey": null,
+            "userId": null
+        },
+        "session-id": "04b70c66-42fb-d04d-87fe-f53a184aad1f",
+        "update-root": "C:/ProgramData/Riot Games/Metadata/Riot Client/Update",
+        "user-data-root": "C:/Users/emmgg/AppData/Local/Riot Games/Riot Client"
+    },
+    "insecure_tls_versions": true,
+    "install-flow": true,
+    "launch_ux": false,
+    "launcher": {
+        "shard": "valorant:live:eu"
+    },
+    "league_required_country": {
+        "default": [
+            "BR1",
+            "EUN1",
+            "EUW1",
+            "JP1",
+            "LA1",
+            "LA2",
+            "ME1",
+            "NA1",
+            "OC1",
+            "RU",
+            "SG2",
+            "TR1"
+        ],
+        "hkg": [
+            "TW2"
+        ],
+        "kor": [
+            "KR"
+        ],
+        "mac": [
+            "TW2"
+        ],
+        "twn": [
+            "TW2"
+        ],
+        "vnm": [
+            "VN2"
+        ]
+    },
+    "player-session-lifecycle": {
+        "hcaptcha_bypass_token": null
+    },
+    "product_id": "riot_client",
+    "publisher": "riot",
+    "region_aliases": {
+        "BR": "BR1",
+        "EUNE": "EUN1",
+        "EUW": "EUW1",
+        "JP": "JP1",
+        "NA": "NA1",
+        "PBE": "PBE1",
+        "TR": "TR1"
+    },
+    "region_data": {
+        "BR1": {
+            "available_locales": [
+000000.941| ALWAYS| SDK: Host application is configured with Name: 'Riot Client', Patchline: 'KeystoneFoundationLiveWin', Version: '144.0.3.5424'
+000000.943| ALWAYS| SDK: App: AppMobile running 'Riot Client' with SDK version 26.11.1.f008a122a4decaa1aba6417147571760ae10e5c4 (PUBLIC)
+000000.945|   OKAY| SDK: plugin-manager: Skipping test-only plugin rcp-be-integration-test (no allowlist specified)
+000000.948| ALWAYS| SDK: Running SDK version 26.11.1.f008a122a4decaa1aba6417147571760ae10e5c4
+000000.961| ALWAYS| SDK: PluginHttpCacheProvider: HTTP Cache Persistence Path: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client
+000000.961| ALWAYS| SDK: PluginHttpCacheProvider: HTTP Cache Disabled
+000000.962| ALWAYS| SDK: PluginHttpCacheProvider: HTTP Cache Duration: 15552000000
+000000.962|   OKAY| SDK: telemetry: Initial TelemetryModule configuration:
+    RFC190 scope: 'globalriot.pdx2.rnet-live.riotclient.foundation'
+    Collector URI: 'https://data.riotgames.com'
+    Will send to OpenTelemetry: Nothing
+    Tencent bk_token: absent
+    Sampling Dice Roll: '360222'
+000000.963| ALWAYS| SDK: Telemetry identifiers:
+    appName: Riot Client
+    patchline: KeystoneFoundationLiveWin
+    machineId: QX2PZgtdNkuucQksjAId2Q==
+    sessionId: 04b70c66-42fb-d04d-87fe-f53a184aad1f
+    parentSessionId: c24b25bc-c85e-e243-b9c3-01db2c422bf6
+    instanceId: 48367570-b2d0-b448-a8ea-767b439d015f
+    processId: 059b3803-d9e0-5949-95b3-19ba25f96399
+000000.963| ALWAYS| SDK: App: AppScheduler: AppScheduler starting with 4 dispatchers and 6 maximum burst
+000000.963|   OKAY| SDK: system-info: OS is 'Windows 10 Home Single Language, x64'
+000000.963|   OKAY| SDK: system-info: CPU is 0 MHz with 8 cores; 8192 MB of memory
+000000.963|   OKAY| SDK: telemetry: Analytics Platform configured for https://data.riotgames.com
+000000.963|   OKAY| SDK: telemetry: OTelJsonEventSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000000.963|   OKAY| SDK: telemetry: OTelProtobufEventSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000000.963|   OKAY| SDK: telemetry: OTelJsonLogSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000000.963|   OKAY| SDK: telemetry: OTelProtobufLogSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000000.963|   OKAY| SDK: telemetry: OTelJsonTraceSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000000.963|   OKAY| SDK: telemetry: OTelProtobufTraceSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000000.963|   OKAY| SDK: telemetry: OTelJsonEventSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000000.963|   OKAY| SDK: telemetry: OTelProtobufEventSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000000.964|   OKAY| SDK: telemetry: OTelJsonLogSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000000.964|   OKAY| SDK: telemetry: OTelProtobufLogSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000000.964|   OKAY| SDK: telemetry: OTelJsonTraceSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000000.964|   OKAY| SDK: telemetry: OTelProtobufTraceSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000000.964|   OKAY| SDK: telemetry: Sampling configuration updated:
+    Sampling dice roll: 36.022200%
+    Sampling force override: false (unchanged)
+    Sampling rate: 0.000000% (unchanged)
+    Trace sampling rate: 0.000000% (unchanged)
+    Trace baseline sampling rate: 0.000000% (unchanged)
+000000.975|   OKAY| SDK: localization: Initialized with locale 'tr_TR' ({}), region 'NA1' ({})
+000000.977|   OKAY| SDK: private-settings: Plugin is in local-user mode. Settings will be automatically loaded for the current platform user.
+000000.979|   OKAY| SDK: product-session: Created product session for riot_client on patchline  with version 0
+000000.979|   OKAY| SDK: product-session: Created Product Session for host_app
+000000.984| ALWAYS| SDK: rso-auth: No static RSO config.
+000000.984|   OKAY| SDK: rso-auth: in plugin library function RenderConfig: Configuration not ready: URL missing
+000000.984|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000000.986|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000000.987|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000000.989|   OKAY| SDK: network-connectivity: Missing or invalid heartbeat request timeout config 'riotgamesapi.network_connectivity.heartbeat_v3.request_timeout_seconds'; using default of 10 seconds.
+000000.989|   OKAY| SDK: network-connectivity: Heartbeat is enabled with period 10 seconds to URL "https://ks-foundation.secure.dyn.riotcdn.net/channels/public/x/ping.txt".
+000000.989|   OKAY| SDK: network-connectivity: Initial connectivity: Connected.
+000000.990|   OKAY| SDK: pay-mobile: PayMobileConfiguration not initialized - platform not supported.
+000000.992|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000000.992|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000000.994|   OKAY| SDK: client-config: Configured with app name 'Riot Client', patchline 'KeystoneFoundationLiveWin', version '144.0.3.5424'
+000000.994|   WARN| SDK: client-config: Ignoring non-integer persisted client-config dice roll
+000001.002|   OKAY| SDK: telemetry: OTelJsonEventSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000001.002|   OKAY| SDK: telemetry: OTelProtobufEventSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000001.002|   OKAY| SDK: telemetry: OTelJsonLogSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000001.002|   OKAY| SDK: telemetry: OTelProtobufLogSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000001.002|   OKAY| SDK: telemetry: OTelJsonTraceSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000001.002|   OKAY| SDK: telemetry: OTelProtobufTraceSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000001.002|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace '' has key 12426b39-ed69-8b4b-a66a-3c4b3d408883
+000001.002|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace '' has key dfbf7744-11ea-f54b-8bd1-ca38b1173c77
+000001.002|   OKAY| SDK: client-config: Expiring public configs in namespace ''
+000001.002|   OKAY| SDK: client-config: Expiring player configs in namespace ''
+000001.002|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace '' has key ef7a1814-292c-1b45-94a6-14ebedd7a2fa
+000001.004|   OKAY| SDK: client-config: Expiring public configs in namespace ''
+000001.004|   OKAY| SDK: client-config: Expiring player configs in namespace ''
+000001.004|   OKAY| SDK: client-config: Received notification for changes to all public and all player namespaces. Dispatching 2 async update requests.
+000001.004|   OKAY| SDK: client-config: Request is about to take flight
+000001.004|   OKAY| SDK: client-config: HTTP retry options for client-conifg not found in Client Config.
+000001.005|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags' has key 4da5872f-d275-3648-93d4-d84bd23c86af
+000001.005|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags' has key 5151947d-13aa-714f-8de9-e1f35f922b2f
+000001.005|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.configured_feature_flags' has key 5045aca3-61b1-464b-9040-ef58f157f227
+000001.005|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.configured_feature_flags' has key 597f26bd-5726-3740-ba8d-0cf8f412eb76
+000001.006|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.cohorts' has key 73ba185c-04fb-6640-9b98-3ef10ba738cb
+000001.006|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.cohorts' has key a246f4a0-b7b6-3847-89dc-9008adb237df
+000001.006|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.008|   WARN| SDK: player-preferences: Plugin config not ready: in plugin library function ReadyCheck: Plugin not ready: Subscribe to /player-preferences/v1/ready/ for ready state.
+000001.008|   WARN| SDK: player-preferences: Plugin config not ready: in plugin library function ReadyCheck: Plugin not ready: Subscribe to /player-preferences/v1/ready/ for ready state.
+000001.008|   OKAY| SDK: riot-messaging-service: Initialize Direct Connection
+000001.010|   OKAY| SDK: riot-messaging-service: Regional URL not found
+000001.010|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.010|   OKAY| SDK: client-config: Received request from 'Riot Client' for legacy config status
+000001.011|   OKAY| SDK: significant-change: Initialized with product_id: riot_client
+000001.011|   OKAY| SDK: significant-change: Region-locale changed from en_US to tr_TR
+000001.011|   WARN| SDK: significant-change: No significant-change config available
+000001.012|   WARN| SDK: player-preferences: Plugin config not ready: in plugin library function ReadyCheck: Plugin not ready: Subscribe to /player-preferences/v1/ready/ for ready state.
+000001.012|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riotgamesapi-release.riot_client.public_rollout' has key 4b33d1e9-2c35-254c-97c1-a7768e02fe85
+000001.012|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riotgamesapi-release.riot_client.public_rollout' has key 30d69ab9-7fcc-224b-bd3a-fe97b130c33a
+000001.012|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riotgamesapi-release.riot_client.player_rollout' has key 51cb1981-8da3-4348-bd34-bee879966af3
+000001.012|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riotgamesapi-release.riot_client.player_rollout' has key f8cda339-eb25-6648-ae4e-745585f8d215
+000001.013|   WARN| SDK: vng: No vng configuration found in config.
+000001.013|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.013|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.017|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.017|   OKAY| SDK: rso-auth: GetHomeBaseCountry: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.026|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.029|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.keypair_player.deferred_report_public_jwk_in_telemetry' has key 929f5124-36ec-bd49-8341-cd0a7995fd94
+000001.029|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.keypair_player.deferred_report_public_jwk_in_telemetry' has key 7832ff33-7a88-3246-8550-949481506b75
+000001.030|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.restriction.product_ids_by_scope' has key 6ae70e2d-4f3d-1843-85d3-ffe654587415
+000001.030|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.restriction.product_ids_by_scope' has key 50063356-ac40-924e-ad6f-d99a7b5631f0
+000001.032|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.032|   OKAY| SDK: rso-auth: GetHomeBaseCountry: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.032|   OKAY| SDK: loyalty-v2: Player config has been deleted.
+000001.032|   OKAY| SDK: loyalty-v2: Loyalty Standalone : Fetching loyalty stadnalone config
+000001.034|   OKAY| SDK: mailbox: Mailbox cache disabled
+000001.034|   OKAY| SDK: mailbox: Per-product mail fetch count set to 100
+000001.034|   OKAY| SDK: mailbox: Mailbox per-product mail reads served from the mailbox service
+000001.034|   OKAY| SDK: mailbox: Mailbox caller mail reads served from the mailbox service
+000001.034|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.035|   OKAY| SDK: mailbox: Received affinity status update: not ready
+000001.038|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.038| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'playerBehaviorToken.enabled' -- waiting for boot to complete before calculating value
+000001.042| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'scd.enabled' -- waiting for boot to complete before calculating value
+000001.044|   OKAY| SDK: aes: Unable to build Playstation provider: This platform is not supported
+000001.044|   OKAY| SDK: aes: Unable to build Xbox provider: This platform is not supported
+000001.046|   OKAY| SDK: client-config: Updated product sessions (1 total)
+000001.049|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.049|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.049|   OKAY| SDK: commerce: Set locale: tr_TR.
+000001.051|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.064|   OKAY| SDK: product-metadata: region-locale updated to (NA1, tr_TR), updating metadata
+000001.064|   OKAY| SDK: product-metadata: UpdateProductMetadata: no login country, skipping update
+000001.064|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.068|   WARN| SDK: riot-status: No configuration value for keystone.riotstatus.mode, defaulting to 'live' mode.
+000001.068|   OKAY| SDK: riot-status: Updated mode to '/'
+000001.068|   WARN| SDK: riot-status: No configuration value for keystone.riotstatus.riotclient_url, defaulting to public Carrier Pigeon URL.
+000001.068|   OKAY| SDK: riot-status: Updated Riot Client URL to 'https://riot-client.secure.dyn.riotcdn.net/channels/public'
+000001.068|   WARN| SDK: riot-status: Received invalid or non-structure product fallback URLs.
+000001.075|   OKAY| SDK: mobile-product-registry: Initialized with build number 0.
+000001.075|   WARN| SDK: mobile-product-registry: Unable to subscribe to Product Metadata resources. Please initialize system settings for product_id ('riot_client') and patchline_id ('')
+000001.080| ALWAYS| SDK: rnet-sanitizer: Initialization complete.
+000001.090|   OKAY| SDK: rso-auth: in plugin library function HandleOpenIdConfigurationGet: OpenId configuration not yet available
+000001.095| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'productIntegrationAppRepairs.enabled' -- waiting for boot to complete before calculating value
+000001.095|   OKAY| SDK: product-integration: AppUpdate: Ready
+000001.095| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'productIntegrationAppUpdates.enabled' -- waiting for boot to complete before calculating value
+000001.103|   OKAY| SDK: anti-addiction: Global version of anti-addiction
+000001.103|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.103|   OKAY| SDK: rso-auth: GetHomeBaseCountry: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.111| ALWAYS| SDK: chat: chat: Initialize() at unix time: 1797254001670
+000001.113|   OKAY| SDK: chat: chat: starting execution context thread!
+000001.113|   OKAY| SDK: rso-auth: in plugin library function HandleAuthorizationGet: RSO auth failed: Unable to find configurations
+000001.113|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.114|   WARN| SDK: player-preferences: Plugin config not ready: in plugin library function ReadyCheck: Plugin not ready: Subscribe to /player-preferences/v1/ready/ for ready state.
+000001.117|   OKAY| SDK: chat: chat: Text chat permission updated to Not Granted. Reason: UNAUTHORIZED
+000001.117|   OKAY| SDK: chat: chat: Text chat send permission updated to Not Granted. Context: Expired
+000001.118|   OKAY| SDK: chat: chat: Friend request permission updated to Not Granted. Reason: UNAUTHORIZED
+000001.118| ALWAYS| SDK: chat: chat: Processing region
+000001.118|   OKAY| SDK: chat: chat: region: NA1
+000001.118| ALWAYS| SDK: chat: chat: Chat platform set to riot.
+000001.118| ALWAYS| SDK: chat: chat: initialization complete.
+000001.119|   WARN| SDK: chat: chat: Validator failed for CONVERSATIONS_LEAVE_FORBIDDEN: not connected to chat, service unavailable
+000001.123|   OKAY| SDK: mailbox: Mailbox API usage enabled
+000001.129|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.129| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'penaltyNotifications.enabled' -- waiting for boot to complete before calculating value
+000001.133|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.133| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'gaWarning.enabled' -- waiting for boot to complete before calculating value
+000001.133| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'gaWarningMailboxIntegration.enabled' -- waiting for boot to complete before calculating value
+000001.137|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.137|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.137|   OKAY| SDK: payments: PaymentsPlugin initialized.
+000001.146|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.146| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'playerReporting.enabled' -- waiting for boot to complete before calculating value
+000001.146|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.146| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'playerReportingPasIntegration.enabled' -- waiting for boot to complete before calculating value
+000001.147| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'playerReportingReporterFeedback.enabled' -- waiting for boot to complete before calculating value
+000001.147| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'playerReportingMailboxIntegration.enabled' -- waiting for boot to complete before calculating value
+000001.154|   OKAY| SDK: gamecenter-account: This API is not available for this platform.
+000001.161|   OKAY| SDK: pay-mobile: Not supported
+000001.162|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.166|   OKAY| SDK: presences: Text chat permission updated to Not Granted. Reason: UNAUTHORIZED
+000001.166| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'app_command.enabled' -- waiting for boot to complete before calculating value
+000001.166|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.183|   OKAY| SDK: platform-ui: Setting locale to tr_TR
+000001.185|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.189|   OKAY| SDK: activity-gateway: Activity Gateway Discord is disabled (i.e., activity_gateway.discord.enabled = 0)
+000001.189|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.189|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.205| ALWAYS| SDK: client-config: Updated public config for Riot Client with 2486 entries
+000001.205|   OKAY| SDK: client-config: Notified config change for namespace 'keystone.client.configured_feature_flags' for Riot Client
+000001.208|   OKAY| SDK: client-config: Notified config change for namespace 'keystone.client.feature_flags' for Riot Client
+000001.208| ALWAYS| SDK: client-feature-flags: Feature flag 'gaWarning.enabled' toggled, now 'false'
+000001.208| ALWAYS| SDK: client-feature-flags: Feature flag 'playerBehaviorToken.enabled' toggled, now 'false'
+000001.208| ALWAYS| SDK: client-feature-flags: Feature flag 'productIntegrationAppRepairs.enabled' toggled, now 'true'
+000001.208| ALWAYS| SDK: client-feature-flags: Feature flag 'productIntegrationAppUpdates.enabled' toggled, now 'true'
+000001.208|   OKAY| SDK: client-config: Notified config change for namespace 'keystone.riotgamesapi-release.riot_client.public_rollout' for Riot Client
+000001.208| ALWAYS| SDK: client-feature-flags: Feature flag 'scd.enabled' toggled, now 'true'
+000001.208| ALWAYS| SDK: client-feature-flags: Feature flag 'penaltyNotifications.enabled' toggled, now 'true'
+000001.208| ALWAYS| SDK: client-feature-flags: Feature flag 'gaWarningMailboxIntegration.enabled' toggled, now 'true'
+000001.208|   WARN| SDK: scd: SCD not enabled.
+000001.209| ALWAYS| SDK: client-feature-flags: Feature flag 'playerReporting.enabled' toggled, now 'false'
+000001.209| ALWAYS| SDK: client-feature-flags: Feature flag 'playerReportingPasIntegration.enabled' toggled, now 'true'
+000001.209| ALWAYS| SDK: client-feature-flags: Feature flag 'playerReportingReporterFeedback.enabled' toggled, now 'true'
+000001.209| ALWAYS| SDK: client-feature-flags: Feature flag 'playerReportingMailboxIntegration.enabled' toggled, now 'true'
+000001.209| ALWAYS| SDK: client-feature-flags: Feature flag 'app_command.enabled' toggled, now 'true'
+000001.210|   OKAY| SDK: voice-chat: Configuring voice chat and initializing the plugin
+000001.210|   OKAY| SDK: voice-chat: Settings Manager initializing
+000001.210|   OKAY| SDK: voice-chat: Managers initialized
+000001.210|   OKAY| SDK: rso-auth: in plugin library function HandleAuthorizationGet: RSO auth failed: Unable to find configurations
+000001.210|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.210|   OKAY| SDK: rso-auth: in plugin library function HandleIdTokenGet: RSO auth failed: Unable to find configurations
+000001.210|   OKAY| SDK: rso-auth: Logout reason not available.
+000001.211| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'voice_chat.use_vts3' -- value 'true'
+000001.211|   OKAY| SDK: voice-chat: Voice chat permission updated to Not Granted. Reason: UNAUTHORIZED
+000001.211|   OKAY| SDK: permissions: Specified permission `crossplatform-interactions` not found. If the Permission ID is valid, then please call corresponding POST endpoint to fetch permissions. This endpoint returns cached permissions ONLY.
+000001.211|   OKAY| SDK: voice-chat: Platform user has been updated to riot
+000001.227|   OKAY| SDK: permissions: Specified permission `crossplatform-interactions` not found. If the Permission ID is valid, then please call corresponding POST endpoint to fetch permissions. This endpoint returns cached permissions ONLY.
+000001.227|   OKAY| SDK: rso-auth: in plugin library function HandleAccessTokenGet: RSO auth failed: Unable to find configurations
+000001.227|   WARN| SDK: player-preferences: Plugin config not ready: in plugin library function ReadyCheck: Plugin not ready: Subscribe to /player-preferences/v1/ready/ for ready state.
+000001.227|   OKAY| SDK: permissions: Specified permission `crossplatform-interactions` not found. If the Permission ID is valid, then please call corresponding POST endpoint to fetch permissions. This endpoint returns cached permissions ONLY.
+000001.265| ALWAYS| SDK: PluginHttpCacheProvider: HTTP Cache Enabled
+000001.266|   OKAY| SDK: chatbox: Suspending chatbox instances due to denied text chat permission.
+000001.266|   OKAY| SDK: voice-chat: Binding a session host_app to product riot_client patchline 
+000001.267|   OKAY| SDK: rso-auth: in plugin library function HandleAuthorizationGet: RSO auth failed: Unable to find configurations
+000001.268| ALWAYS| SDK: PluginHttpCacheProvider: HTTP Cache Duration: 15552000000
+000001.269|   OKAY| SDK: rso-auth: Set client-configured URL to 'https://auth.riotgames.com'
+000001.269| ALWAYS| SDK: rso-auth: Setting RSO config with [url: https://auth.riotgames.com, clientId: riot-client, scopes: openid offline_access lol ban profile email phone account]
+000001.269| ALWAYS| SDK: rso-auth: Fetching rso configuration from https://auth.riotgames.com/.well-known/openid-configuration
+000001.269|   OKAY| SDK: telemetry: OpenTelemetry configuration updated:
+    Logs URI: unchanged
+    Traces URI: changed to 'https://telemetry.sgp.pvp.net/otel/v1/traces'
+    Events URI: changed to 'https://telemetry.sgp.pvp.net/otel/v1/logs'
+    Service Name: unchanged
+    Send Format: changed to '1'
+    Tracing Mode: unchanged 'limited'
+    Protobuf Encoder Buffer Delay: unchanged
+    Protobuf Encoder Buffer Size: unchanged
+    Protobuf Encoder Max Events per Batch: unchanged
+    Protobuf Encoder Workspace Size: unchanged
+000001.269|   OKAY| SDK: telemetry: OTelJsonLogSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000001.269|   OKAY| SDK: telemetry: OTelProtobufLogSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000001.269|   OKAY| SDK: telemetry: OTelJsonLogSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000001.269|   OKAY| SDK: telemetry: OTelProtobufLogSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000001.270|   OKAY| SDK: mobile-push: Received updated service URI https://riot-geo.mps.si.riotgames.com
+000001.270|   OKAY| SDK: network-connectivity: Missing or invalid heartbeat request timeout config 'riotgamesapi.network_connectivity.heartbeat_v3.request_timeout_seconds'; using default of 10 seconds.
+000001.271|   OKAY| SDK: player-affinity: Using Player Affinity Service at https://riot-geo.pas.si.riotgames.com
+000001.272|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAccessTokenGet during operation GetAccessToken: No RSO Access Token exists
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: allow_bad_cert = {"enabled":false}
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: handshake_timeout_ms = 5000
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: heartbeat_interval_seconds = 55
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: host = wss://unconfigured.edge.rms.si.riotgames.com
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: max_reconnect_delay_ms = 300000
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: min_reconnect_delay_ms = 100
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: port = 443
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: protocol_preference = ipv4
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: socket_timeout_ms = 30000
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: time_drift = {"enabled":true}
+000001.272|   OKAY| SDK: riot-messaging-service: Config value received: use_direct_connection = true
+000001.272|   OKAY| SDK: riot-messaging-service: Protocol Preference: 1
+000001.272|   WARN| SDK: player-preferences: in plugin library function ReadyCheck: Unauthorized: Player must be signed in.
+000001.272|   OKAY| SDK: vng: Using VNG Service at https://vn-api.vnggames.app/partner-profile
+000001.272|   OKAY| SDK: vng: Using PAS Service at https://eas-prod.pp.sgp.pvp.net
+000001.272|   OKAY| SDK: vng: Using Action Base Url (desktop web flow) at https://kbtt.vnggames.com/rso-mobile-ui/1.0.4/vng-registration.{language}.html
+000001.272|   OKAY| SDK: vng: VNG Token caching enabled with minimum lifespan 1800s
+000001.272|   OKAY| SDK: vng: VNG Service timeout set to 10s
+000001.272|   OKAY| SDK: vng: VNG Service max number of get profile service request attempts set to 3
+000001.272|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000001.272|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000001.272|   OKAY| SDK: loyalty-v2: Player config has been deleted.
+000001.272|   OKAY| SDK: loyalty-v2: Loyalty Standalone : Fetching loyalty stadnalone config
+000001.272|   OKAY| SDK: loyalty-v2: PcbStatusEndpoint: https://pcb-check-prod.pp.sgp.pvp.net/pcbcheck/v1/pcb-status
+000001.272|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAccessTokenGet during operation GetAccessToken: No RSO Access Token exists
+000001.272|   OKAY| SDK: loyalty-v2: Fetching PC Bang status is only working with ko_KR locale.
+000001.272|   OKAY| SDK: mailbox: Found mailbox service endpoints for cluster names asia, eu, sea, us
+000001.272|   OKAY| SDK: mailbox: Mailbox cache disabled
+000001.272|   OKAY| SDK: mailbox: Per-product mail fetch count set to 100
+000001.272|   OKAY| SDK: mailbox: Mailbox per-product mail reads served from the mailbox service
+000001.272|   OKAY| SDK: mailbox: Mailbox caller mail reads served from the mailbox service
+000001.272|   WARN| SDK: scd: SCD not enabled.
+000001.273|   OKAY| SDK: aes: Using service at https://aes.sgp.pvp.net
+000001.273|   OKAY| SDK: aes: Playstation authz request timeout set to 10s
+000001.273|   OKAY| SDK: aes: Playstation authz request max number of request attempts set to 3
+000001.273|   OKAY| SDK: aes: Playstation authz request minimum retry delay set to 2000ms
+000001.273|   OKAY| SDK: aes: Playstation authz request initial retry delay set to 1000ms
+000001.273|   OKAY| SDK: aes: Playstation authz request max retry delay set to 300000ms
+000001.273|   OKAY| SDK: aes: Playstation authz request minimum resume request interval set to 60 minutes
+000001.273|   OKAY| SDK: aes: Discord authz request timeout set to 10s
+000001.273|   OKAY| SDK: aes: Discord authz request max number of request attempts set to 2
+000001.276|   OKAY| SDK: aes: Discord authz request minimum retry delay set to 2000ms
+000001.276|   OKAY| SDK: aes: Discord authz request initial retry delay set to 1000ms
+000001.277|   OKAY| SDK: aes: Discord authz request max retry delay set to 300000ms
+000001.277|   OKAY| SDK: aes: Xbox authz request timeout set to 10s
+000001.277|   OKAY| SDK: aes: Xbox authz request max number of request attempts set to 3
+000001.277|   OKAY| SDK: aes: Xbox authz request minimum retry delay set to 2000ms
+000001.277|   OKAY| SDK: aes: Xbox authz request initial retry delay set to 1000ms
+000001.277|   OKAY| SDK: aes: Xbox authz request max retry delay set to 300000ms
+000001.277|   OKAY| SDK: aes: Xbox authz request minimum resume request interval set to 60 minutes
+000001.277|   OKAY| SDK: aes: Playstation metadata request timeout set to 10s
+000001.277|   OKAY| SDK: aes: Playstation metadata request max number of request attempts set to 3
+000001.277|   OKAY| SDK: aes: Playstation metadata request minimum retry delay set to 2000ms
+000001.277|   OKAY| SDK: aes: Playstation metadata request initial retry delay set to 1000ms
+000001.277|   OKAY| SDK: aes: Playstation metadata request max retry delay set to 300000ms
+000001.277|   OKAY| SDK: aes: Discord metadata request timeout set to 10s
+000001.277|   OKAY| SDK: aes: Discord metadata request max number of request attempts set to 2
+000001.277|   OKAY| SDK: aes: Discord metadata request minimum retry delay set to 2000ms
+000001.277|   OKAY| SDK: aes: Discord metadata request initial retry delay set to 1000ms
+000001.277|   OKAY| SDK: aes: Discord metadata request max retry delay set to 300000ms
+000001.277|   OKAY| SDK: aes: Playstation enabled: 0
+000001.277|   OKAY| SDK: aes: Xbox enabled: 0
+000001.277|   OKAY| SDK: aes: Discord enabled: 0
+000001.277|   OKAY| SDK: entitlements: Entitlements URL updated to 'https://entitlements.auth.riotgames.com/api/token/v1'
+000001.277|   OKAY| SDK: riot-status: Updated mode to '/'
+000001.277|   OKAY| SDK: riot-status: Updated Riot Client URL to 'https://riot-client.dyn.riotcdn.net/channels/public'
+000001.277|   WARN| SDK: riot-status: Received invalid or non-structure product fallback URLs.
+000001.277|   OKAY| SDK: payments: Using RiotPay PMC
+000001.277|   OKAY| SDK: activity-gateway: Activity Gateway Discord is disabled (i.e., activity_gateway.discord.enabled = 0)
+000001.278| ALWAYS| SDK: rnet-sanitizer: Configure: region=NA1, locale=tr_TR, adhocIncludes.size=1, adhocExcludes.size=1, adhocAllowlist.size=0, allowlistEnabled=true
+000001.279|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riotgamesapi.sampling.force' has key 2c7c3e46-b00e-8749-9004-d14f4c9560ff
+000001.279|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riotgamesapi.sampling.force' has key 0604ba50-df35-994e-accf-897b3ef49abd
+000001.280| ALWAYS| SDK: plugin-manager: All plugins initialized.
+000001.280|   OKAY| SDK: kr-account: Using KR Account Service at https://api.account.leagueoflegends.co.kr
+000001.280|   OKAY| SDK: rso-authenticator: Using Service at https://authenticate.riotgames.com
+000001.281| ALWAYS| SDK: App: Foundation is now running.
+000001.281|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'patcher.patch' has key 59387181-611e-6f42-ad0d-cdd1fadc5fc6
+000001.281|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAccessTokenGet during operation GetAccessToken: No RSO Access Token exists
+000001.282|   OKAY| SDK: player-account: walletLocation missing in the configuration
+000001.282|   OKAY| SDK: player-account: Using Player Account Service at https://eas-prod.pp.sgp.pvp.net
+000001.283|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'patcher.patch' has key 5a7c16b9-711a-a94f-ac80-4882babe1e33
+000001.283|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000001.284|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000001.284|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000001.284|   OKAY| SDK: client-config: Retrieved cached config for 59387181-611e-6f42-ad0d-cdd1fadc5fc6
+000001.284|   OKAY| SDK: product-metadata: UpdateProductMetadata: no login country, skipping update
+000001.285|   OKAY| SDK: info-radiator: No previous Shutdown Data file located. Not emitting Shutdown Data.
+000001.286|   OKAY| SDK: eula: EULA configuration has an update
+000001.286|   OKAY| SDK: player-account: Player Account Service Promotion Block Time set to 14
+000001.286|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.products' has key 961d37d5-f7e9-454a-9fba-f9c964e3f9f7
+000001.286|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.products' has key 9fc4d97d-534f-e744-8a8f-a82b2726f998
+000001.295|   OKAY| SDK: client-config: Retrieved cached config for 961d37d5-f7e9-454a-9fba-f9c964e3f9f7
+000001.345|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAccessTokenGet during operation GetAccessToken: No RSO Access Token exists
+000001.345|   OKAY| SDK: telemetry: Sampling configuration updated:
+    Sampling dice roll: 36.022200%
+    Sampling force override: false (unchanged)
+    Sampling rate: 0.000000% (unchanged)
+    Trace sampling rate: 0.100000% (new)
+    Trace baseline sampling rate: 0.000000% (new)
+000001.345|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000001.345|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000001.345|   OKAY| SDK: rso-auth: No hint currently exists
+000001.345|   OKAY| SDK: social: Cross platform social permission updated to Allowed. Reason: 
+000001.345|   OKAY| SDK: voice-chat: Cross platform voice permission updated to Allowed. Reason: 
+000001.358|   OKAY| SDK: product-metadata: public client-config notified update, updating metadata
+000001.359|   OKAY| SDK: product-metadata: UpdateProductMetadata: no login country, skipping update
+000001.423|   OKAY| SDK: product-metadata: UpdateProductMetadata: no login country, skipping update
+000001.424|   OKAY| SDK: product-metadata: UpdateProductMetadata: no login country, skipping update
+000001.425|   OKAY| SDK: telemetry: Sending telemetry to schema riotgamesapi__KeyPairAccountSLI__v3 with: {"additionalFields.spanId":"41e56cb5a97f7d44a41cf131379566e3","additionalFields.traceId":"41e56cb5a97f7d44a41cf131379566e3","durationMs":0,"errorDescription":"in plugin library function OnKeyPairConfigUpdate: Attestation not supported","failureCode":"0","operation":"OnKeyPairConfigUpdate","responseType":"Error","result":"failure"} and additional fields {"attestationState":"InitialCheckAttestationSupportFailed","function":"OnKeyPairConfigUpdate","pluginLibrary.function":"OnKeyPairConfigUpdate","topmostContext":"pluginLibrary"}
+000001.428| ALWAYS| SDK: rso-auth: Received RSO openid-configuration: {"acr_values_supported":["0","urn:riot:bronze","urn:riot:silver","urn:riot:gold","urn:riot:parents"],"authorization_encryption_alg_values_supported":["RSA-OAEP-256","ECDH-ES","ECDH-ES+A128KW","ECDH-ES+A192KW","ECDH-ES+A256KW","dir"],"authorization_encryption_enc_values_supported":["A128CBC-HS256","A192CBC-HS384","A256CBC-HS512","A128GCM","A192GCM","A256GCM"],"authorization_endpoint":"https://auth.riotgames.com/authorize","authorization_response_iss_parameter_supported":true,"authorization_signing_alg_values_supported":["RS256","RS384","RS512","ES256","ES384","ES512"],"backchannel_logout_session_supported":true,"backchannel_logout_supported":true,"check_session_iframe":"https://auth.riotgames.com/check-session-iframe","claim_types_supported":["normal"],"claims_parameter_supported":true,"claims_supported":["sub","iss","auth_time","acr","name"],"code_challenge_methods_supported":["plain","S256"],"display_values_supported":["page","touch"],"dpop_signing_alg_values_supported":["ES256K","PS384","ES384","RS384","ES256","RS256","ES512","PS256","PS512","RS512"],"end_session_endpoint":"https://auth.riotgames.com/logout","frontchannel_logout_session_supported":true,"frontchannel_logout_supported":true,"grant_types_supported":["implicit","authorization_code","refresh_token","password","client_credentials","urn:ietf:params:oauth:grant-type:token-exchange"],"id_token_encryption_alg_values_supported":["RSA-OAEP","RSA-OAEP-256","dir","ECDH-ES","ECDH-ES+A128KW","ECDH-ES+A192KW","ECDH-ES+A256KW"],"id_token_encryption_enc_values_supported":["A128CBC-HS256","A256GCM"],"id_token_signing_alg_values_supported":["RS256","RS384","RS512","ES256","ES384","ES512"],"introspection_endpoint":"https://auth.riotgames.com/token/introspect","issuer":"https://auth.riotgames.com","jwks_uri":"https://auth.riotgames.com/jwks.json","prompt_values_supported":["consent","create","select_account","login","none"],"pushed_authorization_request_endpoint":"https://auth.riotgames.com/par","registration_endpoint":"https://auth.riotgames.com/clients","request_object_encryption_alg_values_supported":["RSA1_5","RSA-OAEP","RSA-OAEP-256","RSA-OAEP-384","RSA-OAEP-512","ECDH-ES","ECDH-ES+A128KW","ECDH-ES+A192KW","ECDH-ES+A256KW","dir"],"request_object_encryption_enc_values_supported":["A128GCM","A192GCM","A256GCM","A128CBC-HS256","A192CBC-HS384","A256CBC-HS512","XC20P"],"request_object_signing_alg_values_supported":["RS256","RS384","RS512","ES256","ES384","ES512"],"request_parameter_supported":true,"request_uri_parameter_supported":true,"request_uri_quota":10,"require_request_uri_registration":true,"response_modes_supported":["query","fragment"],"response_types_supported":["code","token","id_token","id_token token","code id_token","code id_token token"],"revocation_endpoint":"https://auth.riotgames.com/token/revoke","riot_amr_values_supported":["cookie","password","captcha","mfa","game_center","google_auth","facebook","apple","xbox","keypair"],"riot_lol_regions_disabled":[],"riot_lol_regions_supported":["BR1","EUN1","EUW1","JP1","KR","LA1","LA2","NA1","OC1","PBE1","RU","TR1","TW2","SG2","VN2","ME1"],"riot_lol_userinfo_regions_enabled":["PBE1","OC1","JP1","KR","BR1","LA1","LA2","NA1","EUN1","EUW1","RU","TR1","TW2","SG2","VN2","ME1"],"riot_partner_auth_config":{"facebook":{"permissions":["public_profile","email"]},"google_auth":{"clientId":"187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com"}},"riot_recaptcha_public_key":"6LcGEv8SAAAAAPUTwLPaiMfnJNfedmGj4oww8ITT","riot_theme_values_supported":["lol","lor","valorant"],"scopes_supported":["openid","profile","email","lol","summoner"],"subject_types_supported":["public","pairwise"],"supported_permissions":["alias:change","game:play","riot:interact","purchase:currency","purchase:poro","chat:text","chat:voice","friend:add","purchase:personalize","content:personalize","chat:text:send"],"tls_client_certificate_bound_access_tokens":true,"token_endpoint":"https://auth.riotgames.com/token","token_endpoint_auth_methods_supported":["client_secret_basic","client_secret_post"
+000001.429| ALWAYS| SDK: rso-auth: RSO ready state changed to true
+000001.430|   OKAY| SDK: riot-client-auth: Configuring client ID from config (riot-client)
+000001.430|   OKAY| SDK: launch-restriction: Subscribed to user-info for 'riot-client'
+000001.431|   OKAY| SDK: riot-client-auth: Login country is 'nan'.
+000001.431|   OKAY| SDK: rso-authenticator: Using default RSO client-id: riot-client
+000001.431|   OKAY| SDK: rso-authenticator: Fetching available auth methods async from: https://authenticate.riotgames.com/api/v1/configuration/client/riot-client?platform=windows&sdk_version=26.11.1.f008a122a4decaa1aba6417147571760ae10e5c4
+000001.431|   OKAY| SDK: riot-client-auth: Received updated authorization from RSO while unauthorized.
+000001.431|   OKAY| SDK: platform-social: Using default RSO client-id: riot-client
+000001.431|   OKAY| SDK: rso-auth: UserInfo for clientId: riot-client not found in cache. Fetching it from RSO...
+000001.431|   OKAY| SDK: rso-auth: Failed to fetch UserInfo from RSO: error 'fetch_userinfo_from_rso_request_failed': in plugin endpoint function HandleUserInfoPost during operation RequestUserInfo: RequestUserInfo: in plugin library function SetupUserInfoRequest: No authorization currently exists for client: client riot-client
+000001.431|   OKAY| SDK: rso-auth: UserInfo for clientId: riot-client not found in cache. Fetching it from RSO...
+000001.431|   OKAY| SDK: rso-auth: Failed to fetch UserInfo from RSO: error 'fetch_userinfo_from_rso_request_failed': in plugin endpoint function HandleUserInfoPost during operation RequestUserInfo: RequestUserInfo: in plugin library function SetupUserInfoRequest: No authorization currently exists for client: client riot-client
+000001.431|   OKAY| SDK: rso-auth: UserInfo for clientId: riot-client not found in cache. Fetching it from RSO...
+000001.431|   OKAY| SDK: rso-auth: Failed to fetch UserInfo from RSO: error 'fetch_userinfo_from_rso_request_failed': in plugin endpoint function HandleUserInfoPost during operation RequestUserInfo: RequestUserInfo: in plugin library function SetupUserInfoRequest: No authorization currently exists for client: client riot-client
+000001.432|   OKAY| SDK: player-account: Using default RSO client-id: riot-client
+000001.432|   OKAY| SDK: rso-auth: UserInfo for clientId: riot-client not found in cache. Fetching it from RSO...
+000001.432|   OKAY| SDK: rso-auth: Failed to fetch UserInfo from RSO: error 'fetch_userinfo_from_rso_request_failed': in plugin endpoint function HandleUserInfoPost during operation RequestUserInfo: RequestUserInfo: in plugin library function SetupUserInfoRequest: No authorization currently exists for client: client riot-client
+000001.472| ALWAYS| SDK: eula: UpdateAgreement: URI 'https://riot-client.dyn.riotcdn.net/channels/public/tos/56318502f9a59cae27695c9bb67cd4ffac70b49f' version '2024-12-5T12:00:30Z' for agreementID 'rgl_default' locale 'en_GB'
+000001.521| ALWAYS| SDK: eula: UpdatePrivacyPolicy: URI 'https://riot-client.dyn.riotcdn.net/channels/public/tos/a8c688e922873f4edabd534fd80dbb33d7cb33a8' version '2024-06-10T12:00:30Z' for agreementID 'rgl_default' locale 'en_gb'
+000001.523| ALWAYS| SDK: eula: WaitingForAllServiceData: waiting for homebase country
+000001.524|   WARN| SDK: player-preferences: in plugin library function ReadyCheck: Unauthorized: Player must be signed in.
+000001.525|   OKAY| SDK: eula: HandlePlayerPreferencesReady: service is now not ready
+000001.525| ALWAYS| SDK: eula: UpdateAgreement: URI 'https://riot-client.dyn.riotcdn.net/channels/public/tos/56318502f9a59cae27695c9bb67cd4ffac70b49f' version '2024-12-5T12:00:30Z' for agreementID 'rgl_default' locale 'en_GB'
+000001.526|   OKAY| SDK: telemetry: OTelJsonLogSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000001.526|   OKAY| SDK: telemetry: OTelProtobufLogSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000001.537| ALWAYS| SDK: eula: UpdatePrivacyPolicy: URI 'https://riot-client.dyn.riotcdn.net/channels/public/tos/a8c688e922873f4edabd534fd80dbb33d7cb33a8' version '2024-06-10T12:00:30Z' for agreementID 'rgl_default' locale 'en_gb'
+000001.537| ALWAYS| SDK: eula: WaitingForAllServiceData: waiting for homebase country
+000001.593| ALWAYS| SDK: eula: UpdateAgreement: URI 'https://riot-client.dyn.riotcdn.net/channels/public/tos/a99c31ce89f403045b71d7e4f9746606da97b4ec' version '2024-12-5T12:00:30Z' for agreementID 'rgl_default' locale 'tr_TR'
+000001.634| ALWAYS| SDK: eula: UpdatePrivacyPolicy: URI 'https://riot-client.dyn.riotcdn.net/channels/public/tos/d4b7513e8f1b81e90f20c6a0ec68bf08c58a91a5' version '2024-06-10T12:00:30Z' for agreementID 'rgl_default' locale 'tr_tr'
+000001.637| ALWAYS| SDK: eula: WaitingForAllServiceData: waiting for homebase country
+000001.644|   OKAY| SDK: Setting up Foundation API
+000001.656|   OKAY| plugin-manager: App file system path is: C:\Riot Games\Riot Client\
+000001.656|   OKAY| plugin-manager: Plugins file system path used : Plugins.
+000001.697|   OKAY| telemetry: Analytics Platform configured for https://data.riotgames.com
+000001.697|   OKAY| telemetry: Initializing Open Telemetry
+000001.697|   OKAY| telemetry: Initialize Open Telemetry Logger
+000001.697|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000001.697|   OKAY| system-info: OS is 'Windows 11 Home Single Language, x64'
+000001.697|   OKAY| system-info: CPU is 0 MHz with 8 cores; 8192 MB of memory
+000001.699|   OKAY| native-ux: Set default locale to en_US. Current locale is tr_TR.
+000001.699| ALWAYS| plugin-manager: Mounted all WAD files in 0.002 milliseconds.
+000001.700| ALWAYS| agent: Bootstrapped agent detecting, will attempt to connect
+000001.708|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000001.713|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.publishing_content' has key 396b0fcc-d784-a248-8479-77b210cf466e
+000001.713|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.publishing_content' has key 7eac146f-6935-4f4f-996b-33bc956298f1
+000001.713|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAccessTokenGet during operation GetAccessToken: No RSO Access Token exists
+000001.713|   OKAY| SDK: client-config: Retrieved cached config for 396b0fcc-d784-a248-8479-77b210cf466e
+000001.713|   OKAY| telemetry: Initialize Open Telemetry Logger
+000001.713|   OKAY| publishing-content: Publishing Content Service URL: https://content.publishing.riotgames.com
+000001.714|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000001.718|   OKAY| telemetry: Initialize Open Telemetry Logger
+000001.718| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'xbgp_support.enabled' -- value 'true'
+000001.719|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000001.719|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000001.719|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riot_login.default_trust_level' has key c3b90361-6ef9-6047-b402-1b2ba44982b2
+000001.719|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riot_login.default_trust_level' has key be20d122-25e6-6541-a098-401607743207
+000001.719|   OKAY| SDK: client-config: Retrieved cached config for c3b90361-6ef9-6047-b402-1b2ba44982b2
+000001.723|   OKAY| telemetry: Sending telemetry to schema riotclient__ClientAction__v22 with: {"actionType":"login","loginData":{"authenticationType":"","errorDescription":"","loginSuccessful":true}}
+000001.723|   OKAY| rc-auth: SendLoginTelemetry: isloginSucessful: 1, authenticationType: ,
+000001.723|   OKAY| telemetry: Skipping TimeSampleEvent due to missing install settings
+000001.724|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags.restriction' has key 2ecef5a0-8272-f84a-874d-f6a168bc141e
+000001.724|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags.restriction' has key 5786bac8-3955-f440-bcb5-3ff07fafb48b
+000001.724|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.auth' has key e8b7e3a4-5358-e244-85b6-930e6b80c45f
+000001.724|   OKAY| telemetry: Initialize Open Telemetry Logger
+000001.724|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.auth' has key b5019066-757f-8640-b4d5-07328ddf8336
+000001.724|   OKAY| SDK: client-config: Retrieved cached config for e8b7e3a4-5358-e244-85b6-930e6b80c45f
+000001.724|   OKAY| SDK: client-config: Retrieved cached config for 6ae70e2d-4f3d-1843-85d3-ffe654587415
+000001.724|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000001.729|   OKAY| telemetry: Initialize Open Telemetry Logger
+000001.730|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000001.735|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.self_update' has key a6bc02a5-eee0-964e-8a9f-76f407d11ab2
+000001.735|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.self_update' has key 64ecfd21-f754-8c4a-836a-86df70903837
+000001.735|   OKAY| SDK: client-config: Retrieved cached config for a6bc02a5-eee0-964e-8a9f-76f407d11ab2
+000001.735|   OKAY| telemetry: Initialize Open Telemetry Logger
+000001.735|   OKAY| SDK: client-config: Retrieved cached config for a6bc02a5-eee0-964e-8a9f-76f407d11ab2
+000001.735| ALWAYS| rnet-self-update: Reading ok file at C:/ProgramData/Riot Games/Metadata/Riot Client/Riot Client.ok
+000001.736| ALWAYS| rnet-self-update: Current and expected release are both 99F0FD940E858E43, skipping update
+000001.736|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000001.740|   OKAY| telemetry: Initialize Open Telemetry Logger
+000001.740|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000001.745|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000001.745|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.system_warning.memory_threshold' has key 2289725d-71e5-d840-944b-697525ed1763
+000001.745|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.system_warning.memory_threshold' has key f8d4889a-7d9a-a14b-8eae-b0ee125b2124
+000001.745|   OKAY| SDK: client-config: Retrieved cached config for 2289725d-71e5-d840-944b-697525ed1763
+000001.745|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.system_warning' has key 586c7ceb-efe3-764d-a8f2-961a47bd6a9e
+000001.745|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.system_warning' has key 5ea39116-6486-1b48-b2a8-0cbee33533f3
+000001.746|   OKAY| SDK: client-config: Retrieved cached config for 586c7ceb-efe3-764d-a8f2-961a47bd6a9e
+000001.746| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'system_info_polling.enabled' -- value 'false'
+000001.746|   OKAY| SDK: client-config: Retrieved cached config for 586c7ceb-efe3-764d-a8f2-961a47bd6a9e
+000001.746|   OKAY| telemetry: Initialize Open Telemetry Logger
+000001.746|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000001.751|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags.vanguard_multigame' has key 66b08b5a-cf8a-594f-9ef2-e5dcc9d365b4
+000001.751|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags.vanguard_multigame' has key 90da27e1-493d-ec49-ab80-8ae9123e279d
+000001.752|   OKAY| SDK: client-config: Retrieved cached config for 66b08b5a-cf8a-594f-9ef2-e5dcc9d365b4
+000001.752|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags.onDemandVanguard' has key 422dc726-7d9f-7345-91ca-56121687955e
+000001.752|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags.onDemandVanguard' has key deffe6b1-71fb-064f-8f22-e8eb8cfeb57d
+000001.752|   OKAY| SDK: client-config: Retrieved cached config for 422dc726-7d9f-7345-91ca-56121687955e
+000001.752|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags.resetVgkBootStatus' has key c89516a1-0fdc-7d4f-8854-b69e52f7b4a8
+000001.752|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.feature_flags.resetVgkBootStatus' has key 794ce24f-2a46-444a-9f33-8029888ad21f
+000001.752|   OKAY| SDK: client-config: Retrieved cached config for c89516a1-0fdc-7d4f-8854-b69e52f7b4a8
+000001.752|   OKAY| SDK: client-config: Retrieved cached config for 422dc726-7d9f-7345-91ca-56121687955e
+000001.753|   OKAY| SDK: client-config: Retrieved cached config for c89516a1-0fdc-7d4f-8854-b69e52f7b4a8
+000001.754|   OKAY| vanguard: vgk service registry key not found (status=2), using default search path
+000001.766|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.418|   OKAY| vanguard: Loaded vgrl.dll from default search path
+000002.419|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.420|  ERROR| vanguard: Failed to reset vgk boot status via vgrl.dll, falling back to starting vgc service: Failed opening service vgc
+000002.420|   OKAY| telemetry: Sending telemetry to schema riotclient__Error__v12 with: {"errorCode":"","errorDescription":"vanguard: Failed to reset vgk boot status via vgrl.dll, falling back to starting vgc service: Failed opening service vgc","errorName":"vanguard_reset_boot_status_failed","module":"vanguard","severity":"Error"}
+000002.420|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.421|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'anticheat' has key a820fe36-03ca-bc47-a386-acfc2f79451c
+000002.421|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'anticheat' has key 596dc6a8-0e2a-c141-8402-15e0c70ac240
+000002.421|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.422|   OKAY| SDK: client-config: Retrieved cached config for a820fe36-03ca-bc47-a386-acfc2f79451c
+000002.422|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.423|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.430|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000002.430|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000002.430|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.431|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.440|   OKAY| rnet-product-registry: Clearing relaunch patchlock, if it exists, for valorant.live due to install flow
+000002.440|   OKAY| rnet-product-registry: region-locale updated via riot-client-lifecycle-state (#1) to (NA1, tr_TR), updating patchline states
+000002.442|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.product_registry' has key 1dc6fe8d-cfb5-0c44-a4f9-622b8f755ae3
+000002.442|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.product_registry' has key f5573afe-3259-b74f-836f-240a0c286c97
+000002.442| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'product_registry.third_party_dependencies.enabled' -- value 'true'
+000002.443|   OKAY| SDK: client-config: Retrieved cached config for 1dc6fe8d-cfb5-0c44-a4f9-622b8f755ae3
+000002.443| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'fix_bad_install_locations.enabled' -- value 'true'
+000002.443| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'product_visibility_override_by_country.disabled' -- value 'false'
+000002.443| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'lifecycle.backgroundRunning.enabled' -- value 'true'
+000002.444| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'product_settings.keep_updated.enabled' -- value 'true'
+000002.444| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'launch_on_computer_start.enabled' -- value 'true'
+000002.444| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'use_patch_proxy_v2.enabled' -- value 'true'
+000002.445|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.446|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.external_publisher' has key da5bae97-d488-734b-bf45-06fff095b519
+000002.446|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.external_publisher' has key ad15f082-6d84-d24b-beca-746b6515c19f
+000002.446|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.446|   OKAY| SDK: client-config: Retrieved cached config for da5bae97-d488-734b-bf45-06fff095b519
+000002.457|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.459|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.471|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.telemetry' has key eaa2419b-b893-0345-b482-9cc0f8a2b40d
+000002.471|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.telemetry' has key 9521aec3-3913-dc4f-8569-5e8fa9febc69
+000002.472|   OKAY| SDK: client-config: Retrieved cached config for eaa2419b-b893-0345-b482-9cc0f8a2b40d
+000002.472|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.launch_splash_screen' has key ed431453-2f21-cd48-9e3a-82b9cd678174
+000002.472|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.launch_splash_screen' has key 197b44ec-569a-804a-bbd9-05674000ec93
+000002.473|   OKAY| SDK: client-config: Retrieved cached config for ed431453-2f21-cd48-9e3a-82b9cd678174
+000002.474| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'launcher_server.enabled' -- value 'true'
+000002.474| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'open_telemetry_sender.enabled' -- value 'true'
+000002.475| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'patch_v1_usage_telemetry.enabled' -- value 'false'
+000002.476|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.478|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.764|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.765|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.808|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.809|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.810|   OKAY| telemetry: Initialize Open Telemetry Logger
+000002.811|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000002.930|   OKAY| patch-proxy: OnEnablePatchingFeatureFlagEvent: mEnablePatching: 1
+000002.930|   OKAY| patch-proxy: OnEnablePatchingFeatureFlagEvent: Patching enabled, Starting scheduler
+000002.930|   OKAY| patch-proxy: OnEnablePatchingFeatureFlagEvent: Patching enabled, setting up subscriptions
+000002.932| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'patch_preflight.enabled' -- value 'true'
+000002.933| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'xbgp_com_server.disabled' -- value 'false'
+000002.934|   OKAY| patch-proxy: Received app repair request from lifecycle for .
+000002.934|   OKAY| patch-proxy: region-locale updated via riot-client-lifecycle-state to (NA1, tr_TR), updating product status manager
+000002.962|   OKAY| patch-proxy: RiotClientConfigurationUtil: Player affinity not found in install settings. Skipping shard check.
+000002.965|   OKAY| patch-proxy: RiotClientConfigurationUtil: Player affinity not found in install settings. Skipping shard check.
+000002.967|   OKAY| patch-proxy: RiotClientConfigurationUtil: Player affinity not found in install settings. Skipping shard check.
+000002.967|   OKAY| patch-proxy: RiotClientConfigurationUtil: Player affinity not found in install settings. Skipping shard check.
+000002.967|   OKAY| patch-proxy: RiotClientConfigurationUtil: Player affinity not found in install settings. Skipping shard check.
+000002.967|   OKAY| patch-proxy: RiotClientConfigurationUtil: Player affinity not found in install settings. Skipping shard check.
+000002.967|   OKAY| patch-proxy: RiotClientConfigurationUtil: Player affinity not found in install settings. Skipping shard check.
+000002.967|   OKAY| patch-proxy: RiotClientConfigurationUtil: Player affinity not found in install settings. Skipping shard check.
+000002.968|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: teamfighttactics, patchlineId: pbe, status: NotInstalled, progress: 0
+000002.969|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: bacon, patchlineId: live, status: NotInstalled, progress: 0
+000002.969|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: league_of_legends, patchlineId: live, status: NotInstalled, progress: 0
+000002.969|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: league_of_legends, patchlineId: pbe, status: NotInstalled, progress: 0
+000002.970|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: league_of_legends_game, patchlineId: live, status: NotInstalled, progress: 0
+000002.970|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: league_of_legends_game, patchlineId: pbe, status: NotInstalled, progress: 0
+000002.970|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: lion, patchlineId: live, status: NotInstalled, progress: 0
+000002.970|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: teamfighttactics, patchlineId: live, status: NotInstalled, progress: 0
+000002.971|   OKAY| patch-proxy: HandleProductPatchlineStatusUpdate: productId: valorant, patchlineId: live, status: NotInstalled, progress: 0
+000003.007|   OKAY| patch-proxy: HBC updated via riot-client-lifecycle-state to (), updating product status manager
+000003.024| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'terminateRogueProcess.enabled' -- value 'true'
+000003.024| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'vng_account_required.enabled' -- value 'true'
+000003.025| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'terminate_riot_client_on_product_launch.enabled' -- value 'false'
+000003.025| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'chrome_devtools.enabled' -- value 'false'
+000003.025| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'hardware_acceleration.enabled' -- value 'true'
+000003.026| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'out_of_game_invites.enabled' -- value 'true'
+000003.027| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'disallow_intel_mac_tft.enabled' -- value 'false'
+000003.028|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.product_launcher.paths_to_exe' has key f1c600a0-8ba8-424c-875b-104f459e18b2
+000003.028|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.product_launcher.paths_to_exe' has key b233479e-2cd9-8542-8a53-1bcfa9364e02
+000003.028|   OKAY| SDK: client-config: Retrieved cached config for f1c600a0-8ba8-424c-875b-104f459e18b2
+000003.028| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'vanguardLaunch.disabled' -- value 'false'
+000003.035| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'product_update_scanner.enabled' -- value 'true'
+000003.035|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.background_patching' has key 8453dc92-a1c1-2842-9396-398802b4822f
+000003.035|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.background_patching' has key ddec01c4-04ce-7247-9588-80ff030e591b
+000003.035|   OKAY| SDK: client-config: Retrieved cached config for 8453dc92-a1c1-2842-9396-398802b4822f
+000003.036|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.patch.product_update_scanner' has key 23bc9cd6-37dc-ca44-9753-864c94ab9bbe
+000003.036|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.patch.product_update_scanner' has key 3dbd1e80-9353-804e-998b-b5d1efb5741c
+000003.036|   OKAY| SDK: client-config: Retrieved cached config for 23bc9cd6-37dc-ca44-9753-864c94ab9bbe
+000003.042| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'smarturl_join.enabled' -- value 'true'
+000003.054|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.rso-authenticator' has key 43936983-a04a-304f-b37a-c78c56047b66
+000003.054|  ERROR| external-message-handler: Unsubscribe called with uri='/patch-proxy/v1/patch-states/products/*/patchlines/*', but the URI isn't currently subscribed
+000003.054|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.rso-authenticator' has key 7b11c305-c51a-304a-9948-ad411462138e
+000003.054|   OKAY| SDK: client-config: Retrieved cached config for 43936983-a04a-304f-b37a-c78c56047b66
+000003.061| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'discord_integration.enabled' -- value 'true'
+000003.062|   OKAY| SDK: activity-gateway: on behalf of product 'riot_client' patchline '': Feature is not yet available.
+000003.063|  ERROR| game-activity: Failed to retrieve discord provider config from AES: Error response for GET /aes/v1/config/discord: Provider configurations not available for this provider
+000003.069| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'missingHBCModal.disabled' -- value 'false'
+000003.069|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone' has key f9f357f9-936f-014f-994c-8441c8ccc9fc
+000003.069|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone' has key b28cdaa7-45ec-a045-94ee-08b4abeb4e53
+000003.070| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'vanguard_attestation.enabled' -- value 'false'
+000003.070|   OKAY| riot-client-lifecycle: RiotIdRequired::OnRiotIdRequiredFeatureFlag: feature flag enabled
+000003.071| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'use_tft_game_hub.enabled' -- value 'true'
+000003.071|   OKAY| riot-client-lifecycle: RiotIdRequired::OnAccountAliasUpdated: no data received yet
+000003.071|   OKAY| riot-client-lifecycle: [PatchingResourceProvider::OnSubscribe] Subscribing to Patch Proxy V2 patch states for valorant.live
+000003.071| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'riot_id_required_modal.enabled' -- value 'true'
+000003.071|   OKAY| riot-client-lifecycle: [PatchingResourceProvider::OnPatchingResourceV2] Converted state for valorant.live; combinedPatchState: 5, launchable: 0
+000003.071|   OKAY| riot-client-lifecycle: Patching resource does not require a matching shard. Skipping player affinity sync.
+000003.072|   OKAY| riot-client-lifecycle: It looks like we are installing this product from a product installer; start patching
+000003.072|   OKAY| riot-client-lifecycle: Patchline 'valorant.live' is out of date, and needs patching before launch
+000003.072|   OKAY| riot-client-lifecycle: Patchline 'valorant.live' has a vanguard dependency. But it's dependency status: 2, version: 
+000003.072|   OKAY| SDK: client-config: Retrieved cached config for f9f357f9-936f-014f-994c-8441c8ccc9fc
+000003.072|   OKAY| riot-client-lifecycle: Patching resource does not require a matching shard.
+000003.072|   OKAY| riot-client-lifecycle: It looks like we are installing this product from a product installer; start patching
+000003.072|   OKAY| riot-client-lifecycle: Patchline 'valorant.live' is out of date, and needs patching before launch
+000003.072|   OKAY| riot-client-lifecycle: Patchline 'valorant.live' has a vanguard dependency. But it's dependency status: 2, version: 
+000003.073|   WARN| riot-client-lifecycle:  PermissionsMiddleware::OnPermissionsEnforcementFlag fetch permissions enforcement flag
+000003.074|   WARN| riot-client-lifecycle:  PermissionsMiddleware::OnProductContext fetch product context data
+000003.074|   WARN| riot-client-lifecycle:  PermissionsMiddleware::OnGamePlayPermission fetch game:play permissions data
+000003.074| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider tracking game:play for productId='valorant'
+000003.074| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'permissions_enforcement.enabled' -- value 'true'
+000003.074| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider batch-config returned 1 products=[riot_client] for productId='valorant' productAlreadyConfigured=0 permissionsAlreadyConfigured=0
+000003.074| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider configuring batch-config for productId='valorant' (2 total products, 7 permissions)
+000003.074|   OKAY| SDK: permissions: PermissionsPlugin: Updating batch config. products=2 permissions=7
+000003.075| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider subscribing uri '/permissions/v2/batch-request'
+000003.075|   WARN| riot-client-lifecycle:  PermissionsMiddleware::OnRiotInteractPermission fetch riot:interact permissions data
+000003.075|   OKAY| SDK: permissions: PermissionsPlugin: Publishing UNAUTHORIZED batch permissions snapshot.
+000003.077| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'restart_required.disabled' -- value 'false'
+000003.077| ALWAYS| riot-client-lifecycle: Setting product context to valorant.live, willAutoLaunch=false
+000003.077| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'direct_launch_opt_in.enabled' -- value 'false'
+000003.078| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'system_tray.enabled' -- value 'true'
+000003.080| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'autoLaunch.disabled' -- value 'true'
+000003.084| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'lifecycle.leagueRegionElection.enabled' -- value 'true'
+000003.085| ALWAYS| riot-client-lifecycle: Context #1: Middleware transition (SelfUpdate) -> (LifecycleSync)
+000003.085| ALWAYS| riot-client-lifecycle: Context #1: Middleware transition (LifecycleSync) -> (LeagueRegion)
+000003.085|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAccessTokenGet during operation GetAccessToken: No RSO Access Token exists
+000003.085| ALWAYS| riot-client-lifecycle: Context #1: Middleware transition (LeagueRegion) -> (Login)
+000003.089| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'restart_after_direct_launch.enabled' -- value 'false'
+000003.093|   OKAY| telemetry: Sending telemetry to schema riotclient__InstallFlow__v17 with: {"sessionId":"04b70c66-42fb-d04d-87fe-f53a184aad1f","stage":"clientLaunched"}
+000003.093|   OKAY| telemetry: Sending telemetry to schema riotclient__ClientAction__v22 with: {"actionType":"directLaunch","product":{"patchline":"live","productId":"valorant"}}
+000003.093|   OKAY| riot-client-lifecycle: RiotIdRequired::OnRiotIdRequiredFeatureFlag: feature flag enabled
+000003.093|   OKAY| riot-client-lifecycle: [PatchingResourceProvider::OnPatchProxyV2FeatureFlag] shouldUsePatchProxyV2 unchanged. No work to be done
+000003.093|   WARN| riot-client-lifecycle:  PermissionsMiddleware::OnPermissionsEnforcementFlag fetch permissions enforcement flag
+000003.093| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider received permission update uri='/permissions/v2/batch-request' eventType=1 hasData=1
+000003.093| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider batch payload contains 2 products
+000003.093| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider resolved game:play for productId='valorant' isGranted=0 reason='UNAUTHORIZED' fetchFailed=0
+000003.093|   WARN| riot-client-lifecycle:  PermissionsMiddleware::OnGamePlayPermission fetch game:play permissions data
+000003.093| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider resolved game:play for productId='riot_client' isGranted=0 reason='UNAUTHORIZED' fetchFailed=0
+000003.093| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider received permission update uri='/permissions/v2/batch-request' eventType=0 hasData=1
+000003.093| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider batch payload contains 2 products
+000003.093| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider resolved game:play for productId='valorant' isGranted=0 reason='UNAUTHORIZED' fetchFailed=0
+000003.093| ALWAYS| riot-client-lifecycle: GamePlayPermissionProvider resolved game:play for productId='riot_client' isGranted=0 reason='UNAUTHORIZED' fetchFailed=0
+000003.093| ALWAYS| riot-client-lifecycle: Context #1: Middleware (Login) requested restart with reason (Login state is unknown)
+000003.093| ALWAYS| riot-client-lifecycle: PSLProvider: PSL state changed to PendingInitialization
+000003.098|   OKAY| SDK: telemetry: OTelJsonLogSender: HttpJsonEventSender: Sending persisted telemetry skipped, empty url set.
+000003.098|   OKAY| SDK: telemetry: OTelProtobufLogSender: HttpEventSender: Sending persisted telemetry skipped, empty url.
+000003.099|   OKAY| SDK: telemetry: Sending telemetry to schema riotgamesapi__PlayerSessionLifecycleSLI__v11 with: {"actionRequired":true,"additionalFields.spanId":"643ef1e038248f41a17c9eafcd04175d","additionalFields.traceId":"643ef1e038248f41a17c9eafcd04175d","config":{"additionalPermissions":["content:personalize","purchase:personalize","purchase:currency"],"checkGamePlayPermission":"Disabled","claims":[],"persistLogin":true,"productContext":{"patchlineId":"live","productId":"valorant"},"requireLoginQueue":false,"requireLolRegion":false,"requireRiotID":false,"requireVNG":false,"requiredEntitlements":[],"scopes":["openid","link","ban","lol_region","lol","account"]},"durationMs":0,"loginState":"PendingInitialization","operation":"PostPlayerSessionV1","pslSessionId":"51e4d59c-1049-0341-8126-084e109bfef7","restore":{"persistedDataOutcome":"None","result":"Pending"},"result":"success"} and additional fields {"pslSessionDurationMs":0}
+000003.099|   OKAY| riot-client-lifecycle: OnRegionEligibilityUpdated: received League region eligibility data
+000003.099|   WARN| riot-client-lifecycle:  PermissionsMiddleware::OnRiotInteractPermission fetch riot:interact permissions data
+000003.099|   OKAY| riot-client-lifecycle: Restart after direct launch flag set to 0
+000003.099|   OKAY| riot-client-lifecycle: Background running feature flag set to 1
+000003.099|   OKAY| SDK: rso-auth: UserInfo for clientId: riot-client not found in cache. Fetching it from RSO...
+000003.099|   OKAY| SDK: rso-auth: Failed to fetch UserInfo from RSO: error 'fetch_userinfo_from_rso_request_failed': in plugin endpoint function HandleUserInfoPost during operation RequestUserInfo: RequestUserInfo: in plugin library function SetupUserInfoRequest: No authorization currently exists for client: client riot-client
+000003.099|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.100|   OKAY| SDK: telemetry: Sending telemetry to schema riotgamesapi__PlayerSessionLifecycleStatus__v11 with: {"actionRequired":false,"additionalFields.spanId":"643ef1e038248f41a17c9eafcd04175d","additionalFields.traceId":"643ef1e038248f41a17c9eafcd04175d","config":{"additionalPermissions":["content:personalize","purchase:personalize","purchase:currency"],"checkGamePlayPermission":"Disabled","claims":[],"persistLogin":true,"productContext":{"patchlineId":"live","productId":"valorant"},"requireLoginQueue":false,"requireLolRegion":false,"requireRiotID":false,"requireVNG":false,"requiredEntitlements":[],"scopes":["openid","link","ban","lol_region","lol","account"]},"loginState":"PendingClientId","pslSessionId":"51e4d59c-1049-0341-8126-084e109bfef7","restore":{"persistedDataOutcome":"None","result":"Pending"}} and additional fields {"attestationState":"InitialCheckAttestationSupportFailed","authorizationResponseType":"needs_authentication","forced":false,"keypairSupported":false,"pslSessionDurationMs":0}
+000003.100| ALWAYS| riot-client-lifecycle: Context #1: Middleware (Login) requested restart with reason (Login state is unknown)
+000003.100| ALWAYS| riot-client-lifecycle: PSLProvider: PSL state changed to PendingClientId
+000003.100|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.129|   OKAY| SDK: private-settings: Updated private settings for user localuser with key psl.authorization.riot-client
+000003.130|   OKAY| SDK: telemetry: Sending telemetry to schema riotgamesapi__PlayerSessionLifecycleStatus__v11 with: {"actionRequired":false,"additionalFields.spanId":"643ef1e038248f41a17c9eafcd04175d","additionalFields.traceId":"643ef1e038248f41a17c9eafcd04175d","config":{"additionalPermissions":["content:personalize","purchase:personalize","purchase:currency"],"checkGamePlayPermission":"Disabled","claims":[],"persistLogin":true,"productContext":{"patchlineId":"live","productId":"valorant"},"requireLoginQueue":false,"requireLolRegion":false,"requireRiotID":false,"requireVNG":false,"requiredEntitlements":[],"scopes":["openid","link","ban","lol_region","lol","account"]},"loginState":"PendingPersistenceInitialization","previousLoginState":"PendingClientId","pslSessionId":"51e4d59c-1049-0341-8126-084e109bfef7","restore":{"persistedDataOutcome":"PrivateSettingsMissing","result":"Pending"}} and additional fields {"attestationState":"InitialCheckAttestationSupportFailed","authorizationResponseType":"needs_authentication","forced":false,"keypairSupported":false,"pslSessionDurationMs":30,"pslTimeSinceLastEventMs":29}
+000003.131| ALWAYS| riot-client-lifecycle: Context #1: Middleware (Login) requested restart with reason (Login state is unknown)
+000003.131| ALWAYS| riot-client-lifecycle: PSLProvider: PSL state changed to PendingPersistenceInitialization
+000003.131|   OKAY| SDK: telemetry: Sending telemetry to schema riotgamesapi__PlayerSessionLifecycleStatus__v11 with: {"actionRequired":true,"additionalFields.spanId":"643ef1e038248f41a17c9eafcd04175d","additionalFields.traceId":"643ef1e038248f41a17c9eafcd04175d","config":{"additionalPermissions":["content:personalize","purchase:personalize","purchase:currency"],"checkGamePlayPermission":"Disabled","claims":[],"persistLogin":true,"productContext":{"patchlineId":"live","productId":"valorant"},"requireLoginQueue":false,"requireLolRegion":false,"requireRiotID":false,"requireVNG":false,"requiredEntitlements":[],"scopes":["openid","link","ban","lol_region","lol","account"]},"loginState":"PendingLoginStrategy","previousLoginState":"PendingPersistenceInitialization","pslSessionId":"51e4d59c-1049-0341-8126-084e109bfef7","restore":{"persistedDataOutcome":"PrivateSettingsMissing","result":"Pending"}} and additional fields {"attestationState":"InitialCheckAttestationSupportFailed","authorizationResponseType":"needs_authentication","forced":true,"isFirstVisitToState":true,"keypairSupported":false,"pslSessionDurationMs":31,"pslTimeSinceLastEventMs":0}
+000003.131|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.132|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.133|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.133| ALWAYS| riot-client-lifecycle: Context #1: Middleware (Login) requested restart with reason (Not logged in)
+000003.133|   OKAY| riot-client-lifecycle: Attempting to launch default product with reason (Player needs to login)
+000003.133|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.138| ALWAYS| plugin-manager: All plugins initialized.
+000003.138| ALWAYS| agent: ConnectAgent
+000003.138| ALWAYS| agent: Connecting to https://127.0.0.1:53433
+000003.138|   OKAY| RemotingServer: listening on port 53454
+000003.139|   OKAY| SDK: player-affinity: Local cache miss: product 'valorant' not cached for Player Affinity Service: Config not found
+000003.143| ALWAYS| agent: Connection succeeded!
+000003.143| ALWAYS| agent: Connection is valid!
+000003.191| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'app_command_upgrade.enabled' -- value 'true'
+000003.212|   OKAY| SDK: product-metadata: Player affinity token updated product valorant: updating patchline configurations
+000003.212|   OKAY| SDK: product-metadata: UpdateProductMetadata: no login country, skipping update
+000003.212| ALWAYS| App: Foundation is now running.
+000003.213|   OKAY| patch-proxy: player-affinity updated via riot-client-lifecycle-state for valorant, updating product status manager
+000003.215|   OKAY| telemetry: Sending telemetry to schema riotclient__ClientAction__v22 with: {"actionType":"initializeComplete","product":{"productId":"valorant"}}
+000003.215|   OKAY| App: Resuming Event Bus Processing
+000003.215| ALWAYS| App: Start of MainLoop.
+000003.299|   OKAY| riot-client-app-command: Successfully upgraded URI handler!
+000003.300|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.301|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.301|   OKAY| system-tray: Set default locale to en_US. Current locale is tr_TR.
+000003.303|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000003.303|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000003.322|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.323|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.324|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.325|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.325|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.326|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.326| ALWAYS| agent: Connection to existing agent established!
+000003.326|   OKAY| rnet-product-registry: Agent session initiated, checking for shortcuts to repair and upgrade
+000003.327|   OKAY| rnet-product-registry: SaveSessionTimestamp: missing productId or patchlineId
+000003.327|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.327|   OKAY| rnet-product-registry: Agent session initiated, checking for shortcuts to repair and upgrade
+000003.327|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.328|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.329|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.329|   OKAY| SDK: client-config: Retrieved cached config for 59387181-611e-6f42-ad0d-cdd1fadc5fc6
+000003.330|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.330|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.333|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.333|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.334|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.335|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.335|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.336|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.336|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.337|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.338|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.338|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.339|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.340|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.341|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.342|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.343|   OKAY| telemetry: Initialize Open Telemetry Logger
+000003.343|   OKAY| telemetry: Open Telemetry Logger provider set successfully.
+000003.344|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000003.344|   WARN| product-launcher: Failed to get rso-auth: Error response for GET /rso-auth/v1/authorization: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000003.722|   OKAY| XBGPServer: COM start
+000003.773|   OKAY| Sending telemetry to schema riotclient__COMServer__v5 with: {"actionType":"StartCOMServer","riotclientMetadata":{"appName":"Riot Client","machineId":"QX2PZgtdNkuucQksjAId2Q==","os":"windows","osVersion":"11 Home Single Language, x64","patchline":"KeystoneFoundationLiveWin","sessionId":"04b70c66-42fb-d04d-87fe-f53a184aad1f","version":"144.0.3.5424"}}
+000003.838|   OKAY| XBGPServer: RunXBGPCatalogExtension
+000003.890|   OKAY| XBGPServer: InitializeComSecurity
+000003.920|   OKAY| SDK: voice-chat: Binding a session EADxkR-kLntqBWpvCpBKKg to product riot_client patchline 
+000003.921|   OKAY| SDK: product-session: Created product session for riot_client on patchline  with version 
+000003.921|   OKAY| SDK: client-config: Updated product sessions (2 total)
+000003.921|   OKAY| telemetry: Sending telemetry to schema riotclient__ClientAction__v22 with: {"actionType":"productSessionStart","product":{"installId":"riot_client.","patchline":"","productId":"riot_client","version":""},"productSessionStartData":{"sessionHash":2641799964}}
+000003.923| ALWAYS| riot-client-lifecycle: Context #1: Middleware (LeagueRegion) requested restart with reason (Not logged in)
+000003.923| ALWAYS| riot-client-lifecycle: Context #1: Middleware transition (LeagueRegion) -> (Login)
+000003.923|   OKAY| riot-client-lifecycle: Attempting to launch default product with reason (Player needs to login)
+000003.924| ALWAYS| riot-client-lifecycle: PSLProvider: PSL state changed to PendingLoginStrategy
+000003.924|   OKAY| riot-client-lifecycle: [PlayerAffinityProvider] Received the following affinity live: eu
+000003.924|   OKAY| riot-client-lifecycle: Patching resource does not require a matching shard.
+000003.924|   OKAY| riot-client-lifecycle: Attempting to launch default product with reason (Product is not up to date)
+000004.872|   OKAY| telemetry: Skipping TimeSampleEvent due to missing install settings
+000005.213|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.firebase' has key 7f22e14a-d3f2-6349-8911-7455b9816df6
+000005.213|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.firebase' has key 7bf01503-36cd-ea42-bef4-acc559465937
+000005.223|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000005.226|   OKAY| SDK: client-config: Retrieved cached config for 7f22e14a-d3f2-6349-8911-7455b9816df6
+000005.236| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'self_presence.enabled' -- value 'false'
+000005.262| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'self_presence.fast_inactivity' -- value 'false'
+000005.287| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'youtube_embed_referer.enabled' -- value 'true'
+000005.304|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.link_tagging' has key f8787e36-41d4-b645-a6fb-e8b4dabd8b60
+000005.304|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.link_tagging' has key 9ae2a42a-581f-d847-a764-3b1bbee48b26
+000005.318|   OKAY| SDK: client-config: Retrieved cached config for f8787e36-41d4-b645-a6fb-e8b4dabd8b60
+000006.467|   WARN| SDK: product-metadata: Did not receive login country within 5 seconds. Using "nan" to prevent timeouts.
+000006.471|   OKAY| SDK: player-affinity: Local cache miss: product 'bacon' not cached for Player Affinity Service: Config not found
+000006.471|   WARN| SDK: product-metadata: Failed to fetch cached player-affinity; patchline bacon.live may be misconfigured: Error response for GET /player-affinity/product/v2/cached-affinity/bacon: product not found in affinity cache
+000006.471| ALWAYS| SDK: product-metadata: Instead of skipping all configurations for bacon.live, we are assuming the valid_shard of 'live': 'americas' to allow the player to patch *something* before login.
+000006.629|   OKAY| SDK: player-affinity: Local cache miss: product 'lion' not cached for Player Affinity Service: Config not found
+000006.629|   WARN| SDK: product-metadata: Failed to fetch cached player-affinity; patchline lion.live may be misconfigured: Error response for GET /player-affinity/product/v2/cached-affinity/lion: product not found in affinity cache
+000006.630| ALWAYS| SDK: product-metadata: Instead of skipping all configurations for lion.live, we are assuming the valid_shard of 'live': 'am' to allow the player to patch *something* before login.
+000006.724|   OKAY| SDK: product-metadata: UpdateProductMetadata: parsed 11 public products with 16 patchlines
+000006.728|   OKAY| SDK: product-metadata: UpdateProductMetadata: notifying update with 11 products, 16 patchlines, and 0 cookies
+000006.734|   OKAY| rnet-product-registry: BackgroundPatchingState: transition from 'Unknown' to 'Disabled' due to event 'MetadataUpdated'
+000007.193| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'arcane.pcpromolive'
+000007.200| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'bacon.live'
+000007.203| ALWAYS| rnet-product-registry: TransitionToCombinedPatchState: install 'bacon.live' switching states 'Unknown' -> 'NotInstalled' because 'installPathEmpty'
+000007.206| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'league_of_legends.live'
+000007.206| ALWAYS| rnet-product-registry: TransitionToCombinedPatchState: install 'league_of_legends.live' switching states 'Unknown' -> 'NotInstalled' because 'installPathEmpty'
+000007.207|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.208| ALWAYS| rnet-product-registry: TransitionToCombinedPatchState: install 'league_of_legends.live.game_patch' switching states 'Unknown' -> 'NotInstalled' because 'installPathEmpty'
+000007.216|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.217|   OKAY| patch-proxy: OnPatchStatus: Received installId without at least 2 tokens: league_of_legends.live.game_patch
+000007.224|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.225| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'league_of_legends.pbe'
+000007.229| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'league_of_legends_game.live'
+000007.229| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'league_of_legends_game.pbe'
+000007.230| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'league_of_legends_game.pcpromolive'
+000007.235| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'lion.live'
+000007.236| ALWAYS| rnet-product-registry: TransitionToCombinedPatchState: install 'lion.live' switching states 'Unknown' -> 'NotInstalled' because 'installPathEmpty'
+000007.238|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.243| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'lol.live'
+000007.243| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'lol.pbe'
+000007.243| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'riot_client.live'
+000007.245|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.246|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.255|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.272| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'ritoplus.live'
+000007.284|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.284| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'teamfighttactics.live'
+000007.285| ALWAYS| rnet-product-registry: TransitionToCombinedPatchState: install 'teamfighttactics.live' switching states 'Unknown' -> 'NotInstalled' because 'installPathEmpty'
+000007.293|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.297| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'teamfighttactics.pbe'
+000007.301|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.302| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'valorant.live'
+000007.305| ALWAYS| rnet-product-registry: TransitionToCombinedPatchState: install 'valorant.live' switching states 'Unknown' -> 'NotInstalled' because 'installPathEmpty'
+000007.337|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.397|   OKAY| SDK: platform-ui: added riot status 0 updates
+000007.424|   OKAY| SDK: riot-status: Requesting service status information for riot-client (patchline: 'keystonefoundationlive') succeeded
+000007.628| ALWAYS| rnet-product-registry: HandlePatchlineMetadataUpdated: received new patchline 'wildrift.live'
+000007.630|   OKAY| external-message-handler: OnPatchlineChange: Received invalid patchingResource.install.id
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: arcane / pcpromolive = SpecialEvent
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: bacon / live = RiotGame
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: league_of_legends / live = RiotGame
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: league_of_legends / pbe = RiotGame
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: league_of_legends_game / pcpromolive = Hidden
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: lion / live = RiotGame
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: riot_client / live = Hidden
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: ritoplus / live = Hidden
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: teamfighttactics / live = RiotGame
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: teamfighttactics / pbe = RiotGame
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: valorant / live = RiotGame
+000007.634|   OKAY| rnet-product-registry: saving originalClientProductType: wildrift / live = RiotGame
+000007.682|   OKAY| telemetry: Skipping TimeSampleEvent due to missing install settings
+000007.683|   OKAY| telemetry: Skipping TimeSampleEvent due to missing install settings
+000007.683|   OKAY| telemetry: Skipping TimeSampleEvent due to missing install settings
+000007.687| ALWAYS| product-update-scanner: Scanning product statuses with quick validation.
+000007.701|   OKAY| SDK: product-localization: Fetched translations for https://riot-client.secure.dyn.riotcdn.net/channels/public/rccontent/arcane/loc tr_TR
+000007.829|   OKAY| SDK: product-localization: Fetched translations for https://teamfighttactics.secure.dyn.riotcdn.net/channels/public/rccontent/loc tr_TR
+000007.892|   WARN| system-tray: Failed retrieving theme manifest from https://lol.secure.dyn.riotcdn.net/channels/public/rccontent/theme/16.24/NA/manifest.json, switching to default theme manifest
+000008.082|   WARN| riot-client-lifecycle: WaitForClientConfigMiddleWare: skip waiting for client config due to timeout after 5 second
+000008.090| ALWAYS| system-tray: Getting system tray icon for league_of_legends.live from https://lol.secure.dyn.riotcdn.net/channels/public/rccontent/theme/system-tray-icon.png
+000008.126| ALWAYS| system-tray: Getting system tray icon for teamfighttactics.live from https://teamfighttactics.secure.dyn.riotcdn.net/channels/public/rccontent/theme/system-tray-icon.png
+000008.129|   OKAY| SDK: product-localization: Fetched translations for https://lion.secure.dyn.riotcdn.net/channels/public/rccontent/loc tr_TR
+000008.147| ALWAYS| system-tray: Getting system tray icon for bacon.live from https://bacon.secure.dyn.riotcdn.net/channels/public/rccontent/theme/system-tray-icon.png
+000008.157| ALWAYS| system-tray: Getting system tray icon for lion.live from https://lion.secure.dyn.riotcdn.net/channels/public/rccontent/theme/system-tray-icon.png
+000008.164| ALWAYS| system-tray: Getting system tray icon for valorant.live from https://valorant.secure.dyn.riotcdn.net/channels/public/rccontent/theme/03/../system-tray-icon.png
+000008.197|   OKAY| SDK: product-localization: Fetched translations for https://riot-client.secure.dyn.riotcdn.net/channels/public/rccontent/loc tr_TR
+000008.384|   OKAY| SDK: product-localization: Fetched translations for https://lol.secure.dyn.riotcdn.net/channels/public/rccontent/loc tr_TR
+000008.486|   OKAY| SDK: product-localization: Fetched translations for https://bacon.secure.dyn.riotcdn.net/channels/public/rccontent/loc tr_TR
+000008.574|   OKAY| SDK: product-localization: Fetched translations for https://ritoplus.secure.dyn.riotcdn.net/channels/public/rccontent/loc tr_TR
+000008.624|   OKAY| SDK: product-localization: Fetched translations for https://lol.secure.dyn.riotcdn.net/channels/public/rccontent/tft/loc tr_TR
+000008.754|   OKAY| SDK: product-localization: Fetched translations for https://wildrift.secure.dyn.riotcdn.net/channels/public/rccontent/loc tr_TR
+000008.848|   OKAY| SDK: product-localization: Fetched translations for https://valorant.secure.dyn.riotcdn.net/channels/public/rccontent/loc tr_TR
+000010.163|  ERROR| RemotingServer: Failed to read from socket 127.0.0.1:50033, recv() returned: -1, errno: 10053 Failed to get error text
+000010.163|  ERROR| RemotingServer: Closing socket due to previous error.
+000010.163|  ERROR| RemotingServer: Failed to read from socket 127.0.0.1:52066, recv() returned: -1, errno: 10053 Failed to get error text
+000010.163|  ERROR| RemotingServer: Closing socket due to previous error.
+000010.173|  ERROR| RemotingServer: Failed to read from socket 127.0.0.1:63835, recv() returned: -1, errno: 10053 Failed to get error text
+000010.174|  ERROR| RemotingServer: Closing socket due to previous error.
+000010.174|  ERROR| RemotingServer: Failed to read from socket 127.0.0.1:55717, recv() returned: -1, errno: 10053 Failed to get error text
+000010.174|  ERROR| RemotingServer: Closing socket due to previous error.
+000010.193|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000010.195|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.accounts' has key b6f1ebbf-a814-9946-8906-e2afc0c7576b
+000010.195|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.accounts' has key 72e69e3c-99c5-9b4d-85b2-025dab41d766
+000010.208|   OKAY| SDK: client-config: Retrieved cached config for b6f1ebbf-a814-9946-8906-e2afc0c7576b
+000010.493|   OKAY| telemetry: Skipping TimeSampleEvent due to missing install settings
+000010.513|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'patcher' has key 498385cd-3be1-f341-a25a-a4d98a74f739
+000010.514|   OKAY| SDK: client-config: Retrieved cached config for 498385cd-3be1-f341-a25a-a4d98a74f739
+000010.534|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000010.596| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'platform_ui.presenter.enabled' -- value 'false'
+000010.605| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'flaggedNameModal.disabled' -- value 'false'
+000010.606| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'dismissible_name_change_modal.enabled' -- value 'false'
+000010.608| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'whats_new_modal.enabled' -- value 'true'
+000010.609| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'game_hub_blades.enabled' -- value 'true'
+000010.615| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'keystone_login_splash_video.enabled' -- value 'true'
+000010.670| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'audio_media_control.enabled' -- value 'true'
+000010.670|   OKAY| SDK: activity-gateway: on behalf of product 'riot_client' patchline '': Feature is not yet available.
+000010.671|  ERROR| Remoting: HTTP Response 503 to GET '/activity-gateway/v1/activities'
+000010.671|   OKAY| SDK: activity-gateway: on behalf of product 'riot_client' patchline '': Feature is not yet available.
+000010.671| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'side_panel.enabled' -- value 'false'
+000010.671|  ERROR| Remoting: HTTP Response 503 to GET '/activity-gateway/v1/activity-join-intents'
+000010.672| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'social_notifications.enabled' -- value 'false'
+000010.676| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'swr_caching.enabled' -- value 'true'
+000010.678| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'use_fake_invites.enabled' -- value 'false'
+000010.680| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'arcane_theme.enabled' -- value 'false'
+000010.682|   OKAY| SDK: client-config: Retrieved cached config for 396b0fcc-d784-a248-8479-77b210cf466e
+000010.689| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'rich_hovercards.enabled' -- value 'true'
+000010.691| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'rich_hovercards_ui.enabled' -- value 'true'
+000010.693|   OKAY| SDK: client-config: Retrieved cached config for 396b0fcc-d784-a248-8479-77b210cf466e
+000010.694|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAccessTokenGet during operation GetAccessToken: No RSO Access Token exists
+000010.694|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.player-affinity' has key 2736e1d9-5db9-ac4b-aa00-c6985d07345a
+000010.694|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.player-affinity' has key 40dc9e32-e7ab-6949-a0da-56cbe83da9bc
+000010.703|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000010.703|   OKAY| SDK: rso-auth: in plugin endpoint function HandleIdTokenGet during operation GetAuthorization: No RSO Authorization currently exists
+000010.703|   OKAY| SDK: client-config: Retrieved cached config for 2736e1d9-5db9-ac4b-aa00-c6985d07345a
+000010.704|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'player-lifecycle' has key 26565abb-da7d-944f-88eb-01957063e9f8
+000010.704|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'player-lifecycle' has key 1c608f62-b957-354f-aec5-15f5e81358b3
+000010.705|   OKAY| SDK: client-config: Retrieved cached config for 26565abb-da7d-944f-88eb-01957063e9f8
+000010.706|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.statsig.rich_hovercards' has key 26500208-8d03-6548-829b-25bc6280b74e
+000010.706|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.statsig.rich_hovercards' has key d5cdf8b2-b57e-ff43-80a8-8a6a262fd66e
+000010.715|   OKAY| SDK: client-config: Retrieved cached config for 26500208-8d03-6548-829b-25bc6280b74e
+000010.725|   OKAY| SDK: client-config: Retrieved cached config for 26500208-8d03-6548-829b-25bc6280b74e
+000010.726|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.profile' has key 7e6b7624-1812-4546-8acb-39920b08b2bc
+000010.726|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.profile' has key 18a5a42c-b5ad-0e46-a371-99fc39b537f3
+000010.735|   OKAY| SDK: client-config: Retrieved cached config for 7e6b7624-1812-4546-8acb-39920b08b2bc
+000010.746|   OKAY| SDK: client-config: Retrieved cached config for 7e6b7624-1812-4546-8acb-39920b08b2bc
+000010.746|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.statsig' has key 27fe24b2-981e-3743-80bb-c8081b5e25cf
+000010.746|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.statsig' has key f60469ec-a205-b443-bf76-186ca807f01c
+000010.761|   OKAY| SDK: client-config: Retrieved cached config for 27fe24b2-981e-3743-80bb-c8081b5e25cf
+000011.244|   OKAY| telemetry: Sending telemetry to schema riotclient__MultiGameClientPlayerAction__v22 with: {"clientComponent":"loginPage","playerActionName":"routeChange","riotclientMetadata":{"riotclientURL":"/login"},"routing":{"duration":1,"newRoute":"/login","oldRoute":"/index.html"}}
+000011.311|   OKAY| SDK: rso-auth: in plugin endpoint function HandleAuthorizationGet during operation GetAuthorization: No RSO Authorization exists
+000011.381| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'riotStatusTicker.enabled' -- value 'true'
+000011.420|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riotstatus' has key 529a1de4-8b23-f44a-8ce3-1df999c3fff8
+000011.420|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.riotstatus' has key e8e23e11-d8eb-0d4c-adc6-78484ff3a8cd
+000011.431|   OKAY| SDK: client-config: Retrieved cached config for 529a1de4-8b23-f44a-8ce3-1df999c3fff8
+000011.483| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'socialSignOn.enabled' -- value 'true'
+000011.484| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'joinable_friends.enabled' -- value 'true'
+000011.485| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'mfa_notification.enabled' -- value 'true'
+000011.486|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.theme' has key 62b785e8-bbf5-554d-9556-f8962a971543
+000011.486|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.client.theme' has key 6f0a3668-021e-c94c-a6f1-575f59d2b4b9
+000011.487|   OKAY| SDK: social: on behalf of product 'riot_client' patchline '': Not initialized
+000011.488|  ERROR| Remoting: HTTP Response 503 to GET '/social/v1/presences/session'
+000011.496| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'login.disabled' -- value 'false'
+000011.501| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'pending_forget_modal.enabled' -- value 'true'
+000011.505|   OKAY| SDK: client-config: Retrieved cached config for 62b785e8-bbf5-554d-9556-f8962a971543
+000011.508| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'afk_modal_timer.enabled' -- value 'false'
+000011.511| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'platform_ui.signup.enabled' -- value 'false'
+000011.512|  ERROR| Remoting: HTTP Response 409 to GET '/age-restriction/v1/age-restriction/products/valorant'
+000011.517| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'qrcode_auth.enabled' -- value 'true'
+000011.517| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'pcbang_vanguard_restart_bypass.disabled' -- value 'false'
+000011.523|   OKAY| SDK: client-config: Retrieved cached config for da5bae97-d488-734b-bf45-06fff095b519
+000011.534|   OKAY| App: Ux reports successful load.
+000011.536|   OKAY| telemetry: Sending telemetry to schema riotclient__StartupPerf__v8 with: {"connectionType":"wifi","moment":"ui_ready","patchlineId":"live","phases":{"auth_prep":0,"client_config_wait":5013,"electron_main_init":433,"foundation_init":924,"plugin_init":735,"plugin_start":1459,"renderer_bindings":13,"renderer_bootstrap":256,"renderer_mount":900,"vanguard_spawn":573,"window_load":5074},"productId":"valorant","realtimeAvEnabled":true,"totalMs":11554}
+000011.825|   OKAY| SDK: client-config: Retrieved cached config for 12426b39-ed69-8b4b-a66a-3c4b3d408883
+000011.891|   OKAY| SDK: riot-status: Requesting service status information for riot-client (patchline: 'KeystoneFoundationLiveWin') succeeded
+000011.892|   OKAY| SDK: platform-ui: added riot status 0 updates
+000011.926|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000011.926|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000011.926|   OKAY| SDK: riot-status: Requesting service status information for valorant deployment eu (patchline: 'live') succeeded
+000011.959| ALWAYS| SDK: client-feature-flags: Subscribed to feature flag 'qrcode_modal.enabled' -- value 'true'
+000011.986|   OKAY| telemetry: Sending telemetry to schema riotclient__MultiGameClientPlayerAction__v22 with: {"clientComponent":"loginPage","patchlineId":"live","playerActionName":"impression","productDetailsPlayButton":{"buttonState":"Install"},"productId":"valorant","riotclientMetadata":{"riotclientURL":"/login"}}
+000011.989|   OKAY| SDK: vng: Unable to get registration status: Not logged in
+000011.991|  ERROR| Remoting: HTTP Response 400 to GET '/player-account/vng/v1/status/valorant'
+000012.018|   OKAY| SDK: riot-status: Requesting service status information for riot-client (patchline: 'KeystoneFoundationLiveWin') succeeded
+000012.018|   OKAY| SDK: platform-ui: added riot status 0 updates
+000012.092|   OKAY| telemetry: Sending telemetry to schema riotclient__PlayerAction__v11 with: {"playerAction":{"component":"RiotStatusTickerV2","playerActionName":"tickerShown"},"product":{"patchline":"live","productId":"valorant"},"riotclientMetadata":{"riotclientURL":"/login"}}
+000012.171|   OKAY| SDK: client-config: public configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.qr_code_login' has key b8f51067-c566-d64c-995f-f97aa6e77193
+000012.171|   OKAY| SDK: client-config: player configuration for 'Riot Client.KeystoneFoundationLiveWin' in namespace 'keystone.qr_code_login' has key a70d2c11-b657-5248-ba6e-a6ec29d42662
+000012.186|   OKAY| SDK: client-config: Retrieved cached config for b8f51067-c566-d64c-995f-f97aa6e77193
+000012.308|   OKAY| SDK: rso-authenticator: Skipping the session deletion, there is no active session on the service side
+000012.490|   OKAY| SDK: private-settings: Updated private settings for user localuser with key rso-authenticator.tdid
+000012.549|   OKAY| telemetry: Sending telemetry to schema riotclient__IdentityAuth__v5 with: {"eventType":"start","riotclientMetadata":{"riotclientURL":"/login"}}
+000061.284|   OKAY| SDK: telemetry: Sending telemetry to schema riotgamesapi__SessionStart__v4 with: {"additionalFields.spanId":"41e56cb5a97f7d44a41cf131379566e3","additionalFields.traceId":"41e56cb5a97f7d44a41cf131379566e3","authState":"Unauthenticated","eventTrigger":"DelayTimeout"}
+000131.634|   OKAY| SDK: riot-status: Requesting service status information for riot-client (patchline: 'KeystoneFoundationLiveWin') succeeded
+000131.634|   OKAY| SDK: platform-ui: added riot status 0 updates
+000131.692|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000131.692|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000131.692|   OKAY| SDK: riot-status: Requesting service status information for valorant deployment eu (patchline: 'live') succeeded
+000251.655|   OKAY| SDK: riot-status: Requesting service status information for riot-client (patchline: 'KeystoneFoundationLiveWin') succeeded
+000251.655|   OKAY| SDK: platform-ui: added riot status 0 updates
+000251.733|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000251.733|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000251.733|   OKAY| SDK: riot-status: Requesting service status information for valorant deployment eu (patchline: 'live') succeeded
+000307.690| ALWAYS| product-update-scanner: Scanning product statuses with quick validation.
+000371.668|   OKAY| SDK: riot-status: Requesting service status information for riot-client (patchline: 'KeystoneFoundationLiveWin') succeeded
+000371.668|   OKAY| SDK: platform-ui: added riot status 0 updates
+000371.724|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000371.724|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000371.724|   OKAY| SDK: riot-status: Requesting service status information for valorant deployment eu (patchline: 'live') succeeded
+000491.650|   OKAY| SDK: riot-status: Requesting service status information for riot-client (patchline: 'KeystoneFoundationLiveWin') succeeded
+000491.650|   OKAY| SDK: platform-ui: added riot status 0 updates
+000491.728|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000491.728|   WARN| SDK: riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+000491.728|   OKAY| SDK: riot-status: Requesting service status information for valorant deployment eu (patchline: 'live') succeeded

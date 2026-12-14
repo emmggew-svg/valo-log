@@ -1,0 +1,73 @@
+000000.000| ALWAYS| Logging started at 2026-12-11T12:06:26.405
+000000.006| ALWAYS| App Root: C:/Riot Games/Riot Client
+000000.007| ALWAYS| Command line arguments:
+    --uninstall-product=valorant
+    --uninstall-patchline=live
+000000.014|   OKAY| Initializing Open Telemetry
+000000.014|   OKAY| Initialize Open Telemetry Logger
+000000.014|   OKAY| Open Telemetry Logger provider set successfully.
+000000.014|   OKAY| Will drop all AP events with ID: riotclient__PlatformUIStatusEvent__v1
+000000.014|   OKAY| Will drop all AP events with ID: riotclient__PluginStats__v7
+000000.014|   OKAY| Will drop all AP events with ID: riotclient__TimeSample__v4
+000000.014|   OKAY| Will drop all AP events with ID: rpg__ServiceAvailability__v2
+000000.014|   OKAY| Will drop all AP events with ID: rpg__ServiceLatency__v2
+000000.014|   OKAY| Will drop all AP events with ID: schemaless__ExternalWebRequest__v1
+000000.014|   OKAY| Will drop all opentelemetry events with ID: riotclient__TimeSample__v4
+000000.015| ALWAYS| Launcher Build CL:5380
+000000.015|   OKAY| Launcher enabled with the following metadata:
+000000.015|   OKAY|   appName:   Riot Client Launcher
+000000.015|   OKAY|   version:   144.0.1.5380
+000000.015|   OKAY|   machineId: CZL9n68sbkW1Yz2zDw1lkg==
+000000.015|   OKAY|   os:        windows
+000000.015|   OKAY|   osVersion: 11 Home Single Language, x64
+000000.015|   OKAY|   sessionId: 5996872a-f5b8-fd47-ac97-6bef7c7f4e27
+000000.015|   OKAY| Skipping shortcut creation.
+000000.017|   OKAY| Set default locale to en_US. Current locale is tr_TR.
+000000.675| ALWAYS| SplashScreen: OnInitialize
+000000.676| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000000.676| ALWAYS| NativeScreenManager: Keeping window hidden.
+000000.676| ALWAYS| NativeScreenManager: Centering screen on monitor.
+000000.676| ALWAYS| NativeScreenManager: Keeping window hidden.
+000000.676| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (not draggable).
+000000.680| ALWAYS| InstallRemotingServer: starting remoting server on port 56080
+000000.681|   OKAY| RemotingServer: listening on port 56080
+000000.681|   OKAY| Foundation not found at C:/Riot Games/Riot Client/RiotClientFoundation.dll and uninstall args found, beginning uninstall.
+000000.715| ALWAYS| UninstallConfirmScreen: Uninstall confirm screen - displaying screen
+000000.742| ALWAYS| NativeScreenManager: Show in taskbar changed from false to true.
+000000.742| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000000.742| ALWAYS| NativeScreenManager: Keeping window hidden.
+000000.742| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (draggable).
+000000.742| ALWAYS| NativeScreenManager: Window visibility changed from false to true.
+000000.742| ALWAYS| NativeScreenManager: Setting focus to window.
+000001.480| ALWAYS| Starting launcher thread 'UninstallThread'
+000001.481|   OKAY| rUninstall: ProductSettings not set. Looking for data path in lockfile
+000001.487|   OKAY| rUninstall: Sanitizing Registry
+000001.488| ALWAYS| rUninstall: Removing shortcut 'VALORANT.lnk' for product valorant, patchline live
+000001.501|   OKAY| rUninstall: Scanning all product settings files to find dependent products on 'valorant.live'
+000001.502|   OKAY| rUninstall: Removing associated client entries for install path 'C:/Riot Games/VALORANT/live'
+000001.502| ALWAYS| rUninstall: Removing product and metadata files for product valorant, patchline live
+000001.506| ALWAYS| ProgressScreen: OnInitialize
+000001.531| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000001.532| ALWAYS| NativeScreenManager: Keeping window visible.
+000001.532| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (draggable).
+000001.532| ALWAYS| rUninstall: Removing entries in directory: C:/Riot Games/VALORANT/live
+000001.693| ALWAYS| rUninstall: Removing entries in directory: C:/ProgramData/Riot Games/Metadata/valorant.live
+000001.738| ALWAYS| rUninstall: Product uninstall was successful for product valorant, patchline live
+000001.738|   OKAY| Uninstall of product valorant, patchline live took 257ms
+000001.744|   OKAY| Requesting feature flag from https://clientconfig.rpg.riotgames.com/api/v1/config/public?namespace=keystone.client.feature_flags.vanguard_multigame
+000078.226|  ERROR| The Vanguard uninstaller exited before triggering self-uninstall; uninstall failed
+000078.244| ALWAYS| ProgressScreen: Finalize
+000078.251| ALWAYS| FinishedScreen: OnInitialize
+000078.282| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000078.282| ALWAYS| NativeScreenManager: Keeping window visible.
+000078.283| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (draggable).
+000078.283| ALWAYS| NativeScreenManager: Setting focus to window.
+000079.999| ALWAYS| NativeScreenManager: Received NativeScreenManager::Quit. Reason: FinishedScreen
+000080.031| ALWAYS| FinishedScreen: OnQuit
+000080.031| ALWAYS| Launcher thread 'UninstallThread' has completed.
+000080.031| ALWAYS| Finished waiting for launcher threads.
+000080.031| ALWAYS| UxLoop complete.
+000080.031| ALWAYS| InstallRemotingServer: InstallRemotingServer: stopping remoting server
+000080.032| ALWAYS| InstallRemotingServer: Stopping agent
+000080.055| ALWAYS| Success! Exiting
+000080.109|   OKAY| Shutting Down Open Telemetry

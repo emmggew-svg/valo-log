@@ -1,0 +1,40 @@
+000000.000| ALWAYS| Logging started at 2026-12-14T16:13:20.174
+000000.001| ALWAYS| App Root: C:/Riot Games/Riot Client
+000000.001| ALWAYS| Command line arguments:
+    --agent
+    --riotclient-app-port=53435
+    --riotclient-auth-token=<redacted>
+    --app-root=C:/Riot Games/Riot Client
+    --data-root=C:/ProgramData/Riot Games/Metadata
+    --update-root=C:/ProgramData/Riot Games/Metadata/Riot Client/Update
+    --log-root=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs
+    --user-data-root=C:/Users/emmgg/AppData/Local/Riot Games/Riot Client
+    --session-id=04b70c66-42fb-d04d-87fe-f53a184aad1f
+000000.043|   OKAY| Initializing Open Telemetry
+000000.044|   OKAY| Initialize Open Telemetry Logger
+000000.046|   OKAY| Open Telemetry Logger provider set successfully.
+000000.046|  ERROR| Reading self-update install settings: Error opening file: Error code 2: Sistem belirtilen dosyayı bulamıyor.
+000000.046| ALWAYS| Launcher Build CL:5424
+000000.046|   OKAY| Launcher enabled with the following metadata:
+000000.046|   OKAY|   appName:   Riot Client Launcher
+000000.046|   OKAY|   version:   144.0.3.5424
+000000.046|   OKAY|   machineId: QX2PZgtdNkuucQksjAId2Q==
+000000.046|   OKAY|   os:        windows
+000000.046|   OKAY|   osVersion: 11 Home Single Language, x64
+000000.047|   OKAY|   sessionId: 04b70c66-42fb-d04d-87fe-f53a184aad1f
+000000.047|   OKAY| Could not deserialize RiotClientSettings.yaml
+000000.048| ALWAYS| Agent arguments detected, running as agent.
+000000.069| ALWAYS| agent: AgentRemotingServer: AgentRemotingServer: starting remoting server on port 53448
+000000.071|   OKAY| agent: RemotingServer: listening on port 53448
+000000.072| ALWAYS| agent: AgentRemotingServer: Connecting to https://127.0.0.1:53435
+000000.083| ALWAYS| agent: AgentRemotingServer: Connection succeeded!
+000000.090| ALWAYS| agent: AgentRemotingServer: Connection accepted on a nonce token, invalidating it.
+000000.094| ALWAYS| agent: AgentRemotingServer: Connection is valid!
+000000.094| ALWAYS| agent: AgentRemotingServer: Connection established, will close on disconnect
+000000.121| ALWAYS| agent: Handling Com requirements.
+000000.157| ALWAYS| agent: Com Successful
+000000.160|   OKAY| agent: AgentRemotingServer: WebSocketClient: Unexpected EOF encountered. Closed by remote client.
+000000.160|   OKAY| agent: AgentRemotingServer: WebSocketClient: Closing socket, see previous message for reason.
+000000.217| ALWAYS| agent: Complete!
+000000.217| ALWAYS| Success! Exiting
+000000.304|   OKAY| Shutting Down Open Telemetry

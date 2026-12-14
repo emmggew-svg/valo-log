@@ -1,0 +1,113 @@
+000000.000| ALWAYS| Logging started at 2026-12-11T12:06:58.225
+000000.026| ALWAYS| App Root: C:/Riot Games/Riot Client
+000000.026| ALWAYS| Command line arguments:
+    --uninstall-product=Riot_Client
+    --uninstall-patchline=
+000000.037|   OKAY| Initializing Open Telemetry
+000000.037|   OKAY| Initialize Open Telemetry Logger
+000000.037|   OKAY| Open Telemetry Logger provider set successfully.
+000000.038|   OKAY| Will drop all AP events with ID: riotclient__PlatformUIStatusEvent__v1
+000000.038|   OKAY| Will drop all AP events with ID: riotclient__PluginStats__v7
+000000.038|   OKAY| Will drop all AP events with ID: riotclient__TimeSample__v4
+000000.038|   OKAY| Will drop all AP events with ID: rpg__ServiceAvailability__v2
+000000.038|   OKAY| Will drop all AP events with ID: rpg__ServiceLatency__v2
+000000.038|   OKAY| Will drop all AP events with ID: schemaless__ExternalWebRequest__v1
+000000.038|   OKAY| Will drop all opentelemetry events with ID: riotclient__TimeSample__v4
+000000.038| ALWAYS| Launcher Build CL:5380
+000000.038|   OKAY| Launcher enabled with the following metadata:
+000000.038|   OKAY|   appName:   Riot Client Launcher
+000000.038|   OKAY|   version:   144.0.1.5380
+000000.038|   OKAY|   machineId: CZL9n68sbkW1Yz2zDw1lkg==
+000000.038|   OKAY|   os:        windows
+000000.038|   OKAY|   osVersion: 11 Home Single Language, x64
+000000.038|   OKAY|   sessionId: 319a5920-9a33-9f4b-801b-0355ace957b3
+000000.039|   OKAY| Skipping shortcut creation.
+000000.040|   OKAY| Set default locale to en_US. Current locale is tr_TR.
+000001.069| ALWAYS| SplashScreen: OnInitialize
+000001.070| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000001.070| ALWAYS| NativeScreenManager: Keeping window hidden.
+000001.070| ALWAYS| NativeScreenManager: Centering screen on monitor.
+000001.070| ALWAYS| NativeScreenManager: Keeping window hidden.
+000001.070| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (not draggable).
+000001.078| ALWAYS| InstallRemotingServer: starting remoting server on port 49732
+000001.079|   OKAY| RemotingServer: listening on port 49732
+000001.080|   OKAY| Foundation not found at C:/Riot Games/Riot Client/RiotClientFoundation.dll and uninstall args found, beginning uninstall.
+000001.102| ALWAYS| UninstallConfirmScreen: Uninstall confirm screen - displaying screen
+000001.144| ALWAYS| NativeScreenManager: Show in taskbar changed from false to true.
+000001.144| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000001.144| ALWAYS| NativeScreenManager: Keeping window hidden.
+000001.144| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (draggable).
+000001.144| ALWAYS| NativeScreenManager: Window visibility changed from false to true.
+000001.145| ALWAYS| NativeScreenManager: Setting focus to window.
+000002.117| ALWAYS| Starting launcher thread 'UninstallThread'
+000002.158| ALWAYS| ProgressScreen: OnInitialize
+000002.185| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000002.186| ALWAYS| NativeScreenManager: Keeping window visible.
+000002.186| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (draggable).
+000004.176|   OKAY| rUninstall: ProductSettings not set. Looking for data path in lockfile
+000004.193|   OKAY| rUninstall: Sanitizing Registry
+000004.193|   WARN| rUninstall: Could not find install path or install root from product settings Looking up install path from Windows Registry Key.
+000004.194| ALWAYS| rUninstall: Removing shortcut 'Riot Client.lnk' for product Riot_Client, patchline 
+000004.209|   OKAY| rUninstall: Scanning all product settings files to find dependent products on 'Riot Client'
+000004.211|   OKAY| rUninstall: Removing associated client entries for install path 'C:/Riot Games/Riot Client'
+000004.213| ALWAYS| rUninstall: Removing product and metadata files for product Riot_Client, patchline 
+000004.224| ALWAYS| rUninstall: Removing entries in directory: C:/Riot Games/Riot Client
+000004.455|   WARN| rUninstall: Error removing entry: C:/Riot Games/Riot Client/RiotClientServices.exe, error message: File is locked by process RiotClientServices.exe with PID 3216 which started 36.310 secs ago: Error code 5: Erişim engellendi.
+000004.457|   WARN| rUninstall: Failed marking C:/Riot Games/Riot Client/RiotClientServices.exe.old to be deleted on restart, error message: 5
+000004.535|   WARN| rUninstall: Error removing root dir: C:/Riot Games/Riot Client, error message: Error code 145: Dizin boş değil.
+000004.535| ALWAYS| rUninstall: Removing entries in directory: C:/ProgramData/Riot Games/Metadata/Riot Client
+000004.986| ALWAYS| rUninstall: Removing entries in directory: C:/Users/emmgg/AppData/Local/Riot Games
+000005.406|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher/2026-12-11T12-06-58_11048_Launcher.log, error message: File is locked by process RiotClientServices.exe.old with PID 11048 which started 5.464 secs ago: Error code 32: Dosya başka bir işlem tarafından kullanıldığından bu işlem dosyaya erişemiyor.
+000005.427|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher/2026-12-11T12-06-58_11048_Launcher.log.old to be deleted on restart, error message: 5
+000005.524|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher/2026-12-11T12-06-26_3216_Launcher.log, error message: File is locked by process RiotClientServices.exe.old with PID 3216 which started 37.378 secs ago: Error code 32: Dosya başka bir işlem tarafından kullanıldığından bu işlem dosyaya erişemiyor.
+000005.548|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher/2026-12-11T12-06-26_3216_Launcher.log.old to be deleted on restart, error message: 5
+000008.124|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher, error message: Error code 145: Dizin boş değil.
+000008.155|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher.old to be deleted on restart, error message: 5
+000008.167|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs, error message: Error code 145: Dizin boş değil.
+000008.197|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs.old to be deleted on restart, error message: 5
+000008.272|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client, error message: Error code 145: Dizin boş değil.
+000008.302|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client.old to be deleted on restart, error message: 5
+000009.157|   WARN| rUninstall: Error removing root dir: C:/Users/emmgg/AppData/Local/Riot Games, error message: Error code 145: Dizin boş değil.
+000009.157| ALWAYS| rUninstall: Removing entries in directory: C:/ProgramData/Riot Games
+000009.205| ALWAYS| rUninstall: Removing entries in directory: C:/Riot Games
+000009.309|   WARN| rUninstall: Error removing entry: C:/Riot Games/Riot Client/RiotClientServices.exe.old, error message: File is locked by process RiotClientServices.exe.old with PID 3216 which started 41.163 secs ago: Error code 5: Erişim engellendi.
+000009.310|   WARN| rUninstall: Failed marking C:/Riot Games/Riot Client/RiotClientServices.exe.old.old to be deleted on restart, error message: 5
+000009.310|   WARN| rUninstall: Error removing entry: C:/Riot Games/Riot Client, error message: Error code 145: Dizin boş değil.
+000009.311|   WARN| rUninstall: Failed marking C:/Riot Games/Riot Client.old to be deleted on restart, error message: 5
+000009.311|   WARN| rUninstall: Error removing root dir: C:/Riot Games, error message: Error code 145: Dizin boş değil.
+000009.312| ALWAYS| rUninstall: Removing entries in directory: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client
+000009.427|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher/2026-12-11T12-06-58_11048_Launcher.log, error message: Error code 32: Dosya başka bir işlem tarafından kullanıldığından bu işlem dosyaya erişemiyor.
+000009.453|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher/2026-12-11T12-06-58_11048_Launcher.log.old to be deleted on restart, error message: 5
+000009.542|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher/2026-12-11T12-06-26_3216_Launcher.log, error message: Error code 32: Dosya başka bir işlem tarafından kullanıldığından bu işlem dosyaya erişemiyor.
+000009.566|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher/2026-12-11T12-06-26_3216_Launcher.log.old to be deleted on restart, error message: 5
+000009.574|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher, error message: Error code 145: Dizin boş değil.
+000009.606|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs/Launcher.old to be deleted on restart, error message: 5
+000009.638|   WARN| rUninstall: Error removing entry: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs, error message: Error code 145: Dizin boş değil.
+000009.672|   WARN| rUninstall: Failed marking C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs.old to be deleted on restart, error message: 5
+000009.680|   WARN| rUninstall: Error removing root dir: C:/Users/emmgg/AppData/Local/Riot Games/Riot Client, error message: Error code 145: Dizin boş değil.
+000009.683| ALWAYS| rUninstall: No more Riot Games products are installed. Uninstalling Riot Client and removing Riot Client data.
+000009.683|   OKAY| rUninstall: Found the productId:'Riot Client' in system settings
+000009.683|   OKAY| rUninstall: Normalized the productId:'Riot_Client'
+000009.683|   OKAY| rUninstall: Found the patchlineId:'' in system settings
+000009.683|   OKAY| rUninstall: Normalized the patchlineId:''
+000009.683|  ERROR| rUninstall: Failed to remove uninstall registry key for RiotClient 'productId:Riot Client' 'patchlineId:' 'error:': Failed to delete registery key:Software\Microsoft\Windows\CurrentVersion\Uninstall\Riot Game Riot_Client. for productId:Riot_Client and patchlineId:: Could not delete registry key: Error code 2: Sistem belirtilen dosyayı bulamıyor.
+000009.684| ALWAYS| rUninstall: Product uninstall was successful for product Riot_Client, patchline 
+000009.684|   OKAY| Uninstall of product Riot_Client, patchline  took 7566ms
+000009.694|   OKAY| Requesting feature flag from https://clientconfig.rpg.riotgames.com/api/v1/config/public?namespace=keystone.client.feature_flags.vanguard_multigame
+000009.751|  ERROR| Vanguard uninstall check failed because directory 'C:/ProgramData/Riot Games/Metadata' could not be read: Error listing files in directory C:/ProgramData/Riot Games/Metadata: Error code 3: Sistem belirtilen yolu bulamıyor.
+000009.751|  ERROR| Failed to retrieve the Vanguard uninstall string from the registry: Could not find or create registry key for SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Riot Vanguard: Error code 2: Sistem belirtilen dosyayı bulamıyor.
+000009.756| ALWAYS| ProgressScreen: Finalize
+000009.763| ALWAYS| FinishedScreen: OnInitialize
+000009.793| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000009.793| ALWAYS| NativeScreenManager: Keeping window visible.
+000009.793| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (draggable).
+000009.793| ALWAYS| NativeScreenManager: Setting focus to window.
+000011.058| ALWAYS| NativeScreenManager: Received NativeScreenManager::Quit. Reason: FinishedScreen
+000011.090| ALWAYS| FinishedScreen: OnQuit
+000011.090| ALWAYS| Launcher thread 'UninstallThread' has completed.
+000011.090| ALWAYS| Finished waiting for launcher threads.
+000011.090| ALWAYS| UxLoop complete.
+000011.090| ALWAYS| InstallRemotingServer: InstallRemotingServer: stopping remoting server
+000011.090| ALWAYS| InstallRemotingServer: Stopping agent
+000011.135| ALWAYS| Success! Exiting
+000011.316|   OKAY| Shutting Down Open Telemetry

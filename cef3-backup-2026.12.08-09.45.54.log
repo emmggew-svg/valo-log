@@ -1,0 +1,3123 @@
+[1208/124426.659:VERBOSE1:pref_proxy_config_tracker_impl.cc(186)] 000051780043C2C0: set chrome proxy config service to 0000517800388340
+[1208/124426.682:VERBOSE1:webrtc_internals.cc(118)] Could not get the download directory.
+[1208/124433.659:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: http://wpad/wpad.dat
+[1208/124435.713:VERBOSE1:configured_proxy_resolution_service.cc(1144)] Failed configuring with PAC script, falling-back to manual proxy servers.
+[1208/124443.738:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: http://wpad/wpad.dat
+[1208/124506.480:VERBOSE1:pref_proxy_config_tracker_impl.cc(186)] 000051780043D080: set chrome proxy config service to 00005178004EFB80
+[1208/124506.727:VERBOSE1:video_capture_oracle.cc(96)] Capture size auto-throttling is now enabled.
+[1208/124506.728:VERBOSE1:video_capture_oracle.cc(124)] Capture size auto-throttling is now disabled.
+[1208/124506.728:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[1208/124506.728:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 1x1 (100% of ideal size)
+[1208/124506.806:VERBOSE1:video_capture_oracle.cc(96)] Capture size auto-throttling is now enabled.
+[1208/124506.806:VERBOSE1:video_capture_oracle.cc(124)] Capture size auto-throttling is now disabled.
+[1208/124506.806:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[1208/124506.806:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 1x1 (100% of ideal size)
+[1208/124508.542:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: http://wpad/wpad.dat
+[1208/124509.411:INFO:cpu_info.cc(53)] Available number of cores: 8
+[1208/124510.637:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  000004938D7622E8
+  URL:                    
+  context_type:           UNSPECIFIED
+  effective extension id: (none)
+  effective context type: UNSPECIFIED
+[1208/124510.639:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  0000000000000000
+  URL:                    
+  context_type:           UNSPECIFIED
+  effective extension id: (none)
+  effective context type: UNSPECIFIED
+[1208/124510.640:VERBOSE1:dispatcher.cc(378)] Num tracked contexts: 1
+[1208/124510.733:INFO:cpu_info.cc(53)] Available number of cores: 8
+[1208/124510.958:VERBOSE1:configured_proxy_resolution_service.cc(1144)] Failed configuring with PAC script, falling-back to manual proxy servers.
+[1208/124512.629:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/
+[1208/124512.631:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/
+[1208/124512.663:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  000005DF772422E8
+  URL:                    
+  context_type:           UNSPECIFIED
+  effective extension id: (none)
+  effective context type: UNSPECIFIED
+[1208/124512.666:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  0000000000000000
+  URL:                    
+  context_type:           UNSPECIFIED
+  effective extension id: (none)
+  effective context type: UNSPECIFIED
+[1208/124512.666:VERBOSE1:dispatcher.cc(378)] Num tracked contexts: 1
+[1208/124513.763:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = <null>
+[1208/124513.764:VERBOSE1:document.cc(4048)] Actually dispatching an UnloadEvent: URL = <null>
+[1208/124513.767:VERBOSE1:dispatcher.cc(558)] Num tracked contexts: 0
+[1208/124513.769:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = <null>
+[1208/124513.769:VERBOSE1:document.cc(4048)] Actually dispatching an UnloadEvent: URL = <null>
+[1208/124513.771:VERBOSE1:dispatcher.cc(558)] Num tracked contexts: 0
+[1208/124513.783:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  000004938D7622E8
+  URL:                    
+  context_type:           WEB_PAGE
+  effective extension id: (none)
+  effective context type: WEB_PAGE
+[1208/124513.784:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  0000000000000000
+  URL:                    
+  context_type:           UNSPECIFIED
+  effective extension id: (none)
+  effective context type: UNSPECIFIED
+[1208/124513.784:VERBOSE1:dispatcher.cc(378)] Num tracked contexts: 1
+[1208/124513.786:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  000005DF772422E8
+  URL:                    
+  context_type:           WEB_PAGE
+  effective extension id: (none)
+  effective context type: WEB_PAGE
+[1208/124513.786:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  0000000000000000
+  URL:                    
+  context_type:           UNSPECIFIED
+  effective extension id: (none)
+  effective context type: UNSPECIFIED
+[1208/124513.787:VERBOSE1:dispatcher.cc(378)] Num tracked contexts: 1
+[1208/124513.788:VERBOSE1:script_context.cc(280)] Destroyed context for extension
+  extension id: 
+  effective extension id: 
+[1208/124513.789:VERBOSE1:script_context.cc(280)] Destroyed context for extension
+  extension id: 
+  effective extension id: 
+[1208/124513.792:VERBOSE1:script_context.cc(280)] Destroyed context for extension
+  extension id: 
+  effective extension id: 
+[1208/124513.792:VERBOSE1:script_context.cc(280)] Destroyed context for extension
+  extension id: 
+  effective extension id: 
+[1208/124515.801:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/webpack-runtime-b919ebf18fba49b35f7c.js
+[1208/124515.802:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/framework-643cd9d57cfac08fd2c4.js
+[1208/124515.805:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/app-27b070c4acb5e68b1ae4.js
+[1208/124515.806:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/styles-29147cbc04bbc833f6a0.js
+[1208/124515.807:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/commons-cdf4d1858e1b280252d5.js
+[1208/124515.807:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/component---src-templates-client-promo-tsx-877eb0ff200a58b18971.js
+[1208/124515.808:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/tr-tr/client-promo/page-data.json
+[1208/124515.809:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/sq/d/3238260213.json
+[1208/124515.810:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/sq/d/3649515864.json
+[1208/124515.812:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/sq/d/63159454.json
+[1208/124515.813:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/app-data.json
+[1208/124515.814:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://lolstatic-a.akamaihd.net/webfonts/live/css/valorant/fonts.css
+[1208/124515.817:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://lolstatic-a.akamaihd.net/webfonts/live/css/lor/fonts.css
+[1208/124515.820:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/webpack-runtime-b919ebf18fba49b35f7c.js
+[1208/124515.830:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/framework-643cd9d57cfac08fd2c4.js
+[1208/124515.831:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/app-27b070c4acb5e68b1ae4.js
+[1208/124515.833:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/styles-29147cbc04bbc833f6a0.js
+[1208/124515.833:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/commons-cdf4d1858e1b280252d5.js
+[1208/124515.834:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/component---src-templates-client-promo-tsx-877eb0ff200a58b18971.js
+[1208/124515.835:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/tr-tr/client-promo/page-data.json
+[1208/124515.836:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/sq/d/3238260213.json
+[1208/124515.836:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/sq/d/3649515864.json
+[1208/124515.838:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/sq/d/63159454.json
+[1208/124515.840:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/page-data/app-data.json
+[1208/124515.841:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://lolstatic-a.akamaihd.net/webfonts/live/css/valorant/fonts.css
+[1208/124515.843:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://lolstatic-a.akamaihd.net/webfonts/live/css/lor/fonts.css
+[1208/124516.079:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://lolstatic-a.akamaihd.net/webfonts/live/fonts/dinnext/DINNextW1G.woff2
+[1208/124516.081:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://lolstatic-a.akamaihd.net/webfonts/live/fonts/dinnext/DINNextW1G.woff2
+[1208/124516.174:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[1208/124516.178:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[1208/124518.192:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://lolstatic-a.akamaihd.net/webfonts/live/fonts/dinnext/DINNextW1G.woff2
+[1208/124518.194:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/12-bf791ae86b99450b30e1.js
+[1208/124518.199:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://akamai.embed.rgpub.io/wwpub-valorant-modals/12-bf791ae86b99450b30e1.js
+[1208/124518.233:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://lolstatic-a.akamaihd.net/webfonts/live/fonts/dinnext/DINNextW1G.woff2
+[1208/124518.234:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c0dd6f0a139fd39709301882426f2ea92d3c781-1920x1080.jpg?auto=format&fit=fill&q=80&w=500&accountingTag=val
+[1208/124518.235:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/cff3706d2f4c3814a9915bf3c3f0408680ff89f8-1920x1081.jpg?auto=format&fit=fill&q=80&w=500&accountingTag=val
+[1208/124518.239:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c0dd6f0a139fd39709301882426f2ea92d3c781-1920x1080.jpg?auto=format&fit=fill&q=80&w=500&accountingTag=val
+[1208/124518.242:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/cff3706d2f4c3814a9915bf3c3f0408680ff89f8-1920x1081.jpg?auto=format&fit=fill&q=80&w=500&accountingTag=val
+[1208/124518.254:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/feec93bdd0ebcc16d36b793365544a5c43392a0e-1920x1081.jpg?auto=format&fit=fill&q=80&w=500&accountingTag=val
+[1208/124518.255:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/feec93bdd0ebcc16d36b793365544a5c43392a0e-1920x1081.jpg?auto=format&fit=fill&q=80&w=500&accountingTag=val
+[1208/124518.656:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = "about:blank"
+[1208/124518.657:VERBOSE1:document.cc(4048)] Actually dispatching an UnloadEvent: URL = "about:blank"
+[1208/124518.658:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = "about:blank"
+[1208/124518.658:VERBOSE1:document.cc(4048)] Actually dispatching an UnloadEvent: URL = "about:blank"
+[1208/124518.679:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  000004938D7EB3F8
+  URL:                    
+  context_type:           WEB_PAGE
+  effective extension id: (none)
+  effective context type: WEB_PAGE
+[1208/124518.680:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  0000000000000000
+  URL:                    
+  context_type:           UNSPECIFIED
+  effective extension id: (none)
+  effective context type: UNSPECIFIED
+[1208/124518.680:VERBOSE1:dispatcher.cc(378)] Num tracked contexts: 2
+[1208/124518.681:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  000005DF772CBB68
+  URL:                    
+  context_type:           WEB_PAGE
+  effective extension id: (none)
+  effective context type: WEB_PAGE
+[1208/124518.682:VERBOSE1:script_context.cc(273)] Created context:
+  extension id:           (none)
+  frame:                  0000000000000000
+  URL:                    
+  context_type:           UNSPECIFIED
+  effective extension id: (none)
+  effective context type: UNSPECIFIED
+[1208/124518.682:VERBOSE1:dispatcher.cc(378)] Num tracked contexts: 2
+[1208/124518.683:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = "about:blank"
+[1208/124518.683:VERBOSE1:document.cc(4048)] Actually dispatching an UnloadEvent: URL = "about:blank"
+[1208/124518.684:VERBOSE1:dispatcher.cc(558)] Num tracked contexts: 1
+[1208/124518.685:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = "about:blank"
+[1208/124518.685:VERBOSE1:document.cc(4048)] Actually dispatching an UnloadEvent: URL = "about:blank"
+[1208/124518.687:VERBOSE1:dispatcher.cc(558)] Num tracked contexts: 1
+[1208/124518.691:VERBOSE1:script_context.cc(280)] Destroyed context for extension
+  extension id: 
+  effective extension id: 
+[1208/124518.691:VERBOSE1:script_context.cc(280)] Destroyed context for extension
+  extension id: 
+  effective extension id: 
+[1208/124518.692:VERBOSE1:script_context.cc(280)] Destroyed context for extension
+  extension id: 
+  effective extension id: 
+[1208/124518.692:VERBOSE1:script_context.cc(280)] Destroyed context for extension
+  extension id: 
+  effective extension id: 
+[1208/124518.798:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC2A300:LayoutNGBlockFlow (relative positioned) H1 class='style__CardTitle-sc-291mhw-4 cxHkKe' moved from "-0.96875,-0.140625 4x2" to "0,84.75 129.75x48.25" (visible from "0,0 1x2" to "0,85 1x48")
+[1208/124518.798:VERBOSE1:layout_shift_tracker.cc(370)]  (starting point from "0,0.765625" to "0,84.75")
+[1208/124518.798:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC1D550:LayoutText #text moved from "-0.96875,0.859375 4x14" to "0,90.75 129.75x14" (visible from "0,1 1x14" to "0,91 1x14")
+[1208/124518.799:VERBOSE1:layout_shift_tracker.cc(370)]  (starting point from "0.03125,0.859375" to "8.75,90.75")
+[1208/124518.799:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC2ABC0:LayoutNGBlockFlow (relative positioned) H1 class='style__CardTitle-sc-291mhw-4 cxHkKe' moved from "0.03125,-0.140625 4x2" to "1,62.75 55.75x70.25" (visible from "1,0 1x2" to "1,63 1x70")
+[1208/124518.799:VERBOSE1:layout_shift_tracker.cc(370)]  (starting point from "1,0.765625" to "1,62.75")
+[1208/124518.799:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC1DB80:LayoutText #text moved from "0.03125,0.859375 4x36" to "1,68.75 55.75x36" (visible from "1,1 1x36" to "1,69 1x36")
+[1208/124518.800:VERBOSE1:layout_shift_tracker.cc(370)]  (starting point from "1.03125,0.859375" to "9.75,68.75")
+[1208/124518.800:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC2B480:LayoutNGBlockFlow (relative positioned) H1 class='style__CardTitle-sc-291mhw-4 cxHkKe' moved from "1.03125,-0.140625 4x2" to "2,62.75 49.75x70.25" (visible from "2,0 1x2" to "2,63 1x70")
+[1208/124518.800:VERBOSE1:layout_shift_tracker.cc(370)]  (starting point from "2,0.765625" to "2,62.75")
+[1208/124518.801:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC1E1B0:LayoutText #text moved from "1.03125,0.859375 4x36" to "2,68.75 49.75x36" (visible from "2,1 1x36" to "2,69 1x36")
+[1208/124518.801:VERBOSE1:layout_shift_tracker.cc(370)]  (starting point from "2.03125,0.859375" to "10.75,68.75")
+[1208/124518.801:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC2BD40:LayoutNGBlockFlow (relative positioned) H1 class='style__CardTitle-sc-291mhw-4 cxHkKe' moved from "2.03125,-0.140625 4x2" to "3,84.75 129.75x48.25" (visible from "3,0 1x2" to "3,85 1x48")
+[1208/124518.801:VERBOSE1:layout_shift_tracker.cc(370)]  (starting point from "3,0.765625" to "3,84.75")
+[1208/124518.802:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC1E7E0:LayoutText #text moved from "2.03125,0.859375 4x14" to "3,90.75 129.75x14" (visible from "3,1 1x14" to "3,91 1x14")
+[1208/124518.802:VERBOSE1:layout_shift_tracker.cc(370)]  (starting point from "3.03125,0.859375" to "11.75,90.75")
+[1208/124518.802:VERBOSE1:layout_shift_tracker.cc(541)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", viewport was 1.2782% impacted with distance fraction 0.449453
+[1208/124518.802:VERBOSE1:layout_shift_tracker.cc(619)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", layout shift of 0.00574489 excluded by recent input; cumulative score is 0
+[1208/124518.835:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC4C700:LayoutNGFlexibleBox (positioned) DIV class='style__CardTextContainer-sc-291mhw-3 dptThN' moved from "-199,84.75 1x48.25" to "0,95.75 200x37.25" (visible from "0,0 0x0" to "0,96 200x37")
+[1208/124518.835:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC2A1C0:LayoutNGBlockFlow (positioned) ::before moved from "-199,74.75 1x10" to "0,85.75 200x10" (visible from "0,0 0x0" to "0,86 200x10")
+[1208/124518.835:VERBOSE1:layout_shift_tracker.cc(362)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", 0000066DEEC2A300:LayoutNGBlockFlow (relative positioned) H1 class='style__CardTitle-sc-291mhw-4 cxHkKe' moved from "-199,84.75 129.75x48.25" to "0,95.75 200x37.25" (visible from "0,0 0x0" to "0,96 200x37")
+[1208/124518.836:VERBOSE1:layout_shift_tracker.cc(541)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", viewport was 35.3383% impacted with distance fraction 0.995
+[1208/124518.836:VERBOSE1:layout_shift_tracker.cc(619)] in "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/", layout shift of 0.351617 excluded by recent input; cumulative score is 0
+[1208/124518.859:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[1208/124518.861:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 200x133
+[1208/124518.861:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 1x1 to 200x133 (100% of ideal size)
+[1208/124518.982:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: http://wpad/wpad.dat
+[1208/124553.803:VERBOSE1:render_view_host_impl.cc(634)] RenderViewHostImpl::ClosePage() IsRenderViewLive() = 1, SuddenTerminationAllowed() = 0
+[1208/124553.803:VERBOSE1:render_view_host_impl.cc(634)] RenderViewHostImpl::ClosePage() IsRenderViewLive() = 1, SuddenTerminationAllowed() = 0
+[1208/124553.803:VERBOSE1:local_frame.cc(2633)] LocalFrame::ClosePage() URL = "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/"
+[1208/124553.804:VERBOSE1:local_frame.cc(2633)] LocalFrame::ClosePage() URL = "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/"
+[1208/124553.804:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/"
+[1208/124553.804:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/"
+[1208/124553.809:VERBOSE1:document.cc(4048)] Actually dispatching an UnloadEvent: URL = "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/"
+[1208/124553.810:VERBOSE1:document.cc(4048)] Actually dispatching an UnloadEvent: URL = "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/"
+[1208/124553.813:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/"
+[1208/124553.866:VERBOSE1:statistics_recorder.cc(430)] Collections of all histograms
+Histogram: API.StorageAccess.AllowedRequests recorded 200 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ------------------------------------------------------------------------O (200 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: ChildProcess.FieldTrials.CreateFromShmemSuccess recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Cookie.CookiePrefix recorded 14 samples, mean = 0.0 (flags = 0x1)
+0  --------------O                                                           (14 = 100.0%)
+1  ... 
+
+Histogram: Cookie.CookieSchemeRequestScheme recorded 26 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  --------------------------O                                               (26 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: Cookie.CookieSourceScheme recorded 12 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  ------------O                                                             (12 = 100.0%) {0.0%}
+3  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Cookie.Count2 recorded 0 samples (flags = 0x1)
+0 ... 
+
+Histogram: Cookie.DomainSet recorded 12 samples, mean = 0.0 (flags = 0x1)
+0  ------------O                                                             (12 = 100.0%)
+1  ... 
+
+Histogram: Cookie.ExpirationDurationMinutesNonSecure recorded 12 samples, mean = 437999.2 (flags = 0x1)
+0       --O                                                                       (2 = 16.7%)
+1       ... 
+429766  ----------O                                                               (10 = 83.3%) {16.7%}
+587706  ... 
+
+Histogram: Cookie.ExpirationDurationMinutesSecure recorded 0 samples (flags = 0x1)
+0 ... 
+
+Histogram: Cookie.HeaderLength recorded 26 samples, mean = 73.0 (flags = 0x1)
+0   ... 
+68  --------------------------O                                               (26 = 100.0%) {0.0%}
+81  ... 
+
+Histogram: Cookie.IncludedRequestEffectiveSameSite recorded 172 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  ------------------------------------------------------------------------O (172 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: Cookie.IncludedResponseEffectiveSameSite recorded 14 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  --------------O                                                           (14 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: Cookie.Port.Read.RemoteHost recorded 148 samples, mean = 7.0 (flags = 0x1)
+0  ... 
+7  ------------------------------------------------------------------------O (148 = 100.0%) {0.0%}
+8  ... 
+
+Histogram: Cookie.Port.ReadDiffersFromSet.RemoteHost recorded 148 samples, mean = 4.0 (flags = 0x1)
+0  ... 
+4  ------------------------------------------------------------------------O (148 = 100.0%) {0.0%}
+5  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Cookie.Port.Set.RemoteHost recorded 14 samples, mean = 7.0 (flags = 0x1)
+0  ... 
+7  --------------O                                                           (14 = 100.0%) {0.0%}
+8  ... 
+
+Histogram: Cookie.PriorityBlockingTime recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Cookie.PriorityLoadCount recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: Cookie.RequestSameSiteContext recorded 184 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  ------------------------------------------------------------------------O (184 = 100.0%) {0.0%}
+4  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Cookie.SameParty.ReadExclusionDecidedBySameParty recorded 12 samples, mean = 0.0 (flags = 0x1)
+0  ------------O                                                             (12 = 100.0%)
+1  ... 
+
+Histogram: Cookie.SameSiteAttributeValue recorded 14 samples, mean = 4.0 (flags = 0x1)
+0  ... 
+4  --------------O                                                           (14 = 100.0%) {0.0%}
+5  ... 
+
+Histogram: Cookie.SameSiteContextDowngradeRequest recorded 172 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ------------------------------------------------------------------------O (172 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: Cookie.SameSiteContextDowngradeResponse recorded 14 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --------------O                                                           (14 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: Cookie.Startup.NumberOfCookiesDeleted recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Cookie.Startup.TimeSpentDeletingCookies recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Cookie.TimeBlockedOnLoad recorded 1 samples, mean = 59.0 (flags = 0x1)
+0   ... 
+50  -O                                                                        (1 = 100.0%) {0.0%}
+62  ... 
+
+Histogram: Cookie.TimeInitializeDB recorded 1 samples, mean = 39.0 (flags = 0x1)
+0   ... 
+32  -O                                                                        (1 = 100.0%) {0.0%}
+40  ... 
+
+Histogram: Cookie.TimeKeyLoadDBQueueWait recorded 1 samples, mean = 59.0 (flags = 0x1)
+0   ... 
+50  -O                                                                        (1 = 100.0%) {0.0%}
+62  ... 
+
+Histogram: Cookie.TimeKeyLoadTotalWait recorded 1 samples, mean = 75.0 (flags = 0x1)
+0   ... 
+62  -O                                                                        (1 = 100.0%) {0.0%}
+77  ... 
+
+Histogram: Cookie.TimeLoad recorded 1 samples, mean = 59.0 (flags = 0x1)
+0   ... 
+50  -O                                                                        (1 = 100.0%) {0.0%}
+62  ... 
+
+Histogram: Cookie.TimeLoadDBQueueWait recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Cookie.Type recorded 13 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -------------O                                                            (13 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: DiskCache.0.AllOpenBySize.Hit recorded 19 samples, mean = 0.0 (flags = 0x1)
+0  -------------------O                                                      (19 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.0.AllOpenByTotalHours.Hit recorded 19 samples, mean = 0.0 (flags = 0x1)
+0  -------------------O                                                      (19 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.0.AllOpenByUseHours.Hit recorded 19 samples, mean = 0.0 (flags = 0x1)
+0  -------------------O                                                      (19 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.0.AsyncIOTime recorded 35 samples, mean = 1.7 (flags = 0x1)
+0  -----------------------O                                                  (23 = 65.7%)
+1  ---O                                                                      (3 = 8.6%) {65.7%}
+2  O                                                                         (0 = 0.0%) {74.3%}
+3  -O                                                                        (1 = 2.9%) {74.3%}
+4  -O                                                                        (1 = 2.9%) {77.1%}
+5  O                                                                         (0 = 0.0%) {80.0%}
+6  --O                                                                       (2 = 5.7%) {80.0%}
+7  --O                                                                       (2 = 5.7%) {85.7%}
+8  ---O                                                                      (3 = 8.6%) {91.4%}
+10 ... 
+
+Histogram: DiskCache.0.AsyncReadDispatchTime recorded 35 samples, mean = 0.0 (flags = 0x1)
+0  -----------------------------------O                                      (35 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.0.BufferBytes recorded 10 samples, mean = 140.8 (flags = 0x1)
+0    ... 
+56   ----O                                                                     (4 = 40.0%) {0.0%}
+80   O                                                                         (0 = 0.0%) {40.0%}
+115  --O                                                                       (2 = 20.0%) {40.0%}
+165  --O                                                                       (2 = 20.0%) {60.0%}
+237  --O                                                                       (2 = 20.0%) {80.0%}
+340  ... 
+
+Histogram: DiskCache.0.ByteIORate recorded 1 samples, mean = 1122.0 (flags = 0x1)
+0     ... 
+1023  -O                                                                        (1 = 100.0%) {0.0%}
+1347  ... 
+
+Histogram: DiskCache.0.CreateTime recorded 3 samples, mean = 0.3 (flags = 0x1)
+0  --O                                                                       (2 = 66.7%)
+1  -O                                                                        (1 = 33.3%) {66.7%}
+2  ... 
+
+Histogram: DiskCache.0.DeleteData recorded 2 samples, mean = 74675.0 (flags = 0x1)
+0      ... 
+63662  --O                                                                       (2 = 100.0%) {0.0%}
+83848  ... 
+
+Histogram: DiskCache.0.DeleteFailed recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.0.DeleteHeader recorded 2 samples, mean = 6080.0 (flags = 0x1)
+0     ... 
+5338  --O                                                                       (2 = 100.0%) {0.0%}
+7031  ... 
+
+Histogram: DiskCache.0.EntryAccessRate recorded 1 samples, mean = 22.0 (flags = 0x1)
+0   ... 
+20  -O                                                                        (1 = 100.0%) {0.0%}
+24  ... 
+
+Histogram: DiskCache.0.Error recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.0.GetRankings recorded 352 samples, mean = 0.0 (flags = 0x1)
+0  ------------------------------------------------------------------------O (351 = 99.7%)
+1  ... 
+4  O                                                                         (1 = 0.3%) {99.7%}
+5  ... 
+
+Histogram: DiskCache.0.KeySize recorded 3 samples, mean = 78.3 (flags = 0x1)
+0   ... 
+65  ---O                                                                      (3 = 100.0%) {0.0%}
+86  ... 
+
+Histogram: DiskCache.0.NumberOfReferences recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.0.OpenTime recorded 19 samples, mean = 0.0 (flags = 0x1)
+0  -------------------O                                                      (19 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.0.PendingIO recorded 19 samples, mean = 0.4 (flags = 0x1)
+0  --------------O                                                           (14 = 73.7%)
+1  ---O                                                                      (3 = 15.8%) {73.7%}
+2  -O                                                                        (1 = 5.3%) {89.5%}
+3  -O                                                                        (1 = 5.3%) {94.7%}
+4  ... 
+
+Histogram: DiskCache.0.ReadTime recorded 51 samples, mean = 0.1 (flags = 0x1)
+0  ------------------------------------------------O                         (48 = 94.1%)
+1  --O                                                                       (2 = 3.9%) {94.1%}
+2  -O                                                                        (1 = 2.0%) {98.0%}
+3  ... 
+
+Histogram: DiskCache.0.TotalIOTime recorded 172 samples, mean = 6.4 (flags = 0x1)
+0   ----------------------O                                                   (22 = 12.8%)
+1   --------------------------O                                               (26 = 15.1%) {12.8%}
+2   --------------------O                                                     (20 = 11.6%) {27.9%}
+3   ----------O                                                               (10 = 5.8%) {39.5%}
+4   --------O                                                                 (8 = 4.7%) {45.3%}
+5   ------O                                                                   (6 = 3.5%) {50.0%}
+6   -----O                                                                    (5 = 2.9%) {53.5%}
+7   -------------------O                                                      (19 = 11.0%) {56.4%}
+8   -----------------O                                                        (17 = 9.9%) {67.4%}
+10  -----O                                                                    (5 = 2.9%) {77.3%}
+12  ------O                                                                   (6 = 3.5%) {80.2%}
+14  -------------O                                                            (13 = 7.6%) {83.7%}
+17  -----O                                                                    (5 = 2.9%) {91.3%}
+20  -------O                                                                  (7 = 4.1%) {94.2%}
+24  ---O                                                                      (3 = 1.7%) {98.3%}
+29  ... 
+
+Histogram: DiskCache.0.UpdateRank recorded 131 samples, mean = 0.1 (flags = 0x1)
+0  ------------------------------------------------------------------------O (126 = 96.2%)
+1  --O                                                                       (3 = 2.3%) {96.2%}
+2  -O                                                                        (1 = 0.8%) {98.5%}
+3  O                                                                         (0 = 0.0%) {99.2%}
+4  -O                                                                        (1 = 0.8%) {99.2%}
+5  ... 
+
+Histogram: DiskCache.0.WriteTime recorded 69 samples, mean = 0.1 (flags = 0x1)
+0  ------------------------------------------------------------------O       (66 = 95.7%)
+1  -O                                                                        (1 = 1.4%) {95.7%}
+2  O                                                                         (0 = 0.0%) {97.1%}
+3  -O                                                                        (1 = 1.4%) {97.1%}
+4  -O                                                                        (1 = 1.4%) {98.6%}
+5  ... 
+
+Histogram: DiskCache.CreateBlock recorded 30 samples, mean = 0.0
+0  ------------------------------O                                           (30 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.DeleteBlock recorded 27 samples, mean = 0.0
+0  ---------------------------O                                              (27 = 100.0%)
+1  ... 
+
+Histogram: DiskCache.GetFileForNewBlock recorded 30 samples, mean = 0.0
+0  ------------------------------O                                           (30 = 100.0%)
+1  ... 
+
+Histogram: HttpCache.AccessToDone recorded 40 samples, mean = 139.6 (flags = 0x1)
+0     O                                                                         (0 = 0.0%)
+1     -O                                                                        (1 = 2.5%) {0.0%}
+2     -O                                                                        (1 = 2.5%) {2.5%}
+3     ... 
+24    ----O                                                                     (4 = 10.0%) {5.0%}
+29    --O                                                                       (2 = 5.0%) {15.0%}
+34    ... 
+57    ----O                                                                     (4 = 10.0%) {20.0%}
+68    --O                                                                       (2 = 5.0%) {30.0%}
+81    -------O                                                                  (7 = 17.5%) {35.0%}
+96    --------O                                                                 (8 = 20.0%) {52.5%}
+114   ---O                                                                      (3 = 7.5%) {72.5%}
+135   ---O                                                                      (3 = 7.5%) {80.0%}
+160   ---O                                                                      (3 = 7.5%) {87.5%}
+190   ... 
+1062  --O                                                                       (2 = 5.0%) {95.0%}
+1262  ... 
+
+Histogram: HttpCache.AccessToDone.SentRequest recorded 29 samples, mean = 170.8 (flags = 0x1)
+0     ... 
+57    ----O                                                                     (4 = 13.8%) {0.0%}
+68    --O                                                                       (2 = 6.9%) {13.8%}
+81    -------O                                                                  (7 = 24.1%) {20.7%}
+96    --------O                                                                 (8 = 27.6%) {44.8%}
+114   ---O                                                                      (3 = 10.3%) {72.4%}
+135   O                                                                         (0 = 0.0%) {82.8%}
+160   ---O                                                                      (3 = 10.3%) {82.8%}
+190   ... 
+1062  --O                                                                       (2 = 6.9%) {93.1%}
+1262  ... 
+
+Histogram: HttpCache.AccessToDone.Used recorded 11 samples, mean = 57.3 (flags = 0x1)
+0    O                                                                         (0 = 0.0%)
+1    -O                                                                        (1 = 9.1%) {0.0%}
+2    -O                                                                        (1 = 9.1%) {9.1%}
+3    ... 
+24   ----O                                                                     (4 = 36.4%) {18.2%}
+29   --O                                                                       (2 = 18.2%) {54.5%}
+34   ... 
+135  ---O                                                                      (3 = 27.3%) {72.7%}
+160  ... 
+
+Histogram: HttpCache.AfterSend.NotCached recorded 1 samples, mean = 51.0 (flags = 0x1)
+0   ... 
+48  -O                                                                        (1 = 100.0%) {0.0%}
+57  ... 
+
+Histogram: HttpCache.AfterSend.Updated recorded 25 samples, mean = 108.0 (flags = 0x1)
+0     ... 
+17    -O                                                                        (1 = 4.0%) {0.0%}
+20    ... 
+40    -O                                                                        (1 = 4.0%) {4.0%}
+48    --O                                                                       (2 = 8.0%) {8.0%}
+57    ------------O                                                             (12 = 48.0%) {16.0%}
+68    ---O                                                                      (3 = 12.0%) {64.0%}
+81    ----O                                                                     (4 = 16.0%) {76.0%}
+96    -O                                                                        (1 = 4.0%) {92.0%}
+114   ... 
+1062  -O                                                                        (1 = 4.0%) {96.0%}
+1262  ... 
+
+Histogram: HttpCache.AfterSend.Validated recorded 3 samples, mean = 153.7 (flags = 0x1)
+0    ... 
+135  ---O                                                                      (3 = 100.0%) {0.0%}
+160  ... 
+
+Histogram: HttpCache.BeforeSend recorded 29 samples, mean = 59.5 (flags = 0x1)
+0     O                                                                         (0 = 0.0%)
+1     -O                                                                        (1 = 3.4%) {0.0%}
+2     ---O                                                                      (3 = 10.3%) {3.4%}
+3     -O                                                                        (1 = 3.4%) {13.8%}
+4     ... 
+6     -O                                                                        (1 = 3.4%) {17.2%}
+7     -O                                                                        (1 = 3.4%) {20.7%}
+8     -O                                                                        (1 = 3.4%) {24.1%}
+10    --O                                                                       (2 = 6.9%) {27.6%}
+12    O                                                                         (0 = 0.0%) {34.5%}
+14    -O                                                                        (1 = 3.4%) {34.5%}
+17    ---O                                                                      (3 = 10.3%) {37.9%}
+20    ---O                                                                      (3 = 10.3%) {48.3%}
+24    --O                                                                       (2 = 6.9%) {58.6%}
+29    O                                                                         (0 = 0.0%) {65.5%}
+34    ----O                                                                     (4 = 13.8%) {65.5%}
+40    ---O                                                                      (3 = 10.3%) {79.3%}
+48    --O                                                                       (2 = 6.9%) {89.7%}
+57    ... 
+1062  -O                                                                        (1 = 3.4%) {96.6%}
+1262  ... 
+
+Histogram: HttpCache.BeforeSend.NotCached recorded 1 samples, mean = 8.0 (flags = 0x1)
+0  ... 
+8  -O                                                                        (1 = 100.0%) {0.0%}
+10 ... 
+
+Histogram: HttpCache.BeforeSend.Updated recorded 25 samples, mean = 66.7 (flags = 0x1)
+0     O                                                                         (0 = 0.0%)
+1     -O                                                                        (1 = 4.0%) {0.0%}
+2     ---O                                                                      (3 = 12.0%) {4.0%}
+3     -O                                                                        (1 = 4.0%) {16.0%}
+4     ... 
+6     -O                                                                        (1 = 4.0%) {20.0%}
+7     -O                                                                        (1 = 4.0%) {24.0%}
+8     O                                                                         (0 = 0.0%) {28.0%}
+10    -O                                                                        (1 = 4.0%) {28.0%}
+12    O                                                                         (0 = 0.0%) {32.0%}
+14    -O                                                                        (1 = 4.0%) {32.0%}
+17    --O                                                                       (2 = 8.0%) {36.0%}
+20    --O                                                                       (2 = 8.0%) {44.0%}
+24    --O                                                                       (2 = 8.0%) {52.0%}
+29    O                                                                         (0 = 0.0%) {60.0%}
+34    ----O                                                                     (4 = 16.0%) {60.0%}
+40    ---O                                                                      (3 = 12.0%) {76.0%}
+48    --O                                                                       (2 = 8.0%) {88.0%}
+57    ... 
+1062  -O                                                                        (1 = 4.0%) {96.0%}
+1262  ... 
+
+Histogram: HttpCache.BeforeSend.Validated recorded 3 samples, mean = 16.7 (flags = 0x1)
+0   ... 
+10  -O                                                                        (1 = 33.3%) {0.0%}
+12  ... 
+17  -O                                                                        (1 = 33.3%) {33.3%}
+20  -O                                                                        (1 = 33.3%) {66.7%}
+24  ... 
+
+Histogram: HttpCache.EntryLockWait recorded 40 samples, mean = 47.2 (flags = 0x1)
+0     ------------O                                                             (12 = 30.0%)
+1     ----O                                                                     (4 = 10.0%) {30.0%}
+2     O                                                                         (0 = 0.0%) {40.0%}
+3     -O                                                                        (1 = 2.5%) {40.0%}
+4     -O                                                                        (1 = 2.5%) {42.5%}
+5     -O                                                                        (1 = 2.5%) {45.0%}
+6     ---O                                                                      (3 = 7.5%) {47.5%}
+7     --O                                                                       (2 = 5.0%) {55.0%}
+8     -O                                                                        (1 = 2.5%) {60.0%}
+10    -O                                                                        (1 = 2.5%) {62.5%}
+12    ... 
+20    -O                                                                        (1 = 2.5%) {65.0%}
+24    --O                                                                       (2 = 5.0%) {67.5%}
+29    ---O                                                                      (3 = 7.5%) {72.5%}
+34    O                                                                         (0 = 0.0%) {80.0%}
+40    ----O                                                                     (4 = 10.0%) {80.0%}
+48    ... 
+114   --O                                                                       (2 = 5.0%) {90.0%}
+135   -O                                                                        (1 = 2.5%) {95.0%}
+160   ... 
+1062  -O                                                                        (1 = 2.5%) {97.5%}
+1262  ... 
+
+Histogram: HttpCache.HardReset recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: HttpCache.MaxFileSizeOnInit recorded 1 samples, mean = 40960.0 (flags = 0x1)
+0      ... 
+37526  -O                                                                        (1 = 100.0%) {0.0%}
+42713  ... 
+
+Histogram: HttpCache.NetworkIsolationKeyPresent2 recorded 42 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  ------------------------------------------O                               (42 = 100.0%) {0.0%}
+3  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: HttpCache.ParallelWritingPattern recorded 42 samples, mean = 2.3 (flags = 0x1)
+0  ----O                                                                     (4 = 9.5%)
+1  --------------------------O                                               (26 = 61.9%) {9.5%}
+2  ... 
+6  ------------O                                                             (12 = 28.6%) {71.4%}
+7  ... 
+
+Histogram: HttpCache.Pattern recorded 42 samples, mean = 4.1 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 4.8%) {0.0%}
+2  -O                                                                        (1 = 2.4%) {4.8%}
+3  -----------O                                                              (11 = 26.2%) {7.1%}
+4  ---O                                                                      (3 = 7.1%) {33.3%}
+5  -------------------------O                                                (25 = 59.5%) {40.5%}
+6  ... 
+
+Histogram: HttpCache.Pattern.CSS recorded 4 samples, mean = 3.5 (flags = 0x1)
+0  ... 
+3  --O                                                                       (2 = 50.0%) {0.0%}
+4  --O                                                                       (2 = 50.0%) {50.0%}
+5  ... 
+
+Histogram: HttpCache.Pattern.CSSThirdParty recorded 4 samples, mean = 3.5 (flags = 0x1)
+0  ... 
+3  --O                                                                       (2 = 50.0%) {0.0%}
+4  --O                                                                       (2 = 50.0%) {50.0%}
+5  ... 
+
+Histogram: HttpCache.Pattern.Image recorded 6 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  ------O                                                                   (6 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: HttpCache.Pattern.JavaScript recorded 14 samples, mean = 4.8 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 7.1%) {0.0%}
+3  ... 
+5  -------------O                                                            (13 = 92.9%) {7.1%}
+6  ... 
+
+Histogram: HttpCache.Pattern.MainFrameHTML recorded 2 samples, mean = 5.0 (flags = 0x1)
+0  ... 
+5  --O                                                                       (2 = 100.0%) {0.0%}
+6  ... 
+
+Histogram: HttpCache.Pattern.NonTinyImage recorded 6 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  ------O                                                                   (6 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: HttpCache.ValidationCause recorded 28 samples, mean = 3.9 (flags = 0x1)
+0  ... 
+3  ---O                                                                      (3 = 10.7%) {0.0%}
+4  -------------------------O                                                (25 = 89.3%) {10.7%}
+5  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: ImportantFile.FileReplaceRetryCount recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ImportantFile.SerializationDuration recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: NQE.CachedNetworkQualityAvailable recorded 2 samples, mean = 0.5 (flags = 0x1)
+0  -O                                                                        (1 = 50.0%)
+1  -O                                                                        (1 = 50.0%) {50.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: NQE.EffectiveConnectionType.OnECTComputation recorded 15 samples, mean = 5.0 (flags = 0x1)
+0  ... 
+5  ---------------O                                                          (15 = 100.0%) {0.0%}
+6  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: NQE.Kbps.ObservationSource recorded 7 samples, mean = 1.0
+0  -----O                                                                    (5 = 71.4%)
+1  ... 
+3  -O                                                                        (1 = 14.3%) {71.4%}
+4  -O                                                                        (1 = 14.3%) {85.7%}
+5  ... 
+
+Histogram: NQE.Kbps.OnECTComputation recorded 13 samples, mean = 10946.1 (flags = 0x1)
+0      ... 
+1347   ------O                                                                   (6 = 46.2%) {0.0%}
+1774   ---O                                                                      (3 = 23.1%) {46.2%}
+2336   ... 
+27864  ----O                                                                     (4 = 30.8%) {69.2%}
+36699  ... 
+
+Histogram: NQE.MainFrame.EffectiveConnectionType recorded 2 samples, mean = 5.0
+0  ... 
+5  --O                                                                       (2 = 100.0%) {0.0%}
+6  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: NQE.MainFrame.Kbps.Percentile50 recorded 2 samples, mean = 1600.0
+0     ... 
+1347  --O                                                                       (2 = 100.0%) {0.0%}
+1774  ... 
+
+Histogram: NQE.MainFrame.RTT.Percentile50 recorded 2 samples, mean = 175.0
+0    ... 
+160  --O                                                                       (2 = 100.0%) {0.0%}
+190  ... 
+
+Histogram: NQE.MainFrame.TransportRTT.Percentile50 recorded 2 samples, mean = 125.0
+0    ... 
+114  --O                                                                       (2 = 100.0%) {0.0%}
+135  ... 
+
+Histogram: NQE.Prefs.ReadCount recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: NQE.Prefs.ReadSize recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: NQE.Prefs.WriteCount recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: NQE.RTT.ObservationSource recorded 30 samples, mean = 0.7 (flags = 0x1)
+0  --------------------------O                                               (26 = 86.7%)
+1  ... 
+3  -O                                                                        (1 = 3.3%) {86.7%}
+4  -O                                                                        (1 = 3.3%) {90.0%}
+5  O                                                                         (0 = 0.0%) {93.3%}
+6  -O                                                                        (1 = 3.3%) {93.3%}
+7  -O                                                                        (1 = 3.3%) {96.7%}
+8  ... 
+
+Histogram: NQE.RTT.OnECTComputation recorded 15 samples, mean = 95.9 (flags = 0x1)
+0    ... 
+10   --O                                                                       (2 = 13.3%) {0.0%}
+12   ... 
+24   -O                                                                        (1 = 6.7%) {13.3%}
+29   O                                                                         (0 = 0.0%) {20.0%}
+34   -O                                                                        (1 = 6.7%) {20.0%}
+40   --O                                                                       (2 = 13.3%) {26.7%}
+48   ... 
+114  -----O                                                                    (5 = 33.3%) {40.0%}
+135  O                                                                         (0 = 0.0%) {73.3%}
+160  ----O                                                                     (4 = 26.7%) {73.3%}
+190  ... 
+
+Histogram: NQE.ThroughputObservation.NotHanging recorded 5 samples, mean = 51156.0
+0      ... 
+12196  -O                                                                        (1 = 20.0%) {0.0%}
+16063  -O                                                                        (1 = 20.0%) {20.0%}
+21156  O                                                                         (0 = 0.0%) {40.0%}
+27864  -O                                                                        (1 = 20.0%) {40.0%}
+36699  ... 
+83848  --O                                                                       (2 = 40.0%) {60.0%}
+110434 ... 
+
+Histogram: NQE.TransportRTT.OnECTComputation recorded 14 samples, mean = 105.0 (flags = 0x1)
+0    ... 
+48   ----O                                                                     (4 = 28.6%) {0.0%}
+57   ... 
+114  ----------O                                                               (10 = 71.4%) {28.6%}
+135  ... 
+
+Histogram: Net.AlternativeServiceTypeForRequest recorded 33 samples, mean = 0.0 (flags = 0x1)
+0  ---------------------------------O                                        (33 = 100.0%)
+1  ... 
+
+Histogram: Net.CertVerifier_First_Job_Latency recorded 1 samples, mean = 1067.0 (flags = 0x1)
+0     ... 
+1065  -O                                                                        (1 = 100.0%) {0.0%}
+1206  ... 
+
+Histogram: Net.CertVerifier_Job_Latency recorded 2 samples, mean = 562.5 (flags = 0x1)
+0     ... 
+54    -O                                                                        (1 = 50.0%) {0.0%}
+61    ... 
+1065  -O                                                                        (1 = 50.0%) {50.0%}
+1206  ... 
+
+Histogram: Net.Certificate.IgnoreCertificateErrorsSPKIListPresent recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.Certificate.IgnoreErrors recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Net.Certificate.TrustAnchor.Request recorded 29 samples (flags = 0x1)
+178  ---O                                                                      (3 = 10.3%)
+200  --------------------------O                                               (26 = 89.7%)
+
+Histogram: Net.CertificateTransparency.ConnectionComplianceStatus2.SSL recorded 4 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  ----O                                                                     (4 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: Net.CertificateTransparency.RequestComplianceStatus recorded 29 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -----------------------------O                                            (29 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: Net.Cors.AccessCheckResult recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Net.CountOfQuicServerInfos recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.DNS.Request.TotalTime recorded 98 samples, mean = 1.3 (flags = 0x1)
+0   ------------------------------------------------------------------------O (93 = 94.9%)
+10  O                                                                         (0 = 0.0%) {94.9%}
+12  -O                                                                        (1 = 1.0%) {94.9%}
+15  -O                                                                        (1 = 1.0%) {95.9%}
+18  -O                                                                        (1 = 1.0%) {96.9%}
+22  -O                                                                        (1 = 1.0%) {98.0%}
+27  ... 
+41  -O                                                                        (1 = 1.0%) {99.0%}
+50  ... 
+
+Histogram: Net.DNS.Request.TotalTimeAsync recorded 7 samples, mean = 18.3 (flags = 0x1)
+0   --O                                                                       (2 = 28.6%)
+10  O                                                                         (0 = 0.0%) {28.6%}
+12  -O                                                                        (1 = 14.3%) {28.6%}
+15  -O                                                                        (1 = 14.3%) {42.9%}
+18  -O                                                                        (1 = 14.3%) {57.1%}
+22  -O                                                                        (1 = 14.3%) {71.4%}
+27  ... 
+41  -O                                                                        (1 = 14.3%) {85.7%}
+50  ... 
+
+Histogram: Net.DNS.ResolveCategory recorded 6 samples, mean = 0.0 (flags = 0x1)
+0  ------O                                                                   (6 = 100.0%)
+1  ... 
+
+Histogram: Net.DNS.ResolveSuccessTime recorded 6 samples, mean = 15.8 (flags = 0x1)
+0   ... 
+5   -O                                                                        (1 = 16.7%) {0.0%}
+6   ... 
+8   -O                                                                        (1 = 16.7%) {16.7%}
+9   ... 
+12  -O                                                                        (1 = 16.7%) {33.3%}
+14  -O                                                                        (1 = 16.7%) {50.0%}
+16  ... 
+21  -O                                                                        (1 = 16.7%) {66.7%}
+24  ... 
+32  -O                                                                        (1 = 16.7%) {83.3%}
+37  ... 
+
+Histogram: Net.DNS.SecureDnsMode.Automatic.ResolveTime recorded 6 samples, mean = 15.8 (flags = 0x1)
+0   ... 
+5   -O                                                                        (1 = 16.7%) {0.0%}
+6   O                                                                         (0 = 0.0%) {16.7%}
+8   -O                                                                        (1 = 16.7%) {16.7%}
+10  O                                                                         (0 = 0.0%) {33.3%}
+13  --O                                                                       (2 = 33.3%) {33.3%}
+16  O                                                                         (0 = 0.0%) {66.7%}
+20  -O                                                                        (1 = 16.7%) {66.7%}
+25  O                                                                         (0 = 0.0%) {83.3%}
+32  -O                                                                        (1 = 16.7%) {83.3%}
+41  ... 
+
+Histogram: Net.DNS.UpgradeConfig.HasPublicInsecureNameserver recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.DNS.UpgradeConfig.InsecureUpgradeSucceeded recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.DNS_Resolution_And_TCP_Connection_Latency2 recorded 4 samples, mean = 19.0 (flags = 0x1)
+0   ... 
+12  -O                                                                        (1 = 25.0%) {0.0%}
+14  O                                                                         (0 = 0.0%) {25.0%}
+16  -O                                                                        (1 = 25.0%) {25.0%}
+18  O                                                                         (0 = 0.0%) {50.0%}
+20  -O                                                                        (1 = 25.0%) {50.0%}
+23  O                                                                         (0 = 0.0%) {75.0%}
+26  -O                                                                        (1 = 25.0%) {75.0%}
+29  ... 
+
+Histogram: Net.ExpectCT.EntriesOnLoad recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.HttpJob.PrefilterBytesRead recorded 44 samples, mean = 17235.4 (flags = 0x1)
+0      ------O                                                                   (6 = 13.6%)
+1      ... 
+56     ----O                                                                     (4 = 9.1%) {13.6%}
+80     O                                                                         (0 = 0.0%) {22.7%}
+115    ----O                                                                     (4 = 9.1%) {22.7%}
+165    --O                                                                       (2 = 4.5%) {31.8%}
+237    ... 
+700    ----O                                                                     (4 = 9.1%) {36.4%}
+1004   O                                                                         (0 = 0.0%) {45.5%}
+1440   --O                                                                       (2 = 4.5%) {45.5%}
+2065   --O                                                                       (2 = 4.5%) {50.0%}
+2961   ... 
+6089   --O                                                                       (2 = 4.5%) {54.5%}
+8732   ----O                                                                     (4 = 9.1%) {59.1%}
+12523  --O                                                                       (2 = 4.5%) {68.2%}
+17959  O                                                                         (0 = 0.0%) {72.7%}
+25755  --O                                                                       (2 = 4.5%) {72.7%}
+36935  ----O                                                                     (4 = 9.1%) {77.3%}
+52968  ----O                                                                     (4 = 9.1%) {86.4%}
+75961  --O                                                                       (2 = 4.5%) {95.5%}
+108935 ... 
+
+Histogram: Net.HttpJob.PrefilterBytesRead.Cache recorded 14 samples, mean = 10919.7 (flags = 0x1)
+0      --O                                                                       (2 = 14.3%)
+1      ... 
+700    ----O                                                                     (4 = 28.6%) {14.3%}
+1004   ... 
+6089   --O                                                                       (2 = 14.3%) {42.9%}
+8732   --O                                                                       (2 = 14.3%) {57.1%}
+12523  --O                                                                       (2 = 14.3%) {71.4%}
+17959  ... 
+36935  --O                                                                       (2 = 14.3%) {85.7%}
+52968  ... 
+
+Histogram: Net.HttpJob.PrefilterBytesRead.Net recorded 30 samples, mean = 20182.7 (flags = 0x1)
+0      ----O                                                                     (4 = 13.3%)
+1      ... 
+56     ----O                                                                     (4 = 13.3%) {13.3%}
+80     O                                                                         (0 = 0.0%) {26.7%}
+115    ----O                                                                     (4 = 13.3%) {26.7%}
+165    --O                                                                       (2 = 6.7%) {40.0%}
+237    ... 
+1440   --O                                                                       (2 = 6.7%) {46.7%}
+2065   --O                                                                       (2 = 6.7%) {53.3%}
+2961   ... 
+8732   --O                                                                       (2 = 6.7%) {60.0%}
+12523  ... 
+25755  --O                                                                       (2 = 6.7%) {66.7%}
+36935  --O                                                                       (2 = 6.7%) {73.3%}
+52968  ----O                                                                     (4 = 13.3%) {80.0%}
+75961  --O                                                                       (2 = 6.7%) {93.3%}
+108935 ... 
+
+Histogram: Net.HttpJob.TotalTime recorded 44 samples, mean = 319.8 (flags = 0x1)
+0     O                                                                         (0 = 0.0%)
+1     -O                                                                        (1 = 2.3%) {0.0%}
+2     -O                                                                        (1 = 2.3%) {2.3%}
+3     ... 
+24    ----O                                                                     (4 = 9.1%) {4.5%}
+29    --O                                                                       (2 = 4.5%) {13.6%}
+34    ... 
+57    ----O                                                                     (4 = 9.1%) {18.2%}
+68    --O                                                                       (2 = 4.5%) {27.3%}
+81    -------O                                                                  (7 = 15.9%) {31.8%}
+96    --------O                                                                 (8 = 18.2%) {47.7%}
+114   ---O                                                                      (3 = 6.8%) {65.9%}
+135   ----O                                                                     (4 = 9.1%) {72.7%}
+160   --O                                                                       (2 = 4.5%) {81.8%}
+190   ... 
+1062  --O                                                                       (2 = 4.5%) {86.4%}
+1262  ... 
+1782  ---O                                                                      (3 = 6.8%) {90.9%}
+2117  -O                                                                        (1 = 2.3%) {97.7%}
+2516  ... 
+
+Histogram: Net.HttpJob.TotalTimeCached recorded 14 samples, mean = 81.5 (flags = 0x1)
+0    O                                                                         (0 = 0.0%)
+1    -O                                                                        (1 = 7.1%) {0.0%}
+2    -O                                                                        (1 = 7.1%) {7.1%}
+3    ... 
+24   ----O                                                                     (4 = 28.6%) {14.3%}
+29   --O                                                                       (2 = 14.3%) {42.9%}
+34   ... 
+135  ----O                                                                     (4 = 28.6%) {57.1%}
+160  --O                                                                       (2 = 14.3%) {85.7%}
+190  ... 
+
+Histogram: Net.HttpJob.TotalTimeCancel recorded 6 samples, mean = 1418.0 (flags = 0x1)
+0     O                                                                         (0 = 0.0%)
+1     -O                                                                        (1 = 16.7%) {0.0%}
+2     -O                                                                        (1 = 16.7%) {16.7%}
+3     ... 
+1782  ---O                                                                      (3 = 50.0%) {33.3%}
+2117  -O                                                                        (1 = 16.7%) {83.3%}
+2516  ... 
+
+Histogram: Net.HttpJob.TotalTimeNotCached recorded 30 samples, mean = 431.0 (flags = 0x1)
+0     ... 
+57    ----O                                                                     (4 = 13.3%) {0.0%}
+68    --O                                                                       (2 = 6.7%) {13.3%}
+81    -------O                                                                  (7 = 23.3%) {20.0%}
+96    --------O                                                                 (8 = 26.7%) {43.3%}
+114   ---O                                                                      (3 = 10.0%) {70.0%}
+135   ... 
+1062  --O                                                                       (2 = 6.7%) {80.0%}
+1262  ... 
+1782  ---O                                                                      (3 = 10.0%) {86.7%}
+2117  -O                                                                        (1 = 3.3%) {96.7%}
+2516  ... 
+
+Histogram: Net.HttpJob.TotalTimeSuccess recorded 38 samples, mean = 146.4 (flags = 0x1)
+0     ... 
+24    ----O                                                                     (4 = 10.5%) {0.0%}
+29    --O                                                                       (2 = 5.3%) {10.5%}
+34    ... 
+57    ----O                                                                     (4 = 10.5%) {15.8%}
+68    --O                                                                       (2 = 5.3%) {26.3%}
+81    -------O                                                                  (7 = 18.4%) {31.6%}
+96    --------O                                                                 (8 = 21.1%) {50.0%}
+114   ---O                                                                      (3 = 7.9%) {71.1%}
+135   ----O                                                                     (4 = 10.5%) {78.9%}
+160   --O                                                                       (2 = 5.3%) {89.5%}
+190   ... 
+1062  --O                                                                       (2 = 5.3%) {94.7%}
+1262  ... 
+
+Histogram: Net.HttpJob.TotalTimeSuccess.Priority2 recorded 8 samples, mean = 36.5 (flags = 0x1)
+0   ... 
+24  ----O                                                                     (4 = 50.0%) {0.0%}
+29  --O                                                                       (2 = 25.0%) {50.0%}
+34  ... 
+57  --O                                                                       (2 = 25.0%) {75.0%}
+68  ... 
+
+Histogram: Net.HttpJob.TotalTimeSuccess.Priority4 recorded 22 samples, mean = 93.9 (flags = 0x1)
+0    ... 
+57   --O                                                                       (2 = 9.1%) {0.0%}
+68   --O                                                                       (2 = 9.1%) {9.1%}
+81   -------O                                                                  (7 = 31.8%) {18.2%}
+96   --------O                                                                 (8 = 36.4%) {50.0%}
+114  ---O                                                                      (3 = 13.6%) {86.4%}
+135  ... 
+
+Histogram: Net.HttpJob.TotalTimeSuccess.Priority5 recorded 8 samples, mean = 400.9 (flags = 0x1)
+0     ... 
+135   ----O                                                                     (4 = 50.0%) {0.0%}
+160   --O                                                                       (2 = 25.0%) {50.0%}
+190   ... 
+1062  --O                                                                       (2 = 25.0%) {75.0%}
+1262  ... 
+
+Histogram: Net.HttpResponseCode recorded 29 samples, mean = 210.8 (flags = 0x1)
+0    ... 
+200  --------------------------O                                               (26 = 89.7%) {0.0%}
+201  ... 
+304  ---O                                                                      (3 = 10.3%) {89.7%}
+305  ... 
+
+Histogram: Net.HttpServerProperties.CountOfServers recorded 1 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: Net.HttpTimeToFirstByte recorded 44 samples, mean = 319.6 (flags = 0x1)
+0     --O                                                                       (2 = 4.5%)
+10    ... 
+22    --O                                                                       (2 = 4.5%) {4.5%}
+27    O                                                                         (0 = 0.0%) {9.1%}
+33    ---O                                                                      (3 = 6.8%) {9.1%}
+41    -O                                                                        (1 = 2.3%) {15.9%}
+50    --O                                                                       (2 = 4.5%) {18.2%}
+61    -O                                                                        (1 = 2.3%) {22.7%}
+75    ------------O                                                             (12 = 27.3%) {25.0%}
+92    ---------O                                                                (9 = 20.5%) {52.3%}
+113   O                                                                         (0 = 0.0%) {72.7%}
+139   ----O                                                                     (4 = 9.1%) {72.7%}
+171   -O                                                                        (1 = 2.3%) {81.8%}
+210   -O                                                                        (1 = 2.3%) {84.1%}
+258   ... 
+1081  --O                                                                       (2 = 4.5%) {86.4%}
+1326  ... 
+1996  ----O                                                                     (4 = 9.1%) {90.9%}
+2449  ... 
+
+Histogram: Net.KeepaliveStatisticsRecorder.PeakInflightRequests2 recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.KeepaliveStatisticsRecorder.PeakInflightRequestsPerTopLevelFrame recorded 12 samples, mean = 0.0 (flags = 0x1)
+0  ------------O                                                             (12 = 100.0%)
+1  ... 
+
+Histogram: Net.MainFrameNoStore recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Net.NotifyAddrChangeFailures recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.NumQuicSessionsAtShutdown recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Net.Port.SlipstreamRestricted recorded 33 samples, mean = 0.0 (flags = 0x1)
+0  ---------------------------------O                                        (33 = 100.0%)
+1  ... 
+
+Histogram: Net.QuicSession.CloseAllSessionsError recorded 2 samples (flags = 0x1)
+3  --O                                                                       (2 = 100.0%)
+
+Histogram: Net.QuicSession.FinchConfigIsValid recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Net.RedirectChainLength recorded 44 samples, mean = 0.0 (flags = 0x1)
+0  --------------------------------------------O                             (44 = 100.0%)
+1  ... 
+
+Histogram: Net.RestrictedCookieManager.SiteForCookiesOK recorded 110 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ------------------------------------------------------------------------O (110 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Net.RestrictedCookieManager.TopFrameOriginOK recorded 110 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ------------------------------------------------------------------------O (110 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Net.SSLCertVerificationTime recorded 4 samples, mean = 295.5 (flags = 0x1)
+0     -O                                                                        (1 = 25.0%)
+1     ... 
+57    --O                                                                       (2 = 50.0%) {25.0%}
+68    ... 
+1062  -O                                                                        (1 = 25.0%) {75.0%}
+1262  ... 
+
+Histogram: Net.SSLHandshakeDetails recorded 4 samples, mean = 6.0 (flags = 0x1)
+0  ... 
+6  ----O                                                                     (4 = 100.0%) {0.0%}
+7  ... 
+
+Histogram: Net.SSLLegacyCryptoFallback recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: Net.SSLNegotiatedAlpnProtocol recorded 4 samples, mean = 1.2 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ---O                                                                      (3 = 75.0%) {0.0%}
+2  -O                                                                        (1 = 25.0%) {75.0%}
+3  ... 
+
+Histogram: Net.SSLSignatureAlgorithm recorded 4 samples (flags = 0x1)
+1027  ---O                                                                      (3 = 75.0%)
+2052  -O                                                                        (1 = 25.0%)
+
+Histogram: Net.SSLVersion recorded 4 samples, mean = 6.0 (flags = 0x1)
+0  ... 
+6  ----O                                                                     (4 = 100.0%) {0.0%}
+7  ... 
+
+Histogram: Net.SSL_CipherSuite recorded 4 samples (flags = 0x1)
+4866  ----O                                                                     (4 = 100.0%)
+
+Histogram: Net.SSL_Connection_Error recorded 4 samples (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+
+Histogram: Net.SSL_Connection_Latency_2 recorded 4 samples, mean = 334.5 (flags = 0x1)
+0     ... 
+75    --O                                                                       (2 = 50.0%) {0.0%}
+83    O                                                                         (0 = 0.0%) {50.0%}
+92    -O                                                                        (1 = 25.0%) {50.0%}
+101   ... 
+1064  -O                                                                        (1 = 25.0%) {75.0%}
+1174  ... 
+
+Histogram: Net.SSL_KeyExchange.ECDHE recorded 4 samples (flags = 0x1)
+29  ----O                                                                     (4 = 100.0%)
+
+Histogram: Net.SiteDomainIsSafe recorded 1434 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ------------------------------------------------------------------------O (1434 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Net.SpdyHeadersCompressionPercentage recorded 26 samples, mean = 88.9 (flags = 0x1)
+0   ... 
+41  -O                                                                        (1 = 3.8%) {0.0%}
+42  ... 
+75  -O                                                                        (1 = 3.8%) {3.8%}
+76  ... 
+85  -O                                                                        (1 = 3.8%) {7.7%}
+86  O                                                                         (0 = 0.0%) {11.5%}
+87  -O                                                                        (1 = 3.8%) {11.5%}
+88  O                                                                         (0 = 0.0%) {15.4%}
+89  -O                                                                        (1 = 3.8%) {15.4%}
+90  -------O                                                                  (7 = 26.9%) {19.2%}
+91  --O                                                                       (2 = 7.7%) {46.2%}
+92  O                                                                         (0 = 0.0%) {53.8%}
+93  -------O                                                                  (7 = 26.9%) {53.8%}
+94  ----O                                                                     (4 = 15.4%) {80.8%}
+95  -O                                                                        (1 = 3.8%) {96.2%}
+96  ... 
+
+Histogram: Net.SpdyResponseCode recorded 26 samples (flags = 0x1)
+200  --------------------------O                                               (26 = 100.0%)
+
+Histogram: Net.SpdySession.ClosedOnError recorded 1 samples (flags = 0x1)
+3  -O                                                                        (1 = 100.0%)
+
+Histogram: Net.SpdySession.CreateStreamWithSocketConnected recorded 26 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --------------------------O                                               (26 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Net.SpdySession.PushedAndUnclaimedBytes recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.SpdySession.PushedBytes recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.SpdySession.ServerSupportsWebSocket recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.SpdySessionGet recorded 26 samples, mean = 1.1 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -------------------------O                                                (25 = 96.2%) {0.0%}
+2  O                                                                         (0 = 0.0%) {96.2%}
+3  -O                                                                        (1 = 3.8%) {96.2%}
+4  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Net.SpdyStreamsAbandonedPerSession recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.SpdyStreamsPerSession recorded 1 samples, mean = 26.0 (flags = 0x1)
+0   ... 
+25  -O                                                                        (1 = 100.0%) {0.0%}
+27  ... 
+
+Histogram: Net.SpdyStreamsPushedAndClaimedPerSession recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.SpdyStreamsPushedPerSession recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.TCP_Connection_Latency recorded 4 samples, mean = 6.8 (flags = 0x1)
+0   ... 
+3   -O                                                                        (1 = 25.0%) {0.0%}
+4   --O                                                                       (2 = 50.0%) {25.0%}
+5   ... 
+16  -O                                                                        (1 = 25.0%) {75.0%}
+18  ... 
+
+Histogram: Net.TCP_Connection_Latency_IPv4_No_Race recorded 4 samples, mean = 6.8 (flags = 0x1)
+0   ... 
+3   -O                                                                        (1 = 25.0%) {0.0%}
+4   --O                                                                       (2 = 50.0%) {25.0%}
+5   ... 
+16  -O                                                                        (1 = 25.0%) {75.0%}
+18  ... 
+
+Histogram: Net.TcpConnectAttempt.Latency.Error recorded 8 samples, mean = 2045.6 (flags = 0x1)
+0     ... 
+1996  --------O                                                                 (8 = 100.0%) {0.0%}
+2449  ... 
+
+Histogram: Net.TcpConnectAttempt.Latency.Success recorded 4 samples, mean = 6.0 (flags = 0x1)
+0   ---O                                                                      (3 = 75.0%)
+10  ... 
+15  -O                                                                        (1 = 25.0%) {75.0%}
+18  ... 
+
+Histogram: Net.TcpConnectAttempt.LatencyPercentRTT.Error recorded 8 samples, mean = 2676.9 (flags = 0x1)
+0     ... 
+1404  ----O                                                                     (4 = 50.0%) {0.0%}
+1757  ... 
+3446  ----O                                                                     (4 = 50.0%) {50.0%}
+4313  ... 
+
+Histogram: Net.TcpConnectAttempt.LatencyPercentRTT.Success recorded 4 samples, mean = 5.0 (flags = 0x1)
+0   ... 
+2   -O                                                                        (1 = 25.0%) {0.0%}
+3   --O                                                                       (2 = 50.0%) {25.0%}
+4   ... 
+10  -O                                                                        (1 = 25.0%) {75.0%}
+13  ... 
+
+Histogram: Net.UDPSocketWinClose recorded 7 samples, mean = 0.1 (flags = 0x1)
+0  ------O                                                                   (6 = 85.7%)
+1  -O                                                                        (1 = 14.3%) {85.7%}
+2  ... 
+
+Histogram: Net.URLRequest.ReferrerHasInformativePath.CrossOrigin recorded 16 samples, mean = 0.0 (flags = 0x1)
+0  ----------------O                                                         (16 = 100.0%)
+1  ... 
+
+Histogram: Net.URLRequest.ReferrerHasInformativePath.SameOrigin recorded 28 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ----------------------------O                                             (28 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Net.URLRequest.ReferrerPolicyForRequest.CrossOrigin recorded 16 samples, mean = 0.8 (flags = 0x1)
+0  ----O                                                                     (4 = 25.0%)
+1  ------------O                                                             (12 = 75.0%) {25.0%}
+2  ... 
+
+Histogram: Net.URLRequest.ReferrerPolicyForRequest.SameOrigin recorded 28 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ----------------------------O                                             (28 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: NetworkService.ConcerningRequestHeader.HeaderPresentOnStart recorded 26 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --------------------------O                                               (26 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: NetworkService.ConcerningRequestHeader.PresentOnStart recorded 40 samples, mean = 0.6 (flags = 0x1)
+0  --------------O                                                           (14 = 35.0%)
+1  --------------------------O                                               (26 = 65.0%) {35.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: NetworkService.CorsForcedOffForIsolatedWorldOrigin recorded 38 samples, mean = 0.0 (flags = 0x1)
+0  --------------------------------------O                                   (38 = 100.0%)
+1  ... 
+
+Histogram: NetworkService.CrossOriginResourcePolicy.Result recorded 34 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------------------O                                       (34 = 100.0%)
+1  ... 
+
+Histogram: NetworkService.URLLoader.RequestInitiatorOriginLockCompatibility recorded 40 samples, mean = 2.8 (flags = 0x1)
+0  --O                                                                       (2 = 5.0%)
+1  ... 
+3  --------------------------------------O                                   (38 = 95.0%) {5.0%}
+4  ... 
+
+Histogram: NetworkService.URLLoaderFactory.OriginHeaderSameAsRequestOrigin recorded 14 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --------------O                                                           (14 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: ReportingAndNEL.InitializeDBOutcome recorded 1 samples, mean = 4.0 (flags = 0x1)
+0  ... 
+4  -O                                                                        (1 = 100.0%) {0.0%}
+5  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: ReportingAndNEL.NumberOfLoadedNELPolicies recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ReportingAndNEL.TimeInitializeDB recorded 1 samples, mean = 7.0 (flags = 0x1)
+0  ... 
+7  -O                                                                        (1 = 100.0%) {0.0%}
+9  ... 
+
+Histogram: ResourceScheduler.ActiveSchedulerClientsCount recorded 12 samples, mean = 0.2 (flags = 0x1)
+0  ----------O                                                               (10 = 83.3%)
+1  --O                                                                       (2 = 16.7%) {83.3%}
+2  ... 
+
+Histogram: ResourceScheduler.NonDelayableLastEndToNonDelayableStart recorded 12 samples, mean = 1797.5
+0     ... 
+61    --O                                                                       (2 = 16.7%) {0.0%}
+75    ... 
+1996  ----------O                                                               (10 = 83.3%) {16.7%}
+2449  ... 
+
+Histogram: ResourceScheduler.NonDelayableLastEndToNonDelayableStart.NonDelayableNotInFlight recorded 4 samples, mean = 1089.8
+0     ... 
+61    --O                                                                       (2 = 50.0%) {0.0%}
+75    ... 
+1996  --O                                                                       (2 = 50.0%) {50.0%}
+2449  ... 
+
+Histogram: ResourceScheduler.NonDelayableLastStartOrEndToNonDelayableStart recorded 36 samples, mean = 125.0 (flags = 0x1)
+0     ---------------------------O                                              (27 = 75.0%)
+10    -O                                                                        (1 = 2.8%) {75.0%}
+12    -O                                                                        (1 = 2.8%) {77.8%}
+15    O                                                                         (0 = 0.0%) {80.6%}
+18    -O                                                                        (1 = 2.8%) {80.6%}
+22    ... 
+33    -O                                                                        (1 = 2.8%) {83.3%}
+41    -O                                                                        (1 = 2.8%) {86.1%}
+50    O                                                                         (0 = 0.0%) {88.9%}
+61    --O                                                                       (2 = 5.6%) {88.9%}
+75    ... 
+1996  --O                                                                       (2 = 5.6%) {94.4%}
+2449  ... 
+
+Histogram: ResourceScheduler.NonDelayableLastStartToNonDelayableStart recorded 36 samples, mean = 135.3 (flags = 0x1)
+0     ---------------------------O                                              (27 = 75.0%)
+10    -O                                                                        (1 = 2.8%) {75.0%}
+12    -O                                                                        (1 = 2.8%) {77.8%}
+15    O                                                                         (0 = 0.0%) {80.6%}
+18    -O                                                                        (1 = 2.8%) {80.6%}
+22    ... 
+33    -O                                                                        (1 = 2.8%) {83.3%}
+41    -O                                                                        (1 = 2.8%) {86.1%}
+50    ... 
+210   -O                                                                        (1 = 2.8%) {88.9%}
+258   -O                                                                        (1 = 2.8%) {91.7%}
+317   ... 
+1996  --O                                                                       (2 = 5.6%) {94.4%}
+2449  ... 
+
+Histogram: ResourceScheduler.NonDelayableLastStartToNonDelayableStart.NonDelayableInFlight recorded 32 samples, mean = 4.4 (flags = 0x1)
+0   ---------------------------O                                              (27 = 84.4%)
+10  -O                                                                        (1 = 3.1%) {84.4%}
+12  -O                                                                        (1 = 3.1%) {87.5%}
+15  O                                                                         (0 = 0.0%) {90.6%}
+18  -O                                                                        (1 = 3.1%) {90.6%}
+22  ... 
+33  -O                                                                        (1 = 3.1%) {93.8%}
+41  -O                                                                        (1 = 3.1%) {96.9%}
+50  ... 
+
+Histogram: ResourceScheduler.NumDelayableRequestsInFlightAtStart.NonDelayable recorded 40 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------------------------O                                 (40 = 100.0%)
+1  ... 
+
+Histogram: ResourceScheduler.PeakDelayableRequestsInFlight.NonDelayable recorded 40 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------------------------O                                 (40 = 100.0%)
+1  ... 
+
+Histogram: ResourceScheduler.RequestQueuingDuration.Priority2 recorded 8 samples, mean = 0.0 (flags = 0x1)
+0  --------O                                                                 (8 = 100.0%)
+1  ... 
+
+Histogram: ResourceScheduler.RequestQueuingDuration.Priority4 recorded 22 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------O                                                   (22 = 100.0%)
+1  ... 
+
+Histogram: ResourceScheduler.RequestQueuingDuration.Priority5 recorded 10 samples, mean = 0.0 (flags = 0x1)
+0  ----------O                                                               (10 = 100.0%)
+1  ... 
+
+Histogram: ResourceScheduler.RequestsCount.All recorded 40 samples, mean = 5.4 (flags = 0x1)
+0   O                                                                         (0 = 0.0%)
+1   --------O                                                                 (8 = 20.0%) {0.0%}
+2   ----O                                                                     (4 = 10.0%) {20.0%}
+3   ----O                                                                     (4 = 10.0%) {30.0%}
+4   ----O                                                                     (4 = 10.0%) {40.0%}
+5   ----O                                                                     (4 = 10.0%) {50.0%}
+6   --O                                                                       (2 = 5.0%) {60.0%}
+7   --O                                                                       (2 = 5.0%) {65.0%}
+8   --O                                                                       (2 = 5.0%) {70.0%}
+9   --O                                                                       (2 = 5.0%) {75.0%}
+10  --O                                                                       (2 = 5.0%) {80.0%}
+11  --O                                                                       (2 = 5.0%) {85.0%}
+12  --O                                                                       (2 = 5.0%) {90.0%}
+13  --O                                                                       (2 = 5.0%) {95.0%}
+14  ... 
+
+Histogram: ResourceScheduler.RequestsCount.Delayable recorded 40 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------------------------O                                 (40 = 100.0%)
+1  ... 
+
+Histogram: ResourceScheduler.RequestsCount.GlobalAll recorded 40 samples, mean = 10.3 (flags = 0x1)
+0   O                                                                         (0 = 0.0%)
+1   ----O                                                                     (4 = 10.0%) {0.0%}
+2   ----O                                                                     (4 = 10.0%) {10.0%}
+3   --O                                                                       (2 = 5.0%) {20.0%}
+4   --O                                                                       (2 = 5.0%) {25.0%}
+5   --O                                                                       (2 = 5.0%) {30.0%}
+6   --O                                                                       (2 = 5.0%) {35.0%}
+7   --O                                                                       (2 = 5.0%) {40.0%}
+8   --O                                                                       (2 = 5.0%) {45.0%}
+9   --O                                                                       (2 = 5.0%) {50.0%}
+10  --O                                                                       (2 = 5.0%) {55.0%}
+11  -O                                                                        (1 = 2.5%) {60.0%}
+12  -O                                                                        (1 = 2.5%) {62.5%}
+13  -O                                                                        (1 = 2.5%) {65.0%}
+14  -O                                                                        (1 = 2.5%) {67.5%}
+15  -O                                                                        (1 = 2.5%) {70.0%}
+16  -O                                                                        (1 = 2.5%) {72.5%}
+17  -O                                                                        (1 = 2.5%) {75.0%}
+18  -O                                                                        (1 = 2.5%) {77.5%}
+19  -O                                                                        (1 = 2.5%) {80.0%}
+20  -O                                                                        (1 = 2.5%) {82.5%}
+21  -O                                                                        (1 = 2.5%) {85.0%}
+22  -O                                                                        (1 = 2.5%) {87.5%}
+23  -O                                                                        (1 = 2.5%) {90.0%}
+24  -O                                                                        (1 = 2.5%) {92.5%}
+25  -O                                                                        (1 = 2.5%) {95.0%}
+26  -O                                                                        (1 = 2.5%) {97.5%}
+28  ... 
+
+Histogram: ResourceScheduler.RequestsCount.GlobalDelayable recorded 40 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------------------------O                                 (40 = 100.0%)
+1  ... 
+
+Histogram: ResourceScheduler.RequestsCount.GlobalLayoutBlocking recorded 40 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------------------------O                                 (40 = 100.0%)
+1  ... 
+
+Histogram: ResourceScheduler.RequestsCount.GlobalNonDelayable recorded 40 samples, mean = 10.3 (flags = 0x1)
+0   O                                                                         (0 = 0.0%)
+1   ----O                                                                     (4 = 10.0%) {0.0%}
+2   ----O                                                                     (4 = 10.0%) {10.0%}
+3   --O                                                                       (2 = 5.0%) {20.0%}
+4   --O                                                                       (2 = 5.0%) {25.0%}
+5   --O                                                                       (2 = 5.0%) {30.0%}
+6   --O                                                                       (2 = 5.0%) {35.0%}
+7   --O                                                                       (2 = 5.0%) {40.0%}
+8   --O                                                                       (2 = 5.0%) {45.0%}
+9   --O                                                                       (2 = 5.0%) {50.0%}
+10  --O                                                                       (2 = 5.0%) {55.0%}
+11  -O                                                                        (1 = 2.5%) {60.0%}
+12  -O                                                                        (1 = 2.5%) {62.5%}
+13  -O                                                                        (1 = 2.5%) {65.0%}
+14  -O                                                                        (1 = 2.5%) {67.5%}
+15  -O                                                                        (1 = 2.5%) {70.0%}
+16  -O                                                                        (1 = 2.5%) {72.5%}
+17  -O                                                                        (1 = 2.5%) {75.0%}
+18  -O                                                                        (1 = 2.5%) {77.5%}
+19  -O                                                                        (1 = 2.5%) {80.0%}
+20  -O                                                                        (1 = 2.5%) {82.5%}
+21  -O                                                                        (1 = 2.5%) {85.0%}
+22  -O                                                                        (1 = 2.5%) {87.5%}
+23  -O                                                                        (1 = 2.5%) {90.0%}
+24  -O                                                                        (1 = 2.5%) {92.5%}
+25  -O                                                                        (1 = 2.5%) {95.0%}
+26  -O                                                                        (1 = 2.5%) {97.5%}
+28  ... 
+
+Histogram: ResourceScheduler.RequestsCount.NonDelayable recorded 40 samples, mean = 5.4 (flags = 0x1)
+0   O                                                                         (0 = 0.0%)
+1   --------O                                                                 (8 = 20.0%) {0.0%}
+2   ----O                                                                     (4 = 10.0%) {20.0%}
+3   ----O                                                                     (4 = 10.0%) {30.0%}
+4   ----O                                                                     (4 = 10.0%) {40.0%}
+5   ----O                                                                     (4 = 10.0%) {50.0%}
+6   --O                                                                       (2 = 5.0%) {60.0%}
+7   --O                                                                       (2 = 5.0%) {65.0%}
+8   --O                                                                       (2 = 5.0%) {70.0%}
+9   --O                                                                       (2 = 5.0%) {75.0%}
+10  --O                                                                       (2 = 5.0%) {80.0%}
+11  --O                                                                       (2 = 5.0%) {85.0%}
+12  --O                                                                       (2 = 5.0%) {90.0%}
+13  --O                                                                       (2 = 5.0%) {95.0%}
+14  ... 
+
+Histogram: ResourceScheduler.RequestsCount.TotalLayoutBlocking recorded 40 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------------------------O                                 (40 = 100.0%)
+1  ... 
+
+Histogram: Security.SCTAuditing.OptIn.CacheHWM recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Settings.JsonDataReadSizeKilobytes.Network_Persistent_State recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: SharedMemory.MapBlockedForSecurity recorded 115 samples, mean = 0.0 (flags = 0x1)
+0  ------------------------------------------------------------------------O (115 = 100.0%)
+1  ... 
+
+Histogram: SiteIsolation.CORBProtection.SensitiveResource recorded 36 samples, mean = 0.0 (flags = 0x1)
+0  ------------------------------------O                                     (36 = 100.0%)
+1  ... 
+
+Histogram: SiteIsolation.ORB.ResponseHeadersHeuristic.Decision recorded 38 samples, mean = 0.6 (flags = 0x1)
+0  --------------O                                                           (14 = 36.8%)
+1  ------------------------O                                                 (24 = 63.2%) {36.8%}
+2  ... 
+
+Histogram: SiteIsolation.ORB.ResponseHeadersHeuristic.ProcessedBasedOnHeaders recorded 24 samples, mean = 12.2 (flags = 0x1)
+0   ... 
+8   ------O                                                                   (6 = 25.0%) {0.0%}
+9   ... 
+13  --------------O                                                           (14 = 58.3%) {25.0%}
+14  ... 
+16  ----O                                                                     (4 = 16.7%) {83.3%}
+17  ... 
+
+Histogram: SiteIsolation.XSD.Browser.Action recorded 72 samples, mean = 1.6 (flags = 0x1)
+0  ------------------------------------O                                     (36 = 50.0%)
+1  ... 
+3  ------------------------------O                                           (30 = 41.7%) {50.0%}
+4  ------O                                                                   (6 = 8.3%) {91.7%}
+5  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Sqlite.Stats2.Cookie recorded 0 samples (flags = 0x1)
+0 ... 
+
+Histogram: Sqlite.Stats2.ReportingAndNEL recorded 0 samples (flags = 0x1)
+0 ... 
+
+Histogram: Sqlite.Version.Cookie recorded 1 samples (flags = 0x1)
+14  -O                                                                        (1 = 100.0%)
+
+Histogram: Sqlite.Version.ReportingAndNEL recorded 1 samples (flags = 0x1)
+2  -O                                                                        (1 = 100.0%)
+
+Histogram: ThreadPool.NumTasksBeforeDetach.ContentChild.Background recorded 0 samples (flags = 0x1)
+0 ... 
+
+Histogram: ThreadPool.NumTasksBeforeDetach.ContentChild.Foreground recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: V8.Initializer.LoadV8Snapshot.Result recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: V8.Initializer.OpenV8File.Result recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+
+[1208/124553.870:VERBOSE1:document.cc(3970)] Document::DispatchUnloadEvents() URL = "https://akamai.embed.rgpub.io/wwpub-valorant-modals/tr-tr/client-promo/"
+[1208/124553.872:VERBOSE1:dispatcher.cc(558)] Num tracked contexts: 0
+[1208/124553.899:VERBOSE1:dispatcher.cc(558)] Num tracked contexts: 0
+[1208/124553.982:VERBOSE1:statistics_recorder.cc(430)] Collections of all histograms
+Histogram: Accessibility.ManuallyEnabled recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.Win.AnimationsEnabled recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Accessibility.WinAudioDescription recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinHighContrastTheme recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinJAWS recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinNVDA recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinSAToGo recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinScreenReader recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinScreenReader2 recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinStickyKeys recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinSupernova recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Accessibility.WinZoomText recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: BackgroundFetch.IncompleteFetchesOnStartup recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: BackgroundFetch.Storage.CleanupTask recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: BackgroundFetch.Storage.GetInitializationDataTask recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Browser.Responsiveness.JankyIntervalsPerThirtySeconds recorded 2 samples, mean = 0.5 (flags = 0x1)
+0  -O                                                                        (1 = 50.0%)
+1  -O                                                                        (1 = 50.0%) {50.0%}
+2  ... 
+
+Histogram: Browser.Responsiveness.JankyIntervalsPerThirtySeconds.NoSuspend recorded 2 samples, mean = 0.5 (flags = 0x1)
+0  -O                                                                        (1 = 50.0%)
+1  -O                                                                        (1 = 50.0%) {50.0%}
+2  ... 
+
+Histogram: Browser.Responsiveness.JankyIntervalsPerThirtySeconds2 recorded 2 samples, mean = 94.0 (flags = 0x1)
+0    ... 
+73   -O                                                                        (1 = 50.0%) {0.0%}
+80   ... 
+104  -O                                                                        (1 = 50.0%) {50.0%}
+114  ... 
+
+Histogram: BrowserRenderProcessHost.SpareProcessMaybeTakeAction recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: CertificateType2.BR.Intermediate.ECDSA recorded 1 samples, mean = 384.0 (flags = 0x1)
+0    ... 
+384  -O                                                                        (1 = 100.0%) {0.0%}
+385  ... 
+
+Histogram: CertificateType2.BR.Intermediate.RSA recorded 2 samples, mean = 3072.0 (flags = 0x1)
+0     ... 
+2048  -O                                                                        (1 = 50.0%) {0.0%}
+2049  ... 
+4096  -O                                                                        (1 = 50.0%) {50.0%}
+4097  ... 
+
+Histogram: CertificateType2.BR.Leaf.ECDSA recorded 1 samples, mean = 256.0 (flags = 0x1)
+0    ... 
+256  -O                                                                        (1 = 100.0%) {0.0%}
+257  ... 
+
+Histogram: CertificateType2.BR.Leaf.RSA recorded 1 samples, mean = 2048.0 (flags = 0x1)
+0     ... 
+2048  -O                                                                        (1 = 100.0%) {0.0%}
+2049  ... 
+
+Histogram: CertificateType2.BR.Root.ECDSA recorded 1 samples, mean = 384.0 (flags = 0x1)
+0    ... 
+384  -O                                                                        (1 = 100.0%) {0.0%}
+385  ... 
+
+Histogram: CertificateType2.BR.Root.RSA recorded 1 samples, mean = 4096.0 (flags = 0x1)
+0     ... 
+4096  -O                                                                        (1 = 100.0%) {0.0%}
+4097  ... 
+
+Histogram: Compositing.Browser.LayerTreeImpl.CalculateDrawPropertiesUs recorded 5 samples, mean = 35.6 (flags = 0x1)
+0   ... 
+12  -O                                                                        (1 = 20.0%) {0.0%}
+16  -O                                                                        (1 = 20.0%) {20.0%}
+21  -O                                                                        (1 = 20.0%) {40.0%}
+28  ... 
+49  -O                                                                        (1 = 20.0%) {60.0%}
+65  -O                                                                        (1 = 20.0%) {80.0%}
+86  ... 
+
+Histogram: Compositing.Browser.LayersUpdateTime recorded 5 samples, mean = 50.0 (flags = 0x1)
+0    ... 
+15   -O                                                                        (1 = 20.0%) {0.0%}
+21   O                                                                         (0 = 0.0%) {20.0%}
+29   --O                                                                       (2 = 40.0%) {20.0%}
+40   -O                                                                        (1 = 20.0%) {60.0%}
+55   ... 
+105  -O                                                                        (1 = 20.0%) {80.0%}
+146  ... 
+
+Histogram: Compositing.Browser.NumActiveLayers recorded 5 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -----O                                                                    (5 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: Compositing.Browser.NumActivePictureLayers recorded 5 samples, mean = 0.0 (flags = 0x1)
+0  -----O                                                                    (5 = 100.0%)
+1  ... 
+
+Histogram: Compositing.Browser.NumRenderSurfaces recorded 5 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -----O                                                                    (5 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: Compositing.Renderer.LayerUpdateSkippedDueToBackface recorded 15 samples, mean = 0.0 (flags = 0x1)
+0  ---------------O                                                          (15 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.DefaultAutoplaySetting recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: ContentSettings.DefaultCookiesSetting recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: ContentSettings.DefaultIdleDetectionSetting recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: ContentSettings.DefaultImagesSetting recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: ContentSettings.DefaultJavaScriptSetting recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: ContentSettings.DefaultLocationSetting recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: ContentSettings.DefaultMIDISysExSetting recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: ContentSettings.DefaultMediaStreamCameraSetting recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: ContentSettings.DefaultMediaStreamMicSetting recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: ContentSettings.DefaultNotificationsSetting recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: ContentSettings.DefaultPopupsSetting recorded 1 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: ContentSettings.DefaultSoundSetting recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: ContentSettings.DefaultSubresourceFilterSetting recorded 1 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: ContentSettings.DefaultUsbGuardSetting recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: ContentSettings.DefaultWebBluetoothGuardSetting recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: ContentSettings.Exceptions.accessibility-events recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.app-banner recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.ar recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.auto-select-certificate recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.automatic-downloads recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.autoplay recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.background-sync recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.bluetooth-chooser-data recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.bluetooth-guard recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.bluetooth-scanning recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.camera-pan-tilt-zoom recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.client-hints recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.clipboard recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.cookies recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.cookies.Allow recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.cookies.AllowThirdParty recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.cookies.Block recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.cookies.SessionOnly recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.durable-storage recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.file-system-last-picked-directory recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.file-system-read-guard recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.file-system-write-guard recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.font-access recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.geolocation recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.hid-chooser-data recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.hid-guard recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.idle-detection recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.images recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.important-site-info recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.insecure-private-network recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.installed-web-app-metadata recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.intent-picker-auto-display recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.javascript recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.legacy-cookie-access recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.media-engagement recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.media-stream-camera recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.media-stream-mic recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.midi-sysex recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.mixed-script recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.nfc recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.notifications recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.password-protection recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.payment-handler recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.permission-autoblocking-data recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.permission-autorevocation-data recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.popups recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.popups.Allow recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.popups.Block recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.ppapi-broker recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.protocol-handler recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.safe-browsing-url-check-data recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.sensors recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.serial-chooser-data recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.serial-guard recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.site-engagement recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.sound recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.ssl-cert-decisions recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.storage-access recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.subresource-filter recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.subresource-filter-data recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.subresource-filter.Allow recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.subresource-filter.Block recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.usb-chooser-data recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.usb-guard recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.vr recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.Exceptions.window-placement recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ContentSettings.NumberOfExceptions recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: DirectWrite.Fonts.Gfx.InitializeLoopCount recorded 1 samples (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+
+Histogram: DirectWrite.Fonts.Proxy.LastResortFontCount recorded 2 samples, mean = 7.0 (flags = 0x1)
+0  ... 
+7  --O                                                                       (2 = 100.0%) {0.0%}
+8  ... 
+
+Histogram: DirectWrite.Fonts.Proxy.LastResortFontFileCount recorded 4 samples, mean = 4.5 (flags = 0x1)
+0  ... 
+4  --O                                                                       (2 = 50.0%) {0.0%}
+5  --O                                                                       (2 = 50.0%) {50.0%}
+6  ... 
+
+Histogram: DirectWrite.Fonts.Proxy.LoaderType recorded 28 samples, mean = 0.0 (flags = 0x1)
+0  ----------------------------O                                             (28 = 100.0%)
+1  ... 
+
+Histogram: DirectWrite.Fonts.Proxy.MessageFilterError recorded 28 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ----------------------------O                                             (28 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: Enterprise.PolicyLoadStatus recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: EnterpriseCheck.InDomain recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: EnterpriseCheck.InvalidPoliciesDetected recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: EnterpriseCheck.IsDomainJoined recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: EnterpriseCheck.IsEnterpriseUser recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: EnterpriseCheck.IsLocalMachine recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: EnterpriseCheck.IsLocalUser recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: EnterpriseCheck.IsManaged2 recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: EnterpriseCheck.NetGetJoinInformationAddress recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: EnterpriseCheck.OSType recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Event.GestureCreated recorded 4 samples, mean = 12.0 (flags = 0x1)
+0   ... 
+12  ----O                                                                     (4 = 100.0%) {0.0%}
+13  ... 
+
+Histogram: Event.VizHitTest.HitTestDataIsEqualAccuracy recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Extensions.ChromeExtensionsClientInitTime2 recorded 1 samples, mean = 1013.0 (flags = 0x1)
+0    ... 
+752  -O                                                                        (1 = 100.0%) {0.0%}
+1043 ... 
+
+Histogram: Extensions.Database.Database.Restore.Cef recorded 0 samples (flags = 0x1)
+0 ... 
+
+Histogram: Extensions.Database.Open.Cef recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Extensions.Database.Value.Restore.Cef recorded 0 samples (flags = 0x1)
+0 ... 
+
+Histogram: Extensions.FeatureProviderStaticInitTime recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: Extensions.ProcessManagerStartupHostsTime2 recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: GPU.AcceleratedSurfaceRefreshRate recorded 11 samples, mean = 27.3 (flags = 0x1)
+0   ... 
+24  ----------O                                                               (10 = 90.9%) {0.0%}
+25  ... 
+60  -O                                                                        (1 = 9.1%) {90.9%}
+61  ... 
+
+Histogram: GPU.BlocklistFeatureTestResults.Accelerated2dCanvas recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: GPU.BlocklistFeatureTestResults.GpuCompositing recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: GPU.BlocklistFeatureTestResults.GpuRasterization recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: GPU.BlocklistFeatureTestResults.OopRasterization recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: GPU.BlocklistFeatureTestResults.Webgl recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: GPU.BlocklistFeatureTestResults.Webgl2 recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: GPU.BlocklistTestResultsPerEntry recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: GPU.DriverBugTestResultsPerEntry recorded 19 samples (flags = 0x1)
+0    -O                                                                        (1 = 5.3%)
+17   -O                                                                        (1 = 5.3%)
+54   -O                                                                        (1 = 5.3%)
+132  -O                                                                        (1 = 5.3%)
+149  -O                                                                        (1 = 5.3%)
+170  -O                                                                        (1 = 5.3%)
+206  -O                                                                        (1 = 5.3%)
+207  -O                                                                        (1 = 5.3%)
+224  -O                                                                        (1 = 5.3%)
+232  -O                                                                        (1 = 5.3%)
+338  -O                                                                        (1 = 5.3%)
+344  -O                                                                        (1 = 5.3%)
+346  -O                                                                        (1 = 5.3%)
+347  -O                                                                        (1 = 5.3%)
+353  -O                                                                        (1 = 5.3%)
+360  -O                                                                        (1 = 5.3%)
+362  -O                                                                        (1 = 5.3%)
+368  -O                                                                        (1 = 5.3%)
+371  -O                                                                        (1 = 5.3%)
+
+Histogram: GPU.GPUChannelHostWaitTime3 recorded 8 samples, mean = 20925.8 (flags = 0x1)
+0       ... 
+164     --O                                                                       (2 = 25.0%) {0.0%}
+212     ... 
+354     -O                                                                        (1 = 12.5%) {25.0%}
+457     ... 
+764     --O                                                                       (2 = 25.0%) {37.5%}
+987     O                                                                         (0 = 0.0%) {62.5%}
+1275    -O                                                                        (1 = 12.5%) {62.5%}
+1648    ... 
+9915    -O                                                                        (1 = 12.5%) {75.0%}
+12812   ... 
+128667  -O                                                                        (1 = 12.5%) {87.5%}
+166258  ... 
+
+Histogram: GPU.GPUInitializationTime.V3 recorded 1 samples, mean = 863361.0 (flags = 0x1)
+0       ... 
+769952  -O                                                                        (1 = 100.0%) {0.0%}
+889128  ... 
+
+Histogram: GPU.GPUProcessInitialized recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: GPU.GPUProcessLaunchTime recorded 1 samples, mean = 61.0 (flags = 0x1)
+0   ... 
+57  -O                                                                        (1 = 100.0%) {0.0%}
+68  ... 
+
+Histogram: GPU.GPUProcessTerminationStatus2 recorded 1 samples, mean = 4.0 (flags = 0x1)
+0  ... 
+4  -O                                                                        (1 = 100.0%) {0.0%}
+5  ... 
+
+Histogram: GPU.GpuCount recorded 1 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: GPU.MultiGpu.Nvidia recorded 1 samples (flags = 0x1)
+7446  -O                                                                        (1 = 100.0%)
+
+Histogram: GPU.ProcessLifetimeEvents.HardwareAccelerated recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: ICU.DataFile recorded 1 samples (flags = 0x1)
+-1078901331-O                                                                        (1 = 100.0%)
+
+Histogram: LevelDBEnv.DeleteTableBackupFile recorded 0 samples (flags = 0x1)
+0 ... 
+
+Histogram: LibraryLoader.LoadNativeLibraryWindows recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: MPArch.ChildProcessLaunchFirst recorded 1 samples, mean = 50.0 (flags = 0x1)
+0   ... 
+48  -O                                                                        (1 = 100.0%) {0.0%}
+57  ... 
+
+Histogram: MPArch.ChildProcessLaunchSubsequent recorded 4 samples, mean = 47.0 (flags = 0x1)
+0   ... 
+40  ---O                                                                      (3 = 75.0%) {0.0%}
+48  -O                                                                        (1 = 25.0%) {75.0%}
+57  ... 
+
+Histogram: Media.VideoCaptureService.DurationFromLastConnectToClosingConnectionAfterEnumerationOnly recorded 1 samples, mean = 1655611.0 (flags = 0x1)
+0      ... 
+60000  -O                                                                        (1 = 100.0%) {0.0%}
+
+Histogram: Media.VideoCaptureService.Event recorded 1 samples, mean = 7.0 (flags = 0x1)
+0  ... 
+7  -O                                                                        (1 = 100.0%) {0.0%}
+8  ... 
+
+Histogram: Memory.GPU.PeakMemoryAllocationSource.PageLoad.SharedContextState recorded 2 samples, mean = 4212.0 (flags = 0x1)
+0     ... 
+4153  --O                                                                       (2 = 100.0%) {0.0%}
+4727  ... 
+
+Histogram: Memory.GPU.PeakMemoryAllocationSource.PageLoad.SharedImageStub recorded 2 samples, mean = 48.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1000... 
+
+Histogram: Memory.GPU.PeakMemoryAllocationSource.PageLoad.Skia recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1000... 
+
+Histogram: Memory.GPU.PeakMemoryUsage.PageLoad recorded 2 samples, mean = 4260.0 (flags = 0x1)
+0     ... 
+4153  --O                                                                       (2 = 100.0%) {0.0%}
+4727  ... 
+
+Histogram: Memory.PressureLevel recorded 16 samples, mean = 0.4 (flags = 0x1)
+0  ----------O                                                               (10 = 62.5%)
+1  ------O                                                                   (6 = 37.5%) {62.5%}
+2  ... 
+
+Histogram: Memory.PressureWindowDuration.ModerateToNone recorded 1 samples, mean = 33658.0 (flags = 0x1)
+0      ... 
+31987  -O                                                                        (1 = 100.0%) {0.0%}
+36546  ... 
+
+Histogram: Navigation.IsLockedProcess recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.IsLockedProcess.HTTPOrHTTPS recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.IsSameBrowsingInstance recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.IsSameProcess recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.IsSameProcess.NewNavigation recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.IsSameSiteInstance recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.IsSameSiteInstance.MainFrame recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.MainFrame.FrameCount recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: Navigation.MainFrame.MaxFrameCount recorded 2 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  --O                                                                       (2 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: Navigation.OnBeforeUnloadOverheadTime recorded 2 samples, mean = 4691.0 (flags = 0x1)
+0     ... 
+4222  --O                                                                       (2 = 100.0%) {0.0%}
+5017  ... 
+
+Histogram: Navigation.OnReceiveResponseToOnStartLoadingResponseBody recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Navigation.OriginAgentCluster.Result recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Navigation.ReadyToCommitUntilCommit2 recorded 2 samples, mean = 533.0 (flags = 0x1)
+0    ... 
+32   -O                                                                        (1 = 50.0%) {0.0%}
+41   ... 
+926  -O                                                                        (1 = 50.0%) {50.0%}
+1177 ... 
+
+Histogram: Navigation.ReadyToCommitUntilCommit2.ForegroundProcessPriority recorded 2 samples, mean = 533.0 (flags = 0x1)
+0    ... 
+32   -O                                                                        (1 = 50.0%) {0.0%}
+41   ... 
+926  -O                                                                        (1 = 50.0%) {50.0%}
+1177 ... 
+
+Histogram: Navigation.ReadyToCommitUntilCommit2.NewNavigation recorded 2 samples, mean = 533.0 (flags = 0x1)
+0    ... 
+32   -O                                                                        (1 = 50.0%) {0.0%}
+41   ... 
+926  -O                                                                        (1 = 50.0%) {50.0%}
+1177 ... 
+
+Histogram: Navigation.RequiresDedicatedProcess recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.RequiresDedicatedProcess.HTTPOrHTTPS recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.SecureSchemeHasSSLStatus recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.SecureSchemeHasSSLStatus.NewPagePendingEntryMatches recorded 2 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Navigation.StartToCommit recorded 4 samples, mean = 3829.8 (flags = 0x1)
+0     --O                                                                       (2 = 50.0%)
+1     ... 
+6296  -O                                                                        (1 = 25.0%) {50.0%}
+8000  -O                                                                        (1 = 25.0%) {75.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.ForegroundProcessPriority recorded 4 samples, mean = 3829.8 (flags = 0x1)
+0     --O                                                                       (2 = 50.0%)
+1     ... 
+6296  -O                                                                        (1 = 25.0%) {50.0%}
+8000  -O                                                                        (1 = 25.0%) {75.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.MainFrame recorded 2 samples, mean = 7659.5 (flags = 0x1)
+0     ... 
+6296  -O                                                                        (1 = 50.0%) {0.0%}
+8000  -O                                                                        (1 = 50.0%) {50.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.MainFrame.ForegroundProcessPriority recorded 2 samples, mean = 7659.5 (flags = 0x1)
+0     ... 
+6296  -O                                                                        (1 = 50.0%) {0.0%}
+8000  -O                                                                        (1 = 50.0%) {50.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.MainFrame.NewNavigation recorded 2 samples, mean = 7659.5 (flags = 0x1)
+0     ... 
+6296  -O                                                                        (1 = 50.0%) {0.0%}
+8000  -O                                                                        (1 = 50.0%) {50.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.NewNavigation recorded 4 samples, mean = 3829.8 (flags = 0x1)
+0     --O                                                                       (2 = 50.0%)
+1     ... 
+6296  -O                                                                        (1 = 25.0%) {50.0%}
+8000  -O                                                                        (1 = 25.0%) {75.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.SameProcess recorded 4 samples, mean = 3829.8 (flags = 0x1)
+0     --O                                                                       (2 = 50.0%)
+1     ... 
+6296  -O                                                                        (1 = 25.0%) {50.0%}
+8000  -O                                                                        (1 = 25.0%) {75.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.SameProcess.ForegroundProcessPriority recorded 4 samples, mean = 3829.8 (flags = 0x1)
+0     --O                                                                       (2 = 50.0%)
+1     ... 
+6296  -O                                                                        (1 = 25.0%) {50.0%}
+8000  -O                                                                        (1 = 25.0%) {75.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.SameProcess.MainFrame recorded 2 samples, mean = 7659.5 (flags = 0x1)
+0     ... 
+6296  -O                                                                        (1 = 50.0%) {0.0%}
+8000  -O                                                                        (1 = 50.0%) {50.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.SameProcess.MainFrame.ForegroundProcessPriority recorded 2 samples, mean = 7659.5 (flags = 0x1)
+0     ... 
+6296  -O                                                                        (1 = 50.0%) {0.0%}
+8000  -O                                                                        (1 = 50.0%) {50.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.SameProcess.MainFrame.NewNavigation recorded 2 samples, mean = 7659.5 (flags = 0x1)
+0     ... 
+6296  -O                                                                        (1 = 50.0%) {0.0%}
+8000  -O                                                                        (1 = 50.0%) {50.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.SameProcess.NewNavigation recorded 4 samples, mean = 3829.8 (flags = 0x1)
+0     --O                                                                       (2 = 50.0%)
+1     ... 
+6296  -O                                                                        (1 = 25.0%) {50.0%}
+8000  -O                                                                        (1 = 25.0%) {75.0%}
+10165 ... 
+
+Histogram: Navigation.StartToCommit.SameProcess.Subframe recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Navigation.StartToCommit.SameProcess.Subframe.ForegroundProcessPriority recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Navigation.StartToCommit.SameProcess.Subframe.NewNavigation recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Navigation.StartToCommit.Subframe recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Navigation.StartToCommit.Subframe.ForegroundProcessPriority recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Navigation.StartToCommit.Subframe.NewNavigation recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Navigation.ThrottleExecutionTime.WillProcessResponse recorded 8 samples, mean = 0.0 (flags = 0x1)
+0  --------O                                                                 (8 = 100.0%)
+1  ... 
+
+Histogram: Navigation.ThrottleExecutionTime.WillStartRequest recorded 8 samples, mean = 0.0 (flags = 0x1)
+0  --------O                                                                 (8 = 100.0%)
+1  ... 
+
+Histogram: Navigation.TimeToReadyToCommit2 recorded 2 samples, mean = 7125.5 (flags = 0x1)
+0     ... 
+6296  --O                                                                       (2 = 100.0%) {0.0%}
+8000  ... 
+
+Histogram: Navigation.TimeToReadyToCommit2.MainFrame recorded 2 samples, mean = 7125.5 (flags = 0x1)
+0     ... 
+6296  --O                                                                       (2 = 100.0%) {0.0%}
+8000  ... 
+
+Histogram: Navigation.TimeToReadyToCommit2.MainFrame.NewNavigation recorded 2 samples, mean = 7125.5 (flags = 0x1)
+0     ... 
+6296  --O                                                                       (2 = 100.0%) {0.0%}
+8000  ... 
+
+Histogram: Navigation.TimeToReadyToCommit2.NewNavigation recorded 2 samples, mean = 7125.5 (flags = 0x1)
+0     ... 
+6296  --O                                                                       (2 = 100.0%) {0.0%}
+8000  ... 
+
+Histogram: Navigation.TimeToReadyToCommit2.SameProcess recorded 2 samples, mean = 7125.5 (flags = 0x1)
+0     ... 
+6296  --O                                                                       (2 = 100.0%) {0.0%}
+8000  ... 
+
+Histogram: Navigation.TimeToReadyToCommit2.SameProcess.NewNavigation recorded 2 samples, mean = 7125.5 (flags = 0x1)
+0     ... 
+6296  --O                                                                       (2 = 100.0%) {0.0%}
+8000  ... 
+
+Histogram: Net.Certificate.TrustAnchor.Verify recorded 2 samples (flags = 0x1)
+178  -O                                                                        (1 = 50.0%)
+200  -O                                                                        (1 = 50.0%)
+
+Histogram: Net.DNS.DnsConfig.SecureDnsMode recorded 1 samples, mean = 4.0 (flags = 0x1)
+0  ... 
+4  -O                                                                        (1 = 100.0%) {0.0%}
+5  ... 
+
+Histogram: Net.HttpResponseCode recorded 38 samples, mean = 200.0 (flags = 0x1)
+0    ... 
+200  --------------------------------------O                                   (38 = 100.0%) {0.0%}
+201  ... 
+
+Histogram: Net.NotifyAddrChangeFailures recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Net.SiteDomainIsSafe recorded 416 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ------------------------------------------------------------------------O (416 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Net.URLLoaderThrottleExecutionTime.BeforeWillProcessResponse recorded 6 samples, mean = 0.0 (flags = 0x1)
+0  ------O                                                                   (6 = 100.0%)
+1  ... 
+
+Histogram: Net.URLLoaderThrottleExecutionTime.WillProcessResponse recorded 6 samples, mean = 0.0 (flags = 0x1)
+0  ------O                                                                   (6 = 100.0%)
+1  ... 
+
+Histogram: Net.URLLoaderThrottleExecutionTime.WillStartRequest recorded 6 samples, mean = 0.0 (flags = 0x1)
+0  ------O                                                                   (6 = 100.0%)
+1  ... 
+
+Histogram: NetworkService.ShutdownTime recorded 1 samples, mean = 125.0 (flags = 0x1)
+0    ... 
+114  -O                                                                        (1 = 100.0%) {0.0%}
+135  ... 
+
+Histogram: NetworkService.TimeToFirstResponse recorded 1 samples, mean = 7317.0 (flags = 0x1)
+0     ... 
+6812  -O                                                                        (1 = 100.0%) {0.0%}
+8359  ... 
+
+Histogram: NetworkService.TimeToFirstResponse.OnStartup recorded 1 samples, mean = 7317.0 (flags = 0x1)
+0     ... 
+6812  -O                                                                        (1 = 100.0%) {0.0%}
+8359  ... 
+
+Histogram: Plugin.FlashUsage recorded 1 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 100.0%) {0.0%}
+3  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Privacy.CookieControlsSetting recorded 1 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 100.0%) {0.0%}
+3  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Privacy.DoNotTrackSetting recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Privacy.ThirdPartyCookieBlockingSetting recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: RenderFrameHostImpl.DroppedInterfaceRequests recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Scheduling.Browser.BeginImplFrameLatency2 recorded 7 samples, mean = 436107.6 (flags = 0x1)
+0        ... 
+4815     -O                                                                        (1 = 14.3%) {0.0%}
+6019     -O                                                                        (1 = 14.3%) {14.3%}
+7523     -O                                                                        (1 = 14.3%) {28.6%}
+9404     ... 
+213821   -O                                                                        (1 = 14.3%) {42.9%}
+267276   ... 
+522024   --O                                                                       (2 = 28.6%) {57.1%}
+652530   ... 
+1019579  -O                                                                        (1 = 14.3%) {85.7%}
+2000000  ... 
+
+Histogram: Scheduling.Browser.CommitToReadyToActivateDuration2 recorded 5 samples, mean = 124.0 (flags = 0x1)
+0    ... 
+32   --O                                                                       (2 = 40.0%) {0.0%}
+64   -O                                                                        (1 = 20.0%) {40.0%}
+87   O                                                                         (0 = 0.0%) {60.0%}
+108  -O                                                                        (1 = 20.0%) {60.0%}
+136  ... 
+331  -O                                                                        (1 = 20.0%) {80.0%}
+414  ... 
+
+Histogram: Scheduling.Browser.CommitToReadyToActivateDuration2.Same recorded 5 samples, mean = 124.0 (flags = 0x1)
+0    ... 
+32   --O                                                                       (2 = 40.0%) {0.0%}
+64   -O                                                                        (1 = 20.0%) {40.0%}
+87   O                                                                         (0 = 0.0%) {60.0%}
+108  -O                                                                        (1 = 20.0%) {60.0%}
+136  ... 
+331  -O                                                                        (1 = 20.0%) {80.0%}
+414  ... 
+
+Histogram: Scheduling.Browser.DrawDuration2 recorded 5 samples, mean = 305.6 (flags = 0x1)
+0    ... 
+136  -O                                                                        (1 = 20.0%) {0.0%}
+169  --O                                                                       (2 = 40.0%) {20.0%}
+212  O                                                                         (0 = 0.0%) {60.0%}
+265  -O                                                                        (1 = 20.0%) {60.0%}
+331  ... 
+646  -O                                                                        (1 = 20.0%) {80.0%}
+808  ... 
+
+Histogram: ServiceWorker.LookupRegistration.MainResource.Time.DoesNotExist recorded 2 samples, mean = 3843.5 (flags = 0x1)
+0     ... 
+3553  --O                                                                       (2 = 100.0%) {0.0%}
+4222  ... 
+
+Histogram: ServiceWorker.RegisteredOriginCount recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Settings.JsonDataReadSizeKilobytes.LocalPrefs.json recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: SharedMemory.MapBlockedForSecurity recorded 121 samples, mean = 0.0 (flags = 0x1)
+0  ------------------------------------------------------------------------O (121 = 100.0%)
+1  ... 
+
+Histogram: SimpleCache.Code.CacheSizeOnInit recorded 1 samples, mean = 344.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1000... 
+
+Histogram: SimpleCache.Code.CheckCRCResult recorded 41 samples, mean = 2.8 (flags = 0x1)
+0  ... 
+2  ----------O                                                               (10 = 24.4%) {0.0%}
+3  -------------------------------O                                          (31 = 75.6%) {24.4%}
+4  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: SimpleCache.Code.ConsistencyResult recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: SimpleCache.Code.CreationToIndex recorded 1 samples, mean = 4114.0 (flags = 0x1)
+0     ... 
+3553  -O                                                                        (1 = 100.0%) {0.0%}
+4222  ... 
+
+Histogram: SimpleCache.Code.DiskCloseLatency recorded 21 samples, mean = 0.6 (flags = 0x1)
+0  ------------O                                                             (12 = 57.1%)
+1  ------O                                                                   (6 = 28.6%) {57.1%}
+2  ---O                                                                      (3 = 14.3%) {85.7%}
+3  ... 
+
+Histogram: SimpleCache.Code.DiskCreateLatency recorded 5 samples, mean = 2.8 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  --O                                                                       (2 = 40.0%) {0.0%}
+2  ... 
+4  ---O                                                                      (3 = 60.0%) {40.0%}
+5  ... 
+
+Histogram: SimpleCache.Code.DiskDoomLatency recorded 11 samples, mean = 3.6 (flags = 0x1)
+0  ----O                                                                     (4 = 36.4%)
+1  -O                                                                        (1 = 9.1%) {36.4%}
+2  ... 
+4  -O                                                                        (1 = 9.1%) {45.5%}
+5  O                                                                         (0 = 0.0%) {54.5%}
+6  -O                                                                        (1 = 9.1%) {54.5%}
+7  ---O                                                                      (3 = 27.3%) {63.6%}
+8  -O                                                                        (1 = 9.1%) {90.9%}
+10 ... 
+
+Histogram: SimpleCache.Code.DiskOpenLatency recorded 16 samples, mean = 7.9 (flags = 0x1)
+0   -------O                                                                  (7 = 43.8%)
+1   --O                                                                       (2 = 12.5%) {43.8%}
+2   ---O                                                                      (3 = 18.8%) {56.2%}
+3   ... 
+20  -O                                                                        (1 = 6.2%) {75.0%}
+24  --O                                                                       (2 = 12.5%) {81.2%}
+29  ... 
+40  -O                                                                        (1 = 6.2%) {93.8%}
+48  ... 
+
+Histogram: SimpleCache.Code.DiskWriteLatency recorded 1 samples, mean = 3.0 (flags = 0x1)
+0  ... 
+3  -O                                                                        (1 = 100.0%) {0.0%}
+4  ... 
+
+Histogram: SimpleCache.Code.EntryCreationTime recorded 21 samples, mean = 294.7 (flags = 0x1)
+0    -O                                                                        (1 = 4.8%)
+1    -O                                                                        (1 = 4.8%) {4.8%}
+2    -O                                                                        (1 = 4.8%) {9.5%}
+3    ---O                                                                      (3 = 14.3%) {14.3%}
+4    O                                                                         (0 = 0.0%) {28.6%}
+5    -O                                                                        (1 = 4.8%) {28.6%}
+6    -O                                                                        (1 = 4.8%) {33.3%}
+7    --O                                                                       (2 = 9.5%) {38.1%}
+8    -O                                                                        (1 = 4.8%) {47.6%}
+10   ... 
+24   ---O                                                                      (3 = 14.3%) {52.4%}
+29   ... 
+40   -O                                                                        (1 = 4.8%) {66.7%}
+48   ... 
+894  ------O                                                                   (6 = 28.6%) {71.4%}
+1062 ... 
+
+Histogram: SimpleCache.Code.HeaderSize recorded 13 samples, mean = 26.8 (flags = 0x1)
+0   ... 
+12  -O                                                                        (1 = 7.7%) {0.0%}
+14  ... 
+24  ------------O                                                             (12 = 92.3%) {7.7%}
+29  ... 
+
+Histogram: SimpleCache.Code.IndexFileStateOnLoad recorded 1 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: SimpleCache.Code.IndexInitializeMethod recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: SimpleCache.Code.IndexNumEntriesOnInit recorded 1 samples, mean = 9.0 (flags = 0x1)
+0  ... 
+8  -O                                                                        (1 = 100.0%) {0.0%}
+10 ... 
+
+Histogram: SimpleCache.Code.IndexNumEntriesOnWrite recorded 1 samples, mean = 8.0 (flags = 0x1)
+0  ... 
+8  -O                                                                        (1 = 100.0%) {0.0%}
+10 ... 
+
+Histogram: SimpleCache.Code.IndexWriteReason recorded 1 samples, mean = 2.0 (flags = 0x1)
+0  ... 
+2  -O                                                                        (1 = 100.0%) {0.0%}
+3  ... 
+
+Histogram: SimpleCache.Code.IndexWriteReasonAtLoad recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: SimpleCache.Code.MaxCacheSizeOnInit recorded 1 samples, mean = 327680.0 (flags = 0x1)
+0       ... 
+297881  -O                                                                        (1 = 100.0%) {0.0%}
+339058  ... 
+
+Histogram: SimpleCache.Code.OpenEntryIndexState recorded 31 samples, mean = 1.7 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ----------O                                                               (10 = 32.3%) {0.0%}
+2  ---------------------O                                                    (21 = 67.7%) {32.3%}
+3  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: SimpleCache.Code.PercentFullOnInit recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: SimpleCache.Code.SyncCheckEOFResult recorded 17 samples, mean = 0.1 (flags = 0x1)
+0  ----------------O                                                         (16 = 94.1%)
+1  O                                                                         (0 = 0.0%) {94.1%}
+2  -O                                                                        (1 = 5.9%) {94.1%}
+3  ... 
+
+Histogram: SimpleCache.Code.SyncCloseResult recorded 21 samples, mean = 0.0 (flags = 0x1)
+0  ---------------------O                                                    (21 = 100.0%)
+1  ... 
+
+Histogram: SimpleCache.Code.SyncOpenPrefetchMode recorded 17 samples, mean = 0.0 (flags = 0x1)
+0  -----------------O                                                        (17 = 100.0%)
+1  ... 
+
+Histogram: SimpleCache.Code.SyncOpenResult recorded 16 samples, mean = 0.0 (flags = 0x1)
+0  ----------------O                                                         (16 = 100.0%)
+1  ... 
+
+Histogram: SimpleCache.Code.SyncWriteResult recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: SiteIsolatedCodeCache.JS.Behaviour recorded 41 samples, mean = 1.7 (flags = 0x1)
+0  ------------O                                                             (12 = 29.3%)
+1  ------O                                                                   (6 = 14.6%) {29.3%}
+2  ----------O                                                               (10 = 24.4%) {43.9%}
+3  --------O                                                                 (8 = 19.5%) {68.3%}
+4  -----O                                                                    (5 = 12.2%) {87.8%}
+5  ... 
+
+Histogram: SiteIsolatedCodeCache.WASM.Behaviour recorded 10 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  ----------O                                                               (10 = 100.0%) {0.0%}
+2  ... 
+
+Histogram: Startup.BrowserMainRunnerImplInitializeLongTime recorded 1 samples, mean = 132.0 (flags = 0x1)
+0    ... 
+119  -O                                                                        (1 = 100.0%) {0.0%}
+137  ... 
+
+Histogram: Startup.BrowserMainRunnerImplInitializeStep1Time recorded 1 samples, mean = 49.0 (flags = 0x1)
+0   ... 
+48  -O                                                                        (1 = 100.0%) {0.0%}
+57  ... 
+
+Histogram: Startup.BrowserMainRunnerImplInitializeStep2Time recorded 1 samples, mean = 83.0 (flags = 0x1)
+0   ... 
+81  -O                                                                        (1 = 100.0%) {0.0%}
+96  ... 
+
+Histogram: Storage.Blob.CleanupSuccess recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  O                                                                         (0 = 0.0%) {100.0%}
+
+Histogram: Storage.Blob.CreateDirectoryResult recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: Storage.Blob.MaxDiskSpace2 recorded 1 samples, mean = 24196.0 (flags = 0x1)
+0      ... 
+21156  -O                                                                        (1 = 100.0%) {0.0%}
+27864  ... 
+
+Histogram: ThreadPool.NumTasksBeforeDetach.Browser.Background recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: ThreadPool.NumTasksBeforeDetach.Browser.Foreground recorded 7 samples, mean = 14.9 (flags = 0x1)
+0   ----O                                                                     (4 = 57.1%)
+1   ... 
+20  -O                                                                        (1 = 14.3%) {57.1%}
+23  ... 
+37  -O                                                                        (1 = 14.3%) {71.4%}
+42  -O                                                                        (1 = 14.3%) {85.7%}
+47  ... 
+
+Histogram: TileManager.ExceededMemoryBudget recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: UI.DeviceScale recorded 1 samples (flags = 0x1)
+100  -O                                                                        (1 = 100.0%)
+
+Histogram: UMA.PersistentAllocator.FieldTrialAllocator.Errors recorded 0 samples (flags = 0x1)
+
+Histogram: UMA.PersistentAllocator.FieldTrialAllocator.UsedPct recorded 5 samples, mean = 0.0 (flags = 0x1)
+0  -----O                                                                    (5 = 100.0%)
+1  ... 
+
+Histogram: V8.Initializer.LoadV8Snapshot.Result recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: V8.Initializer.OpenV8File.Result recorded 1 samples, mean = 0.0 (flags = 0x1)
+0  -O                                                                        (1 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DOMContentLoaded recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DidChangeVisibleSecurityState recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DidFinishLoad recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DidFinishNavigation recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DidFirstVisuallyNonEmptyPaint recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DidStartLoading recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DidStartNavigation recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DidStopLoading recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.DocumentAvailableInMainFrame recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.LoadProgressChanged recorded 12 samples, mean = 0.0 (flags = 0x1)
+0  ------------O                                                             (12 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.NavigationEntryChanged recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.NavigationEntryCommitted recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.RenderFrameCreated recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.RenderFrameDeleted recorded 4 samples, mean = 0.0 (flags = 0x1)
+0  ----O                                                                     (4 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.RenderViewReady recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: WebContentsObserver.TitleWasSet recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Windows.PostOperationState.DeleteFile.NonRecursive recorded 21 samples, mean = 0.0 (flags = 0x1)
+0  ---------------------O                                                    (21 = 100.0%)
+1  ... 
+
+Histogram: Windows.PostOperationState.DeleteFile.Recursive recorded 2 samples, mean = 0.0 (flags = 0x1)
+0  --O                                                                       (2 = 100.0%)
+1  ... 
+
+Histogram: Windows.ServiceStatus.SSP recorded 1 samples, mean = 1.0 (flags = 0x1)
+0  O                                                                         (0 = 0.0%)
+1  -O                                                                        (1 = 100.0%) {0.0%}
+2  ... 
+
+

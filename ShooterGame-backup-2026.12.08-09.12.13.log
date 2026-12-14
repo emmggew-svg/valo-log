@@ -1,0 +1,1294 @@
+﻿Log file open, 12/08/26 12:10:11
+Time Zone UTC/GMT 3:00
+LogConsoleManager: Warning: Console object named 'ListScrollVelocityCap' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogStreaming: Warning: Failed to read file 'C:/Riot Games/VALORANT/live/Cloud/IoStoreOnDemand.ini' error.
+LogInit: OS: Windows 11 (26H2) [10.0.26300.9974] (), CPU: Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz, GPU: Intel(R) UHD Graphics, Disk: SSD
+[2026.12.08-09.10.12:315][  0]LogD3D11RHI: D3D11 adapters:
+[2026.12.08-09.10.12:660][  0]LogD3D11RHI:    0. 'NVIDIA GeForce MX330' (Feature Level 11_1)
+[2026.12.08-09.10.12:660][  0]LogD3D11RHI:       1983/0/3984 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x10de
+[2026.12.08-09.10.12:757][  0]LogD3D11RHI:    1. 'Intel(R) UHD Graphics' (Feature Level 11_1)
+[2026.12.08-09.10.12:757][  0]LogD3D11RHI:       128/0/3984 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x8086
+[2026.12.08-09.10.12:789][  0]LogD3D11RHI:    2. 'Microsoft Basic Render Driver' (Feature Level 11_1)
+[2026.12.08-09.10.12:789][  0]LogD3D11RHI:       0/0/3984 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2026.12.08-09.10.12:789][  0]LogDeviceProfileManager: Warning: Creating unregistered Device Profile CVar: [[r.Vulkan.UseRealUBs:1]]
+[2026.12.08-09.10.12:796][  0]LogMemory: Platform Memory Stats for WindowsClient
+[2026.12.08-09.10.12:796][  0]LogMemory: Process Physical Memory: 773.08 MB used, 780.44 MB peak
+[2026.12.08-09.10.12:796][  0]LogMemory: Process Virtual Memory: 537.05 MB used, 537.05 MB peak
+[2026.12.08-09.10.12:796][  0]LogMemory: Physical Memory: 5746.33 MB used,  2223.35 MB free, 7969.68 MB total
+[2026.12.08-09.10.12:796][  0]LogMemory: Virtual Memory: 6220.51 MB used,  6869.17 MB free, 13089.68 MB total
+[2026.12.08-09.10.12:884][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2026.12.08-09.10.12:884][  0]LogD3D11RHI:     GPU DeviceId: 0x1d16 (for the marketing name, search the web for "GPU Device Id")
+[2026.12.08-09.10.12:885][  0]LogD3D11RHI: Texture pool is 1388 MB (70% of 1983 MB)
+[2026.12.08-09.10.13:798][  0]LogShaderLibrary: Warning: Spent 1.24 ms in a blocking wait for shader preload, NumRefs: 6, FramePreloadStarted: 1, CurrentFrame: 1
+[2026.12.08-09.10.13:800][  0]LogShaderLibrary: Warning: Spent 1.63 ms in a blocking wait for shader preload, NumRefs: 2, FramePreloadStarted: 1, CurrentFrame: 1
+[2026.12.08-09.10.13:827][  0]LogAntiLag2: Error: AMD Anti-Lag 2 module failed to initialize: not an AMD GPU.
+[2026.12.08-09.10.15:012][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-09.10.15:120][  0]LogStreaming: Warning: LoadPackage: SkipPackage: /Engine/EngineMaterials/DefaultTextMaterialOpaque (0x7CA1D7A2E405ADE3) - The package to load does not exist on disk or in the loader
+[2026.12.08-09.10.15:120][  0]LogUObjectGlobals: Warning: Failed to find object 'Material /Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque'
+[2026.12.08-09.10.15:120][  0]LogUObjectGlobals: Error: CDO Constructor (TextRenderComponent): Failed to find /Engine/EngineMaterials/DefaultTextMaterialOpaque
+
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings: Monitor info changed:
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:   [0] MONITOR\SAM7178\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001 (1920x1080)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1920 x 1080 (120 Hz)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1680 x 1050 (60 Hz)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1600 x 900 (60 Hz)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1280 x 1024 (75 Hz)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1440 x 900 (60 Hz)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1280 x 800 (60 Hz)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1152 x 864 (75 Hz)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1280 x 720 (60 Hz)
+[2026.12.08-09.10.15:705][  0]LogShooterGameUserSettings:    - 1024 x 768 (75 Hz)
+[2026.12.08-09.10.15:708][  0]LogActor: Warning: SetReplicates called on actor 'Default__SquadJobCoordinator' that is not valid for having its role modified.
+[2026.12.08-09.10.15:739][  0]LogInterchangeImport: Warning: Couldn't find /Interchange/gltf/MaterialBodies/MF_Default_Body.MF_Default_Body
+[2026.12.08-09.10.15:740][  0]LogInterchangeImport: Warning: UInterchangeGLTFPipeline: Some required packages are missing. Material import might be wrong
+[2026.12.08-09.10.16:449][  0]LogShooter: Display: -----------------------------------------
+[2026.12.08-09.10.16:449][  0]LogShooter: Display: CI server version: release-13.11-shipping-8-6022148
+[2026.12.08-09.10.16:449][  0]LogShooter: Display: Branch: release-13.11
+[2026.12.08-09.10.16:450][  0]LogShooter: Display: Changelist: 6022148
+[2026.12.08-09.10.16:450][  0]LogShooter: Display: Build version: 8
+[2026.12.08-09.10.16:450][  0]LogShooter: Display: Build configuration: Shipping
+[2026.12.08-09.10.16:450][  0]LogShooter: Display: Machine ID for crash reporting: ba287ffb-808b-4b03-ad35-0f44ef140cab
+[2026.12.08-09.10.16:451][  0]LogShooter: Display: User ID for crash reporting: fe4ba55c-c965-5971-8b22-fa4fcf711de8
+[2026.12.08-09.10.16:451][  0]LogShooter: Display: -----------------------------------------
+[2026.12.08-09.10.16:486][  0]LogRGIPatchlineData: Error: Unable to parse patchline manifest file '../../../CoreSDK/Plugins/Runtime/RGIPatchlineData/Resources/patchline_manifest.json'.  Looks like:
+This is a placeholder file which will be replaced with the real patchline manifest when the build is published. The placeholder file is included so that it can be staged, meaning the patchline manifest is picked up at the packaging step later.
+[2026.12.08-09.10.16:508][  0]LogSlateStyle: Warning: Missing Resource from 'CoreStyle' Style: 'Unable to find Brush 'Sequencer.Timeline.VanillaScrubHandleDown'.'
+[2026.12.08-09.10.16:633][  0]LogStreaming: Warning: LoadPackage: SkipPackage: /Engine/EngineMaterials/WeightMapPlaceholderTexture (0xD558CD1A1CF27740) - The package to load does not exist on disk or in the loader
+[2026.12.08-09.10.16:633][  0]LogUObjectGlobals: Warning: Failed to find object 'Texture /Engine/EngineMaterials/WeightMapPlaceholderTexture.WeightMapPlaceholderTexture'
+[2026.12.08-09.10.17:812][  0]LogShooterGameUserSettings: Monitor info changed:
+[2026.12.08-09.10.17:812][  0]LogShooterGameUserSettings:   [0] MONITOR\SAM7178\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001 (1920x1080)
+[2026.12.08-09.10.17:812][  0]LogShooterGameUserSettings:    - 1920 x 1080 (120 Hz)
+[2026.12.08-09.10.17:812][  0]LogShooterGameUserSettings:    - 1680 x 1050 (60 Hz)
+[2026.12.08-09.10.17:812][  0]LogShooterGameUserSettings:    - 1600 x 900 (60 Hz)
+[2026.12.08-09.10.17:812][  0]LogShooterGameUserSettings:    - 1280 x 1024 (75 Hz)
+[2026.12.08-09.10.17:812][  0]LogShooterGameUserSettings:    - 1440 x 900 (60 Hz)
+[2026.12.08-09.10.17:812][  0]LogShooterGameUserSettings:    - 1280 x 800 (60 Hz)
+[2026.12.08-09.10.17:813][  0]LogShooterGameUserSettings:    - 1152 x 864 (75 Hz)
+[2026.12.08-09.10.17:813][  0]LogShooterGameUserSettings:    - 1280 x 720 (60 Hz)
+[2026.12.08-09.10.17:813][  0]LogShooterGameUserSettings:    - 1024 x 768 (75 Hz)
+[2026.12.08-09.10.17:868][  0]LogRGIFriends: Error: LoggedPlayerViewModelClass is invalid in URGIFriendsUserSettings.
+[2026.12.08-09.10.17:888][  0]LogInventoryManager: Warning: Auth PlayerModel is null, wait until the next update.
+[2026.12.08-09.10.17:989][  0]LogStreaming: Warning: LoadPackage: SkipPackage: /Game/Audio/OrchestratorSubsystem/Debug/WBP_OrchestratorTestingUI (0xC09E717567138E96) - The package to load does not exist on disk or in the loader
+[2026.12.08-09.10.17:991][  0]LogStreaming: Warning: LoadPackage: SkipPackage: /Game/UI/Screens/OutOfGame/MainMenu/EsportsHub/Strings/Dev/EsportsHub_Dev_Strings (0x59C78D09C9A00174) - The package to load does not exist on disk or in the loader
+[2026.12.08-09.10.17:992][  0]LogPlatformInitializerV2: Beginning platform initialization
+[2026.12.08-09.10.17:992][  0]LogPlatformInitializerV2: Status is now: Initializing
+[2026.12.08-09.10.18:010][  0]LogStreaming: Warning: LoadPackage: SkipPackage: /Game/Localization/Assets/VN/VN_Logo_Overlay (0x24B39313109120DE) - The package to load does not exist on disk or in the loader
+[2026.12.08-09.10.18:010][  0]LogUObjectGlobals: Warning: Failed to find object 'Object /Game/Localization/Assets/VN/VN_Logo_Overlay.VN_Logo_Overlay_C'
+[2026.12.08-09.10.18:112][  0]LogMapLoadModel: Update: [Map Name: Init | Changed: TRUE] [Local World: FALSE | Changed: FALSE] [Match Setup: FALSE | Changed: FALSE] [Map Ready: FALSE | Changed: FALSE] [Map Complete: FALSE | Changed: FALSE] [URL: /Game/Maps/Init/Init?Name=Player]
+[2026.12.08-09.10.18:112][  0]LogGameFlowStateManager: Reconcile called with the current state: Initialization. No action taken.
+[2026.12.08-09.10.18:114][  0]LogMapLoadModel: Update: [Map Name: Init | Changed: FALSE] [Local World: FALSE | Changed: FALSE] [Match Setup: FALSE | Changed: FALSE] [Map Ready: TRUE | Changed: TRUE] [Map Complete: FALSE | Changed: FALSE] [URL: /Game/Maps/Init/Init?Name=Player]
+[2026.12.08-09.10.18:114][  0]LogGameFlowStateManager: Reconcile called with the current state: Initialization. No action taken.
+[2026.12.08-09.10.18:534][  0]LogAudioMixer: Warning: FMixerPlatformXAudio2: Changing default audio render device to new device: Role=Console, DeviceName=Hoparlör (Realtek(R) Audio), InstanceID=1
+[2026.12.08-09.10.19:057][  0]LogShooterGameUserSettings: Monitor info changed:
+[2026.12.08-09.10.19:057][  0]LogShooterGameUserSettings:   [0] MONITOR\SAM7178\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001 (1920x1080)
+[2026.12.08-09.10.19:057][  0]LogShooterGameUserSettings:    - 1920 x 1080 (120 Hz)
+[2026.12.08-09.10.19:057][  0]LogShooterGameUserSettings:    - 1680 x 1050 (60 Hz)
+[2026.12.08-09.10.19:057][  0]LogShooterGameUserSettings:    - 1600 x 900 (60 Hz)
+[2026.12.08-09.10.19:057][  0]LogShooterGameUserSettings:    - 1280 x 1024 (75 Hz)
+[2026.12.08-09.10.19:058][  0]LogShooterGameUserSettings:    - 1440 x 900 (60 Hz)
+[2026.12.08-09.10.19:058][  0]LogShooterGameUserSettings:    - 1280 x 800 (60 Hz)
+[2026.12.08-09.10.19:058][  0]LogShooterGameUserSettings:    - 1152 x 864 (75 Hz)
+[2026.12.08-09.10.19:058][  0]LogShooterGameUserSettings:    - 1280 x 720 (60 Hz)
+[2026.12.08-09.10.19:058][  0]LogShooterGameUserSettings:    - 1024 x 768 (75 Hz)
+[2026.12.08-09.10.19:122][  0]LogShooterGameUserSettings: Monitor info changed:
+[2026.12.08-09.10.19:122][  0]LogShooterGameUserSettings:   [0] MONITOR\SAM7178\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001 (1920x1080)
+[2026.12.08-09.10.19:122][  0]LogShooterGameUserSettings:    - 1920 x 1080 (120 Hz)
+[2026.12.08-09.10.19:122][  0]LogShooterGameUserSettings:    - 1680 x 1050 (60 Hz)
+[2026.12.08-09.10.19:123][  0]LogShooterGameUserSettings:    - 1600 x 900 (60 Hz)
+[2026.12.08-09.10.19:123][  0]LogShooterGameUserSettings:    - 1280 x 1024 (75 Hz)
+[2026.12.08-09.10.19:123][  0]LogShooterGameUserSettings:    - 1440 x 900 (60 Hz)
+[2026.12.08-09.10.19:123][  0]LogShooterGameUserSettings:    - 1280 x 800 (60 Hz)
+[2026.12.08-09.10.19:123][  0]LogShooterGameUserSettings:    - 1152 x 864 (75 Hz)
+[2026.12.08-09.10.19:123][  0]LogShooterGameUserSettings:    - 1280 x 720 (60 Hz)
+[2026.12.08-09.10.19:123][  0]LogShooterGameUserSettings:    - 1024 x 768 (75 Hz)
+[2026.12.08-09.10.19:254][  0]UmbraCulling: Warning: Using embedded occlusion data for map "/Game/Maps/Init/Init"
+[2026.12.08-09.10.19:385][  0]LogRSOManager: Error: RSO manager failed to Get SignoutPermission. Error: AmbassadorError:{ HTTPStatus: 500, ErrorCode: "RNET_NOT_CONNECTED", Message:"", Details:"" }
+[2026.12.08-09.10.19:390][  0]LogRSOManager: Error: RSO manager failed to Get SignoutPermission. Error: AmbassadorError:{ HTTPStatus: 500, ErrorCode: "RNET_NOT_CONNECTED", Message:"", Details:"" }
+[2026.12.08-09.10.19:393][  0]LogRSOManager: Error: RSO manager failed to Get SignoutPermission. Error: AmbassadorError:{ HTTPStatus: 500, ErrorCode: "RNET_NOT_CONNECTED", Message:"", Details:"" }
+[2026.12.08-09.10.19:393][  0]LogRSOManager: Error: RSO manager failed to Get SignoutPermission. Error: AmbassadorError:{ HTTPStatus: 500, ErrorCode: "RNET_NOT_CONNECTED", Message:"", Details:"" }
+[2026.12.08-09.10.19:397][  0]LogHUDGlobals: Error: Duplicate FAresUMGElementAsset Reference detected: /Game/UI/InGame/HUD/Ceremonies/EndOfGame.EndOfGame_C
+[2026.12.08-09.10.19:432][  1]LogRiotGamesApiClient: Warning: Riot Games API does not exist. If this persists during startup then we will not load into main menu.
+[2026.12.08-09.10.19:432][  1]LogPlatformInitializerV2: Initializing: PlatformInitSettingsManager
+[2026.12.08-09.10.19:433][  1]LogPlatformInitializerV2: Initialized: PlatformInitSettingsManager in 0.000s
+[2026.12.08-09.10.19:433][  1]LogPlatformInitializerV2: Initializing: BPAresSettingsManager_C
+[2026.12.08-09.10.19:462][  1]LogPlatformInitializerV2: Initializing: RiotProductManager
+[2026.12.08-09.10.19:462][  1]LogPlatformInitializerV2: Initialized: RiotProductManager in 0.000s
+[2026.12.08-09.10.19:462][  1]LogPlatformInitializerV2: Initializing: TelemetryManager
+[2026.12.08-09.10.19:462][  1]LogTelemetryManager: Telemetry sampling: InstanceId=B3D4A10247AA6029208A31BCAF65AA4D SampleRate=0.0100 Sampled=false
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initialized: TelemetryManager in 0.000s
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initializing: NativePlatformAuthManager
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initialized: NativePlatformAuthManager in 0.000s
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initializing: StoreConfigurationManager
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initialized: StoreConfigurationManager in 0.000s
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initializing: StoreViewControllerV2
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initialized: StoreViewControllerV2 in 0.000s
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initializing: UnseenContentManager
+[2026.12.08-09.10.19:463][  1]LogPlatformInitializerV2: Initialized: UnseenContentManager in 0.000s
+[2026.12.08-09.10.19:464][  1]LogPlatformInitializerV2: Initializing: ThreadedChatManager
+[2026.12.08-09.10.19:464][  1]LogPlatformInitializerV2: Initialized: ThreadedChatManager in 0.000s
+[2026.12.08-09.10.19:464][  1]LogPlatformInitializerV2: Initializing: MatchHistoryManager
+[2026.12.08-09.10.19:464][  1]LogPlatformInitializerV2: Initialized: MatchHistoryManager in 0.000s
+[2026.12.08-09.10.19:464][  1]LogPlatformInitializerV2: Initializing: RiotGamesApiClient
+[2026.12.08-09.10.19:591][  2]LogAudioMixer: Warning: FMixerPlatformXAudio2: Changing default audio render device to new device: Role=Console, DeviceName=LS24AG30x (Intel(R) Ekran İçin Ses), InstanceID=1
+[2026.12.08-09.10.20:191][ 12]LogPlatformInitializerV2: Initialized: BPAresSettingsManager_C in 0.759s
+[2026.12.08-09.10.20:192][ 12]LogPlatformInitializerV2: Initializing: PlayerFacingPerfManager
+[2026.12.08-09.10.20:192][ 12]LogPlatformInitializerV2: Initialized: PlayerFacingPerfManager in 0.001s
+[2026.12.08-09.10.20:192][ 12]LogPlatformInitializerV2: Initializing: CrosshairManager
+[2026.12.08-09.10.20:192][ 12]LogPlatformInitializerV2: Initialized: CrosshairManager in 0.000s
+[2026.12.08-09.10.20:414][ 31]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] player-preferences: Plugin config not ready: in plugin library function ReadyCheck: Plugin not ready: Subscribe to /player-preferences/v1/ready/ for ready state.
+[2026.12.08-09.10.20:414][ 31]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] player-preferences: Plugin config not ready: in plugin library function ReadyCheck: Plugin not ready: Subscribe to /player-preferences/v1/ready/ for ready state.
+[2026.12.08-09.10.20:449][ 39]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] significant-change: No significant-change config available
+[2026.12.08-09.10.20:449][ 39]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] vng: No vng configuration found in config.
+[2026.12.08-09.10.20:510][ 52]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] player-preferences: Plugin config not ready: in plugin library function ReadyCheck: Plugin not ready: Subscribe to /player-preferences/v1/ready/ for ready state.
+[2026.12.08-09.10.20:630][ 79]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] player-preferences: in plugin library function ReadyCheck: Unauthorized: Player must be signed in.
+[2026.12.08-09.10.21:051][152]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] entitlements: Can not fetch entitlements as service URL is empty
+[2026.12.08-09.10.21:371][203]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] significant-change: Global significant-change config subscription failed: riot.significant-change does not exist
+[2026.12.08-09.10.21:371][203]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] significant-change: No significant-change config available
+[2026.12.08-09.10.21:371][203]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] significant-change: Product significant-change config subscription failed: valorant.significant-change does not exist
+[2026.12.08-09.10.21:372][203]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] significant-change: No significant-change config available
+[2026.12.08-09.10.21:490][228]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] platform-social: Could not determine the platform environment from the claims in the user info token - no information for the current platform was included.
+[2026.12.08-09.10.21:656][265]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] scd: SCD not enabled.
+[2026.12.08-09.10.21:658][265]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] scd: SCD not enabled.
+[2026.12.08-09.10.21:658][265]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] scd: SCD not enabled.
+[2026.12.08-09.10.21:659][265]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] scd: SCD not enabled.
+[2026.12.08-09.10.21:667][267]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] riot-status: Received invalid or non-structure product fallback URLs.
+[2026.12.08-09.10.21:893][308]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Validator failed for FETCH_PLAYER_AFFINITY_TOKEN_COMMAND: affinity not enabled for chat (yet) from client-config
+[2026.12.08-09.10.21:894][308]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Validator failed for CONVERSATIONS_LEAVE_FORBIDDEN: not connected to chat, service unavailable
+[2026.12.08-09.10.21:894][308]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Validator failed for FETCH_PLAYER_AFFINITY_TOKEN_COMMAND: affinity not enabled for chat (yet) from client-config
+[2026.12.08-09.10.22:182][355]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] significant-change: Product significant-change config subscription failed: valorant.significant-change does not exist
+[2026.12.08-09.10.22:183][355]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] significant-change: No significant-change config available
+[2026.12.08-09.10.22:384][388]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] social: presence.high_priority_delay_ms must be an integer number of milliseconds; using 3000ms
+[2026.12.08-09.10.22:384][389]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] social: presence.low_priority_delay_ms must be an integer number of milliseconds; using 30000ms
+[2026.12.08-09.10.22:752][458]LogPlatformInitializerV2: Initialized: RiotGamesApiClient in 3.290s
+[2026.12.08-09.10.22:753][458]LogPlatformInitializerV2: Initializing: RMSManager
+[2026.12.08-09.10.22:753][458]LogPlatformInitializerV2: Initializing: RSOManager
+[2026.12.08-09.10.22:753][458]LogPlatformInitializerV2: Initializing: ApplicationRepairManager
+[2026.12.08-09.10.22:753][458]LogPlatformInitializerV2: Initialized: ApplicationRepairManager in 0.000s
+[2026.12.08-09.10.22:754][458]LogPlatformInitializerV2: Initializing: PatchAvailabilityManager
+[2026.12.08-09.10.22:754][458]LogPlatformInitializerV2: Initialized: PatchAvailabilityManager in 0.000s
+[2026.12.08-09.10.22:754][458]LogPlatformInitializerV2: Initializing: LocalePreferenceManager
+[2026.12.08-09.10.22:754][458]LogPlatformInitializerV2: Initialized: LocalePreferenceManager in 0.001s
+[2026.12.08-09.10.22:758][459]LogRMSManager: Error: Ecountered Error fetching RMS connection state. Error: AmbassadorError:{ HTTPStatus: 404, ErrorCode: "No session currently exists.", Message:"", Details:"" }
+[2026.12.08-09.10.22:758][459]LogPlatformInitializerV2: Initialized: RMSManager in 0.006s
+[2026.12.08-09.10.22:758][459]LogPlatformInitializerV2: Initializing: ProvisioningErrorNotificationManager
+[2026.12.08-09.10.22:759][459]LogPlatformInitializerV2: Initialized: ProvisioningErrorNotificationManager in 0.001s
+[2026.12.08-09.10.22:890][489]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] platform-social: Could not determine the platform environment from the claims in the user info token - no information for the current platform was included.
+[2026.12.08-09.10.22:897][491]LogShooterGameUserSettings: Logged in user changed: fe4ba55c-c965-5971-8b22-fa4fcf711de8
+[2026.12.08-09.10.22:897][491]LogPlatformInitializerV2: Initialized: RSOManager in 0.144s
+[2026.12.08-09.10.22:898][491]LogPlatformInitializerV2: Initializing: RiotClientConfigManager
+[2026.12.08-09.10.22:899][491]LogPlatformInitializerV2: Initializing: PlayerAliasManager
+[2026.12.08-09.10.22:899][491]LogPlatformInitializerV2: Initializing: LegalInfoManager
+[2026.12.08-09.10.22:900][491]LogPlatformInitializerV2: Initializing: UserInfoNotificationManager
+[2026.12.08-09.10.22:900][491]LogPlatformInitializerV2: Initialized: UserInfoNotificationManager in 0.000s
+[2026.12.08-09.10.22:903][492]LogPlatformInitializerV2: Initialized: RiotClientConfigManager in 0.005s
+[2026.12.08-09.10.22:903][492]LogPlatformInitializerV2: Initializing: PlayerAffinityManager
+[2026.12.08-09.10.22:904][492]LogPlatformInitializerV2: Initialized: PlayerAliasManager in 0.005s
+[2026.12.08-09.10.22:904][492]LogPlatformInitializerV2: Initializing: ChatSessionManager
+[2026.12.08-09.10.23:233][552]LogPlatformInitializerV2: Initialized: LegalInfoManager in 0.334s
+[2026.12.08-09.10.23:369][577]LogPlatformInitializerV2: Initialized: PlayerAffinityManager in 0.467s
+[2026.12.08-09.10.23:369][577]LogPlatformInitializerV2: Initializing: PlatformEnvironmentManager
+[2026.12.08-09.10.23:369][577]LogPlatformInitializerV2: Initialized: PlatformEnvironmentManager in 0.000s
+[2026.12.08-09.10.23:369][577]LogPlatformInitializerV2: Initializing: ConfigManager
+[2026.12.08-09.10.23:497][600]LogPlatformCommon: Platform HTTP Query End. QueryName: [Config_FetchConfig], URL [GET https://shared.eu.a.pvp.net/v1/config/eu], @trace_id:568784b44feb77b76e98eaa170608b90 Response Code: [200], Seconds Since Query [0.128000]
+[2026.12.08-09.10.23:499][600]LogPersonalizationManagerV2: Warning: Unable to find default spray asset
+[2026.12.08-09.10.23:499][600]LogPersonalizationManagerV2: Warning: Unable to find default player card asset
+[2026.12.08-09.10.23:499][600]LogPlatformCommon: Error: GetAllAresConfigGlobals: Failed to load any UAresConfigGlobalsDataAssets
+[2026.12.08-09.10.23:500][600]LogPlatformCommon: Error: GetAresConfigGlobalsMerged: Failed to find any AresConfigGlobalsDataAssets for this platform
+[2026.12.08-09.10.23:505][600]LogPlatformInitializerV2: Initialized: ConfigManager in 0.136s
+[2026.12.08-09.10.23:505][600]LogPlatformInitializerV2: Initializing: EULAManager
+[2026.12.08-09.10.23:506][600]LogPlatformInitializerV2: Initializing: ContentIndexManager
+[2026.12.08-09.10.23:506][600]LogStreaming: Display: FlushAsyncLoading(895): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-09.10.23:679][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] riot-messaging-service: disconnecting because connecting new
+[2026.12.08-09.10.23:680][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+[2026.12.08-09.10.23:733][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+[2026.12.08-09.10.23:771][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+[2026.12.08-09.10.23:809][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] riot-status: No fallback URL configured for product 'riotclient' and patchline 'keystonefoundationlive'.
+[2026.12.08-09.10.24:210][600]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] social: Lookup failed: input friend list is empty
+[2026.12.08-09.10.25:192][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 467a93ae-d287-5b95-b18d-d253e89ca0c8@eu2.pvp.net on message received
+[2026.12.08-09.10.25:193][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel bebed2b4-6248-5434-bfb5-73638a3e053c@eu2.pvp.net on message received
+[2026.12.08-09.10.25:193][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel e2005c05-5940-5139-8bbb-a1874d89048c@eu1.pvp.net on message received
+[2026.12.08-09.10.25:194][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 9ed4b18e-8764-5c45-88a2-de1e9a211361@eu1.pvp.net on message received
+[2026.12.08-09.10.25:195][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 552d7821-4620-5f6d-a6ca-ae66cef72872@eu1.pvp.net on message received
+[2026.12.08-09.10.25:195][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 8d935d9e-9597-5dfa-a114-706a3139db23@eu2.pvp.net on message received
+[2026.12.08-09.10.25:196][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 0dacc760-e365-5e2d-8811-935c15782231@eu1.pvp.net on message received
+[2026.12.08-09.10.25:875][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 0dacc760-e365-5e2d-8811-935c15782231@eu1.pvp.net on message received
+[2026.12.08-09.10.25:878][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 8d935d9e-9597-5dfa-a114-706a3139db23@eu2.pvp.net on message received
+[2026.12.08-09.10.25:883][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 552d7821-4620-5f6d-a6ca-ae66cef72872@eu1.pvp.net on message received
+[2026.12.08-09.10.25:884][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 9ed4b18e-8764-5c45-88a2-de1e9a211361@eu1.pvp.net on message received
+[2026.12.08-09.10.25:885][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel bebed2b4-6248-5434-bfb5-73638a3e053c@eu2.pvp.net on message received
+[2026.12.08-09.10.25:927][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel 467a93ae-d287-5b95-b18d-d253e89ca0c8@eu2.pvp.net on message received
+[2026.12.08-09.10.25:927][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chatbox: Unable to find chatbox containing channel e2005c05-5940-5139-8bbb-a1874d89048c@eu1.pvp.net on message received
+[2026.12.08-09.10.26:160][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:160][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: teamfighttactics, live, tr_TR, presence_details_format_minimal, blocking: yes
+[2026.12.08-09.10.26:240][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:240][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: teamfighttactics, live, en_US, presence_details_format_minimal, blocking: yes
+[2026.12.08-09.10.26:254][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:254][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.10.26:278][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:278][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.10.26:284][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:285][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.10.26:285][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:285][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.10.26:412][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:412][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: teamfighttactics, live, tr_TR, presence_details_format_minimal, blocking: yes
+[2026.12.08-09.10.26:412][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:413][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: teamfighttactics, live, en_US, presence_details_format_minimal, blocking: yes
+[2026.12.08-09.10.26:523][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:523][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.10.26:523][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:524][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.10.26:636][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:636][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.10.26:636][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.10.26:636][600]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.10.27:319][600]LogPlatformInitializerV2: Initialized: ContentIndexManager in 3.813s
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initializing: LoginQueueManager
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initializing: AppearOfflineManager
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initialized: AppearOfflineManager in 0.000s
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initializing: PlatformOffersManager
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initialized: PlatformOffersManager in 0.000s
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initializing: PaymentsManager
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initialized: PaymentsManager in 0.000s
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initializing: FriendsManager
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initialized: FriendsManager in 0.000s
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initializing: AresWatermarkManager
+[2026.12.08-09.10.27:320][600]LogPlatformInitializerV2: Initialized: AresWatermarkManager in 0.000s
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initializing: TelemetrySampler
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initialized: TelemetrySampler in 0.000s
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initializing: VNGManager
+[2026.12.08-09.10.27:321][600]LogVNGManager: Warning: VNG not enabled! Skipping VNG Manager init.
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initialized: VNGManager in 0.000s
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initializing: ReporterFeedbackManager
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initialized: ReporterFeedbackManager in 0.000s
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initializing: RiotWarningManager
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initialized: RiotWarningManager in 0.001s
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initializing: HovercardCacheManager
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initialized: HovercardCacheManager in 0.000s
+[2026.12.08-09.10.27:321][600]LogPlatformInitializerV2: Initializing: AVSManager
+[2026.12.08-09.10.27:322][600]LogPlatformInitializerV2: Initialized: AVSManager in 0.001s
+[2026.12.08-09.10.27:322][600]LogPlatformInitializerV2: Initializing: DailyRewardsManager
+[2026.12.08-09.10.27:323][600]LogPlatformInitializerV2: Initializing: AresRGIFriendsClient
+[2026.12.08-09.10.27:325][600]LogPlatformInitializerV2: Initialized: AresRGIFriendsClient in 0.002s
+[2026.12.08-09.10.27:325][600]LogPlatformInitializerV2: Initializing: ClientExperimentationManager
+[2026.12.08-09.10.27:325][600]LogPlatformInitializerV2: Initializing: OutOfGameConfigurationManager
+[2026.12.08-09.10.27:325][600]LogPlatformInitializerV2: Initialized: OutOfGameConfigurationManager in 0.000s
+[2026.12.08-09.10.27:325][600]LogPlatformInitializerV2: Initializing: PlatformUILinkManager
+[2026.12.08-09.10.27:326][600]LogPlatformInitializerV2: Initialized: PlatformUILinkManager in 0.001s
+[2026.12.08-09.10.27:326][600]LogPlatformInitializerV2: Initializing: ActivityGatewayManager
+[2026.12.08-09.10.27:327][600]LogPlatformInitializerV2: Initialized: ActivityGatewayManager in 0.001s
+[2026.12.08-09.10.27:327][600]LogPlatformInitializerV2: Initializing: InventoryInitManager
+[2026.12.08-09.10.27:398][600]LogDisplayNameManager: Warning: Subject had empty display name. fe4ba55c-c965-5971-8b22-fa4fcf711de8
+[2026.12.08-09.10.27:398][600]LogDisplayNameManager: Warning: Subject had empty display name. fe4ba55c-c965-5971-8b22-fa4fcf711de8
+[2026.12.08-09.10.27:398][600]LogDisplayNameManager: Warning: Subject had empty display name. fe4ba55c-c965-5971-8b22-fa4fcf711de8
+[2026.12.08-09.10.27:399][600]LogDisplayNameManager: Warning: Subject had empty game name or tag line, skipping setting of Display FullName. GameName=Ben, TagLine=
+[2026.12.08-09.10.27:400][600]LogPlatformInitializerV2: Initialized: InventoryInitManager in 0.073s
+[2026.12.08-09.10.27:400][600]LogPlatformInitializerV2: Initializing: PreloadManager
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initializing: FriendNotificationManager
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initialized: FriendNotificationManager in 0.000s
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initializing: DisplayNameManager
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initializing: UITelemetryManager
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initialized: UITelemetryManager in 0.000s
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initializing: PlayerSettingsTelemetry
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initialized: PlayerSettingsTelemetry in 0.000s
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initializing: PremierSeasonManager
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initialized: PremierSeasonManager in 0.000s
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initializing: ActionBindingsManager
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initialized: ActionBindingsManager in 0.000s
+[2026.12.08-09.10.27:402][600]LogPlatformInitializerV2: Initializing: FavoritesManager
+[2026.12.08-09.10.27:403][600]LogPlatformInitializerV2: Initializing: AccoladeManager
+[2026.12.08-09.10.27:403][600]LogPlatformInitializerV2: Initialized: AccoladeManager in 0.001s
+[2026.12.08-09.10.27:403][600]LogPlatformInitializerV2: Initializing: RoamingSettingsManager
+[2026.12.08-09.10.27:403][600]LogRoamingSettingsManager: Roaming Settings Key: Ares.PlayerSettings
+[2026.12.08-09.10.27:403][600]LogPlatformInitializerV2: Initialized: RoamingSettingsManager in 0.000s
+[2026.12.08-09.10.27:403][600]LogPlatformInitializerV2: Initializing: MutedPatternsManager
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initialized: MutedPatternsManager in 0.000s
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initializing: JuiceScreenViewController
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initialized: JuiceScreenViewController in 0.000s
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initializing: PremierLeaderboardManager
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initialized: PremierLeaderboardManager in 0.000s
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initialized: ChatSessionManager in 4.501s
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initializing: TextChatManagerV2
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initializing: ChatFriendsMetadataManager
+[2026.12.08-09.10.27:404][600]LogPlatformInitializerV2: Initializing: PresenceManager
+[2026.12.08-09.10.27:405][600]LogPlatformInitializerV2: Initialized: EULAManager in 3.900s
+[2026.12.08-09.10.27:406][600]LogPlatformUILinkManager: Error: Could not get Discord linking status because of error: disabled
+[2026.12.08-09.10.27:407][600]LogPlatformUILinkManager: Error: Could not get Discord linking status because of error: disabled
+[2026.12.08-09.10.27:434][601]LogPlatformCommon: Platform HTTP Query End. QueryName: [playerLoadoutUpdate], URL [GET https://pd.eu.a.pvp.net/personalization/v3/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8/playerloadout], @trace_id:add6ecc6434675a289a744adf5b4a667 Response Code: [200], Seconds Since Query [3.935000]
+[2026.12.08-09.10.27:435][601]LogPlatformCommon: Platform HTTP Query End. QueryName: [DailyRewards_GET_QUEUE_CONFIG], URL [GET https://pd.eu.a.pvp.net/daily-ticket/v1/queue-config], @trace_id:d5ef1d0c42e3c88f2e4aca8d4d02ee3e Response Code: [200], Seconds Since Query [0.113000]
+[2026.12.08-09.10.27:435][601]LogPlatformCommon: Platform HTTP Query End. QueryName: [Experimentation_GroupAssignments], URL [POST https://pd.eu.a.pvp.net/experimentation/v2/group-assignments/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:981060f8444f0deeab3f4e81f0f1922c Response Code: [200], Seconds Since Query [0.110000]
+[2026.12.08-09.10.27:435][601]LogPlatformInitializerV2: Initialized: ClientExperimentationManager in 0.110s
+[2026.12.08-09.10.27:435][601]LogPlatformCommon: Platform HTTP Query End. QueryName: [DailyRewards_RENEW], URL [POST https://pd.eu.a.pvp.net/daily-ticket/v1/fe4ba55c-c965-5971-8b22-fa4fcf711de8/renew], @trace_id:57c332d447637cf4dbdef7959cb1bd58 Response Code: [200], Seconds Since Query [0.112000]
+[2026.12.08-09.10.27:436][601]LogDailyRewardsManager: UpdateDailyRewardsModel: Received daily rewards has 60573.000000 seconds remaining
+[2026.12.08-09.10.27:436][601]LogPlatformInitializerV2: Initialized: DailyRewardsManager in 0.114s
+[2026.12.08-09.10.27:437][601]LogPlatformInitializerV2: Initialized: ChatFriendsMetadataManager in 0.033s
+[2026.12.08-09.10.27:438][601]LogPlatformInitializerV2: Initialized: PresenceManager in 0.034s
+[2026.12.08-09.10.27:446][602]LogPlatformCommon: Platform HTTP Query End. QueryName: [Session_ReConnect], URL [GET https://glz-eu-1.eu.a.pvp.net/session/v1/sessions/fe4ba55c-c965-5971-8b22-fa4fcf711de8/reconnect], @trace_id:d5e9af274cb1001cf88e06b62df99767 Response Code: [200], Seconds Since Query [0.126000]
+[2026.12.08-09.10.27:463][604]LogPlatformCommon: Platform HTTP Query End. QueryName: [DisplayNameService_FetchPlayers_BySubjects], URL [PUT https://pd.eu.a.pvp.net/name-service/v2/players], @trace_id:583e5f204b1ea7c2bb06eab147a9ce52 Response Code: [200], Seconds Since Query [0.065000]
+[2026.12.08-09.10.27:514][610]LogPlatformCommon: Platform HTTP Query End. QueryName: [Accolades_GetAccolades], URL [GET https://pd.eu.a.pvp.net/accolades/v1/accolades], @trace_id:e933830848d707ce73574c9d2304669a Response Code: [200], Seconds Since Query [0.111000]
+[2026.12.08-09.10.27:514][610]LogPlatformCommon: Platform HTTP Query End. QueryName: [Favorites_GetFavorites], URL [GET https://pd.eu.a.pvp.net/favorites/v1/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8/favorites], @trace_id:4cfb62964193233645bd6cb99f96aa57 Response Code: [200], Seconds Since Query [0.112000]
+[2026.12.08-09.10.27:517][610]LogPlatformInitializerV2: Initialized: FavoritesManager in 0.112s
+[2026.12.08-09.10.27:518][611]LogRGIFriendsRiotGamesApi: Error: ConvertActivePlatformToFriendsPlatform Unrecognized Platform string: 
+[2026.12.08-09.10.27:535][613]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] platform-social: Could not determine the platform environment from the claims in the user info token - no information for the current platform was included.
+[2026.12.08-09.10.27:573][620]LogPlatformCommon: Platform HTTP Query End. QueryName: [LoginQueue_FetchToken], URL [POST https://euc1.pp.sgp.pvp.net/login-queue/v2/login/products/valorant/regions/eu], @trace_id:6bd548bd49affb21e55cf78f5504ac1a Response Code: [200], Seconds Since Query [0.127000]
+[2026.12.08-09.10.27:574][620]LogPlatformInitializerV2: Initialized: LoginQueueManager in 0.255s
+[2026.12.08-09.10.27:574][620]LogPlatformInitializerV2: Initializing: PlatformSessionManager
+[2026.12.08-09.10.27:605][625]LogPlatformCommon: Platform HTTP Query End. QueryName: [DisplayNameService_UpdatePlayer], URL [POST https://pd.eu.a.pvp.net/name-service/v3/players], @trace_id:0771e2da43e7827a8aa69b8e5c671c21 Response Code: [200], Seconds Since Query [0.068000]
+[2026.12.08-09.10.27:605][625]LogPlatformInitializerV2: Initialized: DisplayNameManager in 0.203s
+[2026.12.08-09.10.27:643][631]LogPlatformCommon: Platform HTTP Query End. QueryName: [Session_Connect], URL [POST https://glz-eu-1.eu.a.pvp.net/session/v2/sessions/fe4ba55c-c965-5971-8b22-fa4fcf711de8/connect], @trace_id:8d2927444e53826ce4608b90833da8e5 Response Code: [200], Seconds Since Query [0.067000]
+[2026.12.08-09.10.27:643][631]LogPlatformSessionManager: Loopstate changed from INVALID to MENUS
+[2026.12.08-09.10.27:643][631]LogGameFlowStateManager: Reconcile called with the current state: Initialization. No action taken.
+[2026.12.08-09.10.27:644][631]LogPlatformInitializerV2: Initialized: PlatformSessionManager in 0.069s
+[2026.12.08-09.10.27:644][631]LogPlatformInitializerV2: Initializing: AntiAddictionManager
+[2026.12.08-09.10.27:644][631]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] loyalty-v2: External process of product 'valorant' is not running. This is possibly a false session RMS notification. Skip session of sessionID: '4a7a9fb1-8816-4f26-b085-8d61f56d7821'
+[2026.12.08-09.10.27:648][631]LogPlatformInitializerV2: Initializing: CNAntiAddictionManager
+[2026.12.08-09.10.27:648][631]LogCNAntiAddictionManager: Warning: CN Anti-Addiction not enabled! Skipping CNAntiAddictionManager init.
+[2026.12.08-09.10.27:648][631]LogPlatformInitializerV2: Initialized: CNAntiAddictionManager in 0.000s
+[2026.12.08-09.10.27:648][631]LogPlatformInitializerV2: Initializing: PartyManager
+[2026.12.08-09.10.27:649][631]LogPlatformInitializerV2: Initializing: ContentManager
+[2026.12.08-09.10.27:649][631]LogPlatformInitializerV2: Initializing: PingManager
+[2026.12.08-09.10.27:650][631]LogPlatformInitializerV2: Initializing: MatchmakingManager
+[2026.12.08-09.10.27:650][631]LogPlatformInitializerV2: Initialized: MatchmakingManager in 0.000s
+[2026.12.08-09.10.27:650][631]LogPlatformInitializerV2: Initializing: StoreManager
+[2026.12.08-09.10.27:657][631]LogPlatformInitializerV2: Initializing: ContractDefinitionsManager
+[2026.12.08-09.10.27:657][631]LogPlatformInitializerV2: Initializing: MassRewardsManager
+[2026.12.08-09.10.27:657][631]LogPlatformInitializerV2: Initializing: AccountXPManager
+[2026.12.08-09.10.27:659][631]LogPlatformInitializerV2: Initialized: AntiAddictionManager in 0.016s
+[2026.12.08-09.10.27:659][631]LogRMSService: Received RMS update. URI: /riot-messaging-service/v1/messages/ares-session/v1/sessions/fe4ba55c-c965-5971-8b22-fa4fcf711de8
+[2026.12.08-09.10.27:659][631]LogPlatformSessionManager: Warning: Session Update had older version.
+[2026.12.08-09.10.27:661][632]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_FetchPremierSeasons], URL [GET https://pd.eu.a.pvp.net/premier/v1/affinities/eu/premier-seasons], @trace_id:2c5a3d4449385513b3ef389ca256510b Response Code: [200], Seconds Since Query [0.259000]
+[2026.12.08-09.10.27:825][632]LogRoamingSettingsManager: Applying roaming settings from service:
+{
+	"roamingSetttingsVersion": 15,
+	"floatSettings": [
+		{
+			"settingEnum": "EAresFloatSettingName::AllMusicOverallVolume",
+			"value": 0
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::CharacterSelectMusicVolume",
+			"value": 0
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::CrosshairCenterDotSize",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::CrosshairInnerLinesLineLength",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::CrosshairInnerLinesLineLengthVertical",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::CrosshairInnerLinesLineOffset",
+			"value": 0
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::CrosshairInnerLinesLineThickness",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::CrosshairInnerLinesMovementErrorScale",
+			"value": 0.019999999552965164
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::CrosshairInnerLinesOpacity",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::MenuAndLobbyMusicVolume",
+			"value": 0
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::MouseSensitivity",
+			"value": 0.40999999642372131
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::MouseSensitivityADS",
+			"value": 0.69999998807907104
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::MouseSensitivityZoomed",
+			"value": 0.69999998807907104
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::OverallVolume",
+			"value": 0.38421052694320679
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::SoundEffectsVolume",
+			"value": 0.81052613258361816
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::VideoVolume",
+			"value": 0
+		},
+		{
+			"settingEnum": "EAresFloatSettingName::VoiceOverVolume",
+			"value": 0.69999998807907104
+		}
+	],
+	"intSettings": [
+		{
+			"settingEnum": "EAresIntSettingName::ColorBlindMode",
+			"value": 2
+		},
+		{
+			"settingEnum": "EAresIntSettingName::LastAcceptedCodeOfConductVersion",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresIntSettingName::MicVolume",
+			"value": 100
+		},
+		{
+			"settingEnum": "EAresIntSettingName::PlayerPerfPresetInfo",
+			"value": 3
+		},
+		{
+			"settingEnum": "EAresIntSettingName::PlayerPerfShowFrameRate",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresIntSettingName::ShootingRangeDefuseModuleDifficultySetting",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresIntSettingName::ShootingRangeSkillTestSetting",
+			"value": 1
+		},
+		{
+			"settingEnum": "EAresIntSettingName::VoiceVolume",
+			"value": 100
+		}
+	],
+	"boolSettings": [
+		{
+			"settingEnum": "EAresBoolSettingName::AutoEquipPrioritizeStrongest",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::AutoEquipSkipsMelee",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::ContextAwareModuleComplete",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::CrosshairDisplayCenterDot",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::CrosshairInnerLinesShowMovementError",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::CrosshairInnerLinesShowShootingError",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::CrosshairOuterLinesShowLines",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::CustomPartyVoiceChatEnabled",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::CycleThroughSniperZoomLevels",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::EnableHRTF",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::EnableInstabilityIndicators",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::FadeCrosshairWithFiringError",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasAcceptedCodeOfConduct",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasAcceptedVoiceRecordingTerms",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasEverAppliedRoamingSettings",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasEverStartedAMatch",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasSeenBTEModal",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasSeenNewPlayerSettings",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasSeenPhotoSensitivityWarning",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasSeenSettingsTutorial",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasSeenTournamentsScreen",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasShownAgentDescriptionInRange",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::HasShownHushDescriptionInRange",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::MatureContentFilter",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::MinimapRotates",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::PushToTalkEnabled",
+			"value": true
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::ShowBlood",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::ShowBulletTracers",
+			"value": false
+		},
+		{
+			"settingEnum": "EAresBoolSettingName::ShowCorpses",
+			"value": false
+		}
+	],
+	"stringSettings": [
+		{
+			"settingEnum": "EAresStringSettingName::CrosshairColor",
+			"value": "(R=0,G=255,B=255,A=255)"
+		},
+		{
+			"settingEnum": "EAresStringSettingName::CrosshairColorCustom",
+			"value": "(R=0,G=0,B=128,A=255)"
+		},
+		{
+			"settingEnum": "EAresStringSettingName::CrosshairProfileName",
+			"value": "İçe Aktarılmış Profil 1"
+		},
+		{
+			"settingEnum": "EAresStringSettingName::LastSeenAdHocPopup",
+			"value": "Champions2023"
+		},
+		{
+			"settingEnum": "EAresStringSettingName::LastSeenFeaturedModeQueueId",
+			"value": "abilitydraftarena"
+		},
+		{
+			"settingEnum": "EAresStringSettingName::LastSeenSeasonalCinematic",
+			"value": "D816F42648EAF052117F9697A155B319"
+		},
+		{
+			"settingEnum": "EAresStringSettingName::LastSeenSeasonalPopup",
+			"value": "D816F42648EAF052117F9697A155B319"
+		},
+		{
+			"settingEnum": "EAresStringSettingName::SavedCrosshairProfileData",
+			"value": "{\"currentProfile\":11,\"profiles\":[{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":0,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.97346144914627075,\"centerDotSize\":2,\"centerDotOpacity\":0.96653467416763306,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":2,\"bAllowVertScaling\":true,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":true,\"firingErrorScale\":1.8198986053466797,\"movementErrorScale\":1.3950622081756592},\"outerLines\":{\"lineThickness\":5,\"lineLength\":10,\"lineLengthVertical\":10,\"lineOffset\":9,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":3,\"movementErrorScale\":0.31856346130371094}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"SSG Bots\"},{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":0,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":1,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":1,\"lineLength\":1,\"lineLengthVertical\":4,\"lineOffset\":0,\"bAllowVertScaling\":true,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":true,\"firingErrorScale\":1.2062458992004395,\"movementErrorScale\":3},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":false,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Nişangâh Profili\"},{\"primary\":{\"color\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":6,\"centerDotOpacity\":0.96653467416763306,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":3,\"lineLengthVertical\":2,\"lineOffset\":0,\"bAllowVertScaling\":true,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":0.89999997615814209,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":3},\"outerLines\":{\"lineThickness\":1,\"lineLength\":10,\"lineLengthVertical\":2,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":false,\"firingErrorScale\":3,\"movementErrorScale\":2.9793267250061035}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Nişangâh Profili\"},{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":0,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":true,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":1,\"lineLength\":3,\"lineLengthVertical\":3,\"lineOffset\":2,\"bAllowVertScaling\":true,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":false,\"firingErrorScale\":1.2062458992004395,\"movementErrorScale\":3},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":7,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":false,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Nişangâh Profili\"},{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Nişangâh Profili\"},{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":0,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.97346144914627075,\"centerDotSize\":1,\"centerDotOpacity\":0.96653467416763306,\"bDisplayCenterDot\":true,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":8,\"lineLength\":4,\"lineLengthVertical\":3,\"lineOffset\":2,\"bAllowVertScaling\":true,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":true,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":5,\"lineLength\":10,\"lineLengthVertical\":2,\"lineOffset\":9,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":false,\"firingErrorScale\":3,\"movementErrorScale\":0.31856346130371094}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Nişangâh Profili\"},{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Nişangâh Profili\"},{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":true,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":12,\"lineLengthVertical\":0,\"lineOffset\":5,\"bAllowVertScaling\":true,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":false,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":6,\"lineLength\":2,\"lineLengthVertical\":0,\"lineOffset\":5,\"bAllowVertScaling\":true,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":false,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":0.45699998736381531,\"centerDotOpacity\":1,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":true,\"bScaleToResolution\":false,\"profileName\":\"Imported Profile 1\"},{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Crosshair Profile\"},{\"primary\":{\"color\":{\"b\":255,\"g\":0,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":1,\"centerDotOpacity\":1,\"bDisplayCenterDot\":true,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":5,\"lineLength\":1,\"lineLengthVertical\":1,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":10,\"lineLength\":3,\"lineLengthVertical\":3,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":0,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Imported Profile 2\"},{\"primary\":{\"color\":{\"b\":255,\"g\":0,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.30000001192092896,\"centerDotSize\":3,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":true,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":4,\"lineLengthVertical\":4,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":0.90000003576278687,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":false,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"Imported Profile 3\"},{\"primary\":{\"color\":{\"b\":255,\"g\":255,\"r\":0,\"a\":255},\"colorCustom\":{\"b\":128,\"g\":0,\"r\":0,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":1,\"centerDotOpacity\":1,\"bDisplayCenterDot\":true,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":true,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":1,\"lineLength\":1,\"lineLengthVertical\":1,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":false,\"bShowMinError\":true,\"opacity\":1,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":0.019999999552965164},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":false,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"aDS\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":true,\"outlineThickness\":1,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0.5,\"centerDotSize\":2,\"centerDotOpacity\":1,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":2,\"lineLength\":6,\"lineLengthVertical\":6,\"lineOffset\":3,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.80000001192092896,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1},\"outerLines\":{\"lineThickness\":2,\"lineLength\":2,\"lineLengthVertical\":2,\"lineOffset\":10,\"bAllowVertScaling\":false,\"bShowMovementError\":true,\"bShowShootingError\":true,\"bShowMinError\":true,\"opacity\":0.34999999403953552,\"bShowLines\":true,\"firingErrorScale\":1,\"movementErrorScale\":1}},\"focusMode\":{\"color\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"colorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"bUseCustomColor\":false,\"bHasOutline\":false,\"outlineThickness\":0,\"outlineColor\":{\"b\":0,\"g\":0,\"r\":0,\"a\":255},\"outlineOpacity\":0,\"centerDotSize\":0,\"centerDotOpacity\":0,\"bDisplayCenterDot\":false,\"bFadeCrosshairWithFiringError\":false,\"bShowSpectatedPlayerCrosshair\":false,\"bHideCrosshair\":false,\"bFixMinErrorAcrossWeapons\":false,\"innerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0},\"outerLines\":{\"lineThickness\":0,\"lineLength\":0,\"lineLengthVertical\":0,\"lineOffset\":0,\"bAllowVertScaling\":false,\"bShowMovementError\":false,\"bShowShootingError\":false,\"bShowMinError\":false,\"opacity\":0,\"bShowLines\":false,\"firingErrorScale\":0,\"movementErrorScale\":0}},\"sniper\":{\"centerDotColor\":{\"b\":0,\"g\":0,\"r\":255,\"a\":255},\"centerDotColorCustom\":{\"b\":255,\"g\":255,\"r\":255,\"a\":255},\"centerDotSize\":1,\"centerDotOpacity\":0.75,\"bDisplayCenterDot\":true,\"bUseCustomCenterDotColor\":false},\"bUsePrimaryCrosshairForADS\":true,\"bUsePrimaryCrosshairForFocusMode\":false,\"bUseCustomCrosshairOnAllPrimary\":false,\"bUseAdvancedOptions\":false,\"bScaleToResolution\":false,\"profileName\":\"İçe Aktarılmış Profil 1\"}]}"
+		}
+	],
+	"actionMappings": [
+		{
+			"name": "Crouch",
+			"characterName": "None",
+			"bindIndex": 1,
+			"key": "LeftAlt",
+			"shift": false,
+			"ctrl": false,
+			"alt": false,
+			"cmd": false,
+			"tapHoldType": "None"
+		},
+		{
+			"name": "Ghost",
+			"characterName": "None",
+			"bindIndex": 0,
+			"key": "J",
+			"shift": false,
+			"ctrl": false,
+			"alt": false,
+			"cmd": false,
+			"tapHoldType": "None"
+		},
+		{
+			"name": "ShowExtendedInfo",
+			"characterName": "None",
+			"bindIndex": 0,
+			"key": "None",
+			"shift": false,
+			"ctrl": false,
+			"alt": false,
+			"cmd": false,
+			"tapHoldType": "None"
+		},
+		{
+			"name": "VOICE_TeamPTTAction",
+			"characterName": "None",
+			"bindIndex": 1,
+			"key": "ThumbMouseButton",
+			"shift": false,
+			"ctrl": false,
+			"alt": false,
+			"cmd": false,
+			"tapHoldType": "None"
+		},
+		{
+			"name": "VOICE_PartyPTTAction",
+			"characterName": "None",
+			"bindIndex": 1,
+			"key": "ThumbMouseButton2",
+			"shift": false,
+			"ctrl": false,
+			"alt": false,
+			"cmd": false,
+			"tapHoldType": "None"
+		}
+	],
+	"axisMappings": [],
+	"settingsProfiles": [],
+	"settingsProfileData": [
+		{
+			"profileName": "None",
+			"presetIndex": 0
+		}
+	]
+}
+[2026.12.08-09.10.27:827][632]LogActionBindingsManager: Warning: Set index to non-default when that character's index was already that non-default.
+[2026.12.08-09.10.27:844][632]LogRoamingSettingsManager: Successfully retrieved roaming settings.
+[2026.12.08-09.10.27:846][633]LogPlatformCommon: Platform HTTP Query End. QueryName: [Party_FetchCustomGameConfigs], URL [GET https://glz-eu-1.eu.a.pvp.net/parties/v1/parties/customgameconfigs], @trace_id:5047ac3846e03c3c57114e9b7648ac46 Response Code: [200], Seconds Since Query [0.197000]
+[2026.12.08-09.10.27:851][633]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetWallet], URL [GET https://pd.eu.a.pvp.net/store/v1/wallet/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:3b09ebfd420b534edb61e58c0273db99 Response Code: [200], Seconds Since Query [0.195000]
+[2026.12.08-09.10.27:852][633]LogPlatformCommon: Platform HTTP Query End. QueryName: [MassRewards_ReconcilePlayer], URL [POST https://pd.eu.a.pvp.net/mass-rewards/v1/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8/reconcile], @trace_id:55c764e54d03948179924f8119da99a6 Response Code: [200], Seconds Since Query [0.195000]
+[2026.12.08-09.10.27:852][633]LogPlatformInitializerV2: Initialized: MassRewardsManager in 0.195s
+[2026.12.08-09.10.27:852][633]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetAllEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:7ccb3d8b4d9129aba88092ac317f8cb5 Response Code: [200], Seconds Since Query [0.195000]
+[2026.12.08-09.10.27:869][633]LogPersonalizationManagerV2: Warning: Skin 24aee897-4cdc-b0fd-e596-1ba90fa6d1b2 incompatible with equippable c5de005c-4bdc-26a7-a47d-c295eaaae9d8
+[2026.12.08-09.10.27:872][633]LogPersonalizationManagerV2: Warning: Skin 24aee897-4cdc-b0fd-e596-1ba90fa6d1b2 incompatible with equippable c5de005c-4bdc-26a7-a47d-c295eaaae9d8
+[2026.12.08-09.10.27:873][633]LogInventoryManager: Warning: StoreManager is not initialized. Skipping HandlePlankNumbersIsUnlockedChange.
+[2026.12.08-09.10.27:874][633]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetAgentStorefront], URL [GET https://pd.eu.a.pvp.net/store/v1/storefronts/agent], @trace_id:be40899141ac128e485cb78c3a2e83d8 Response Code: [200], Seconds Since Query [0.216000]
+[2026.12.08-09.10.27:884][633]LogPlatformInitializerV2: Initialized: StoreManager in 0.235s
+[2026.12.08-09.10.27:885][633]LogPlatformInitializerV2: Initializing: SoupManager
+[2026.12.08-09.10.27:885][633]LogPlatformInitializerV2: Initialized: SoupManager in 0.001s
+[2026.12.08-09.10.27:886][633]LogPlatformInitializerV2: Initializing: ContractsManager
+[2026.12.08-09.10.27:888][633]LogPlatformInitializerV2: Initializing: GiftingManager
+[2026.12.08-09.10.27:890][633]LogPlatformInitializerV2: Initialized: GiftingManager in 0.002s
+[2026.12.08-09.10.27:890][633]LogPlatformCommon: Platform HTTP Query End. QueryName: [AccountXP_GetPlayer], URL [GET https://pd.eu.a.pvp.net/account-xp/v1/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:d125fca64158c49f345403928d572933 Response Code: [200], Seconds Since Query [0.233000]
+[2026.12.08-09.10.27:891][633]LogPlatformInitializerV2: Initialized: AccountXPManager in 0.234s
+[2026.12.08-09.10.27:891][633]LogPlatformCommon: Platform HTTP Query End. QueryName: [Content_FetchContent], URL [GET https://shared.eu.a.pvp.net/content-service/v3/content], @trace_id:9198cb96452f2d3bd3e34e88a7cda955 Response Code: [200], Seconds Since Query [0.242000]
+[2026.12.08-09.10.27:892][633]LogPlatformInitializerV2: Initialized: ContentManager in 0.243s
+[2026.12.08-09.10.27:892][633]LogPlatformInitializerV2: Initializing: PersonalizationManagerV2
+[2026.12.08-09.10.27:893][633]LogPlatformInitializerV2: Initializing: MMRManager
+[2026.12.08-09.10.27:896][633]LogPlatformInitializerV2: Initializing: BloomlineManager
+[2026.12.08-09.10.27:896][633]LogBloomlineManager: OnContentLoaded: content has loaded, proceeding with building group ID - agent ID map
+[2026.12.08-09.10.27:896][633]LogBloomlineManager: Initialization ongoing. Awaiting initial fetch of player bloomline data.
+[2026.12.08-09.10.27:897][633]LogBloomlineManager: Initialization ongoing. Awaiting initial fetch of player bloomline data.
+[2026.12.08-09.10.27:898][633]LogBloomlineManager: Initialization ongoing. Awaiting initial fetch of player bloomline data.
+[2026.12.08-09.10.27:898][633]LogBloomlineManager: Initialization ongoing. Awaiting initial fetch of player bloomline data.
+[2026.12.08-09.10.27:899][633]LogPlatformInitializerV2: Initializing: PremierManagerOld
+[2026.12.08-09.10.27:899][633]LogPlatformInitializerV2: Initialized: PremierManagerOld in 0.000s
+[2026.12.08-09.10.27:900][633]LogPlatformInitializerV2: Initializing: EsportsManager
+[2026.12.08-09.10.27:900][633]LogPlatformInitializerV2: Initialized: EsportsManager in 0.000s
+[2026.12.08-09.10.27:900][633]LogPlatformInitializerV2: Initializing: RegionIndexManager
+[2026.12.08-09.10.27:900][633]LogPlatformInitializerV2: Initialized: RegionIndexManager in 0.000s
+[2026.12.08-09.10.27:900][633]LogPlatformInitializerV2: Initializing: InboxManager
+[2026.12.08-09.10.27:900][633]LogPlatformInitializerV2: Initialized: InboxManager in 0.000s
+[2026.12.08-09.10.27:903][634]LogPlatformCommon: Platform HTTP Query End. QueryName: [ItemProgressionDefinitionsV2_Fetch], URL [GET https://pd.eu.a.pvp.net/contract-definitions/v3/item-upgrades], @trace_id:b5f1da9542bbeed8ba48ca97d9f3fbb5 Response Code: [200], Seconds Since Query [0.246000]
+[2026.12.08-09.10.28:041][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 57aca257-48e3-5884-f9e0-b5a3fcc3f493.  Skipping Reward.
+[2026.12.08-09.10.28:041][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 570a8b25-4eb6-6daa-254c-38a98a63705f.  Skipping Reward.
+[2026.12.08-09.10.28:042][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 87152cab-4be1-ed93-3dd4-3da130e8f728.  Skipping Reward.
+[2026.12.08-09.10.28:042][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: ef078eb2-4aba-c487-aa31-30b9a0eaebaa.  Skipping Reward.
+[2026.12.08-09.10.28:042][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 08d99bc0-4fc2-6c2b-1cab-2c86b9f10e58.  Skipping Reward.
+[2026.12.08-09.10.28:042][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: ebfd439f-4ca9-3357-7511-96803e4f64c0.  Skipping Reward.
+[2026.12.08-09.10.28:042][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 9a70b61c-4d25-a11c-2db0-0f8cc8184599.  Skipping Reward.
+[2026.12.08-09.10.28:042][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 1fb28e5b-4891-6a57-f517-ad9796073579.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: af3e4ba1-480c-eb92-cd5c-ea95ad61df68.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: fc33366e-4344-a310-957d-bcaf9d803edf.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: af8de140-4b85-a27b-059c-6ea335ddccfa.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 3f95c3f1-4c53-b252-22b2-6db39b4723ec.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 6ede2f83-4d78-b7b6-9902-039274bb2c41.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 0702de9e-48cc-edd4-1b7a-c89f586db80a.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 08da939d-4016-dd66-6754-c29123ad1874.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 442e0505-4f4c-eb26-cb34-37829c54709f.  Skipping Reward.
+[2026.12.08-09.10.28:043][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: e5cc8f24-4a08-67bb-7a01-94842ba7e787.  Skipping Reward.
+[2026.12.08-09.10.28:044][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: b7f375c2-4dbf-8c3c-099c-e288f5a7a29e.  Skipping Reward.
+[2026.12.08-09.10.28:044][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 204474b3-4433-ba4f-1e86-2985ca35f52d.  Skipping Reward.
+[2026.12.08-09.10.28:044][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: df582738-4a47-8a13-3c48-7b9b83c6025f.  Skipping Reward.
+[2026.12.08-09.10.28:044][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: a0cd3967-4188-661f-33a9-88a89838de43.  Skipping Reward.
+[2026.12.08-09.10.28:044][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 74e4bc87-42b0-9b13-6273-0392ba03a48e.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 3f74a0c4-45e4-84dc-887b-52a6f100fee1.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: e99f9eaf-4c0f-92ea-8eb8-56aab74016a4.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: a4e8c8b0-42fd-12d1-e779-5a99c742fa00.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 4cd3b546-4463-d8fb-d2e3-1fbea75f9cd7.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 1b5cc1a5-4f6c-c45c-3d8a-f69025fc1758.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 284afa63-4a71-7546-380b-a4bdf3f7db01.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 49c7238a-44f4-8fea-0264-5997a3d31bc1.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 9004395e-498e-9dd9-f41b-03a0ff81b465.  Skipping Reward.
+[2026.12.08-09.10.28:045][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: c101836a-4162-83ba-298b-3cacec7fc17a.  Skipping Reward.
+[2026.12.08-09.10.28:046][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 93875fe6-4df0-e4ed-9a99-899f7057ca94.  Skipping Reward.
+[2026.12.08-09.10.28:046][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 39674fa9-4e0b-fce5-4fbd-32bef5d6ef0c.  Skipping Reward.
+[2026.12.08-09.10.28:046][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 36f3f889-4cf7-b709-6505-a5a4aa3f9bad.  Skipping Reward.
+[2026.12.08-09.10.28:049][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 9ddc908d-48ee-64cb-dced-05afcd48c346.  Skipping Reward.
+[2026.12.08-09.10.28:049][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 5abfb265-4fee-dd24-f187-a8830d516550.  Skipping Reward.
+[2026.12.08-09.10.28:050][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 7e9e9620-401c-285e-0038-4aba0c5f3cbe.  Skipping Reward.
+[2026.12.08-09.10.28:050][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: edab031b-4eb3-a8d1-cfed-0cabaa4555f3.  Skipping Reward.
+[2026.12.08-09.10.28:050][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 01e639f7-439d-0622-1618-93afb3930ad9.  Skipping Reward.
+[2026.12.08-09.10.28:050][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 4b59cf9f-460d-23ab-827b-00aece65a420.  Skipping Reward.
+[2026.12.08-09.10.28:050][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 75a9d117-4e4e-6b41-046b-5db8ef1e6618.  Skipping Reward.
+[2026.12.08-09.10.28:050][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 12e9c854-44db-82bd-4940-818760adb837.  Skipping Reward.
+[2026.12.08-09.10.28:052][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 89b0d8ca-4c6d-56f2-08f2-14ab9c12a3da.  Skipping Reward.
+[2026.12.08-09.10.28:052][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 94016cf6-4243-54e5-ee03-58a2e0de7a2a.  Skipping Reward.
+[2026.12.08-09.10.28:052][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: b0b58aba-489c-17a0-c80f-3198bb67d01e.  Skipping Reward.
+[2026.12.08-09.10.28:052][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: e5539d52-4d81-9888-dc57-a3869246c076.  Skipping Reward.
+[2026.12.08-09.10.28:053][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: df3a9054-484b-e358-6935-139025e20e98.  Skipping Reward.
+[2026.12.08-09.10.28:053][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 2f37cc76-4e2f-6a8a-162f-778ba3471502.  Skipping Reward.
+[2026.12.08-09.10.28:053][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 40dcb114-4d68-6bf5-541f-40a3ba1e4fd0.  Skipping Reward.
+[2026.12.08-09.10.28:053][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 087d999a-4efd-a29e-efcd-eb9e6045bc87.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 321c8006-48a5-0c25-67a9-8a886d45f39d.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: c43c7710-462d-91cf-3e9f-a6b2a01bbf20.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: cebe93fa-4555-fca8-8b3f-8d8a9f9f8643.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 941e1294-468a-92f2-cbc8-8e9d5327fa54.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 95101cf8-4de3-8151-1f34-f690ce3a8297.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 5ffa5efc-4307-da63-6013-2c913aea9570.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 78287963-4b50-ca70-649b-6dba767449dd.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 3e8a7a13-45a3-8c6a-b0a0-c0b9c9e03254.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 93249d8b-464a-e526-b3e9-83b7d93041a4.  Skipping Reward.
+[2026.12.08-09.10.28:054][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: b85e6852-4e53-5c26-a73f-1781540f4b5f.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: f7501661-4bd2-0785-7546-168d6f5f71c1.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 8b9d069e-40a6-9037-ee7d-1fa024af8f29.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: df34a5bb-487b-54f1-3697-f7bd13516358.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 25915539-45ed-5314-4abb-fcb5fa610985.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 6ab93340-486f-e0ce-0f57-c38b2ba93d72.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: ff77080e-424c-66ac-187c-bcbea629518e.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 0239c3ab-43be-2d3b-3cce-90b429428543.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 93925826-4696-0390-46bd-ef96bb870ca7.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 41461e7f-4d17-e2f4-eb99-95a316e5d933.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: a9c7a906-4c1e-aa00-c6ce-44bb0b3f3678.  Skipping Reward.
+[2026.12.08-09.10.28:055][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 4b63e24b-4b8a-a7b4-1eae-928f5d320dcf.  Skipping Reward.
+[2026.12.08-09.10.28:056][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: dff86a3b-4528-46f9-c587-1ab41531049e.  Skipping Reward.
+[2026.12.08-09.10.28:058][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: d45f54c3-489d-642e-e368-eb92eb68274e.  Skipping Reward.
+[2026.12.08-09.10.28:058][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 6721d79c-46bf-372d-fe3e-a2a341a86390.  Skipping Reward.
+[2026.12.08-09.10.28:058][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 37389e8f-4d1f-0e30-1a28-70b3c842b375.  Skipping Reward.
+[2026.12.08-09.10.28:058][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: fe20f408-4c2b-a5ba-4399-619660d7cf4f.  Skipping Reward.
+[2026.12.08-09.10.28:058][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: 644b8653-4f97-f68c-f3ed-cd915fcd39d6.  Skipping Reward.
+[2026.12.08-09.10.28:058][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: faecc140-4618-6e86-061b-928a49a7fe3c.  Skipping Reward.
+[2026.12.08-09.10.28:059][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: a64c1821-4861-dd52-1033-acb80c846527.  Skipping Reward.
+[2026.12.08-09.10.28:059][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 3460738c-4387-dea5-f0b5-31837a237388.  Skipping Reward.
+[2026.12.08-09.10.28:059][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 6ded0849-42b3-0b22-480c-5cba2c57d614.  Skipping Reward.
+[2026.12.08-09.10.28:059][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: c31c7a62-4ac1-ea08-d5f3-e7a3f1b34c53.  Skipping Reward.
+[2026.12.08-09.10.28:059][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: c3868557-4e68-44ab-ac3f-65924eea7783.  Skipping Reward.
+[2026.12.08-09.10.28:059][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinChromaDataAsset with ID: e4376b03-423d-34ef-9f86-58887997e294.  Skipping Reward.
+[2026.12.08-09.10.28:059][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: fbc9521a-4adf-5502-9e9b-a599865422e6.  Skipping Reward.
+[2026.12.08-09.10.28:059][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 7bcfb411-4af1-ac01-3c33-b4b3ad4b1fac.  Skipping Reward.
+[2026.12.08-09.10.28:061][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 68cdf0ec-4977-9cce-eaee-a180e2a1e1de.  Skipping Reward.
+[2026.12.08-09.10.28:061][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 0cf6a1f8-4e3c-f1aa-7b00-9d852154e731.  Skipping Reward.
+[2026.12.08-09.10.28:062][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 0b2ad8c9-42ba-2cd3-2208-20b0d803ce8a.  Skipping Reward.
+[2026.12.08-09.10.28:062][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: be84322b-4b2e-aaf8-480a-1d8d1f9f333b.  Skipping Reward.
+[2026.12.08-09.10.28:062][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: f69712d6-4279-0e47-1030-c58777446f91.  Skipping Reward.
+[2026.12.08-09.10.28:062][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 616528fd-4ffe-9ac5-996f-f98be3fbb82e.  Skipping Reward.
+[2026.12.08-09.10.28:062][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: ee000783-4021-b8d2-165c-c984507edbb7.  Skipping Reward.
+[2026.12.08-09.10.28:062][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 767037f3-4301-70fb-0c78-9ebdc21aa139.  Skipping Reward.
+[2026.12.08-09.10.28:064][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: 5dc070cd-4f9b-502f-b412-8f9c98055ab6.  Skipping Reward.
+[2026.12.08-09.10.28:064][634]LogRewardGrantModelFactory: Warning: NewRewardModel couldn't find a EquippableSkinLevelDataAsset with ID: cd56fc19-4869-a589-9ef5-759baa6502cb.  Skipping Reward.
+[2026.12.08-09.10.28:064][634]LogPlatformInitializerV2: Initialized: ContractDefinitionsManager in 0.407s
+[2026.12.08-09.10.28:065][634]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_GetActivePremierSeason], URL [GET https://pd.eu.a.pvp.net/premier/v1/affinities/eu/premier-seasons/active], @trace_id:cac791ab461722e5abc26da9838bb1e9 Response Code: [200], Seconds Since Query [0.242000]
+[2026.12.08-09.10.28:107][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8/e7c63390-eda7-46e0-bb7a-a6abdacd2433], @trace_id:d4e774a04757a1359fc3a2af3537f2db Response Code: [200], Seconds Since Query [0.234000]
+[2026.12.08-09.10.28:108][635]LogPersonalizationManagerV2: Warning: Skin 24aee897-4cdc-b0fd-e596-1ba90fa6d1b2 incompatible with equippable c5de005c-4bdc-26a7-a47d-c295eaaae9d8
+[2026.12.08-09.10.28:110][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8/dd3bf334-87f3-40bd-b043-682a57a8dc3a], @trace_id:e0a525c24bffbf0a2a0ff5a6a6f59201 Response Code: [200], Seconds Since Query [0.237000]
+[2026.12.08-09.10.28:113][635]LogPersonalizationManagerV2: Warning: Skin 24aee897-4cdc-b0fd-e596-1ba90fa6d1b2 incompatible with equippable c5de005c-4bdc-26a7-a47d-c295eaaae9d8
+[2026.12.08-09.10.28:115][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8/3ad1b2b2-acdb-4524-852f-954a76ddae0a], @trace_id:e9bee6914f3c4708b86461a9da166005 Response Code: [200], Seconds Since Query [0.242000]
+[2026.12.08-09.10.28:116][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8/3f296c07-64c3-494c-923b-fe692a4fa1bd], @trace_id:99af28144ca49e198f560b803ee973d2 Response Code: [200], Seconds Since Query [0.243000]
+[2026.12.08-09.10.28:117][635]LogPersonalizationManagerV2: Warning: Skin 24aee897-4cdc-b0fd-e596-1ba90fa6d1b2 incompatible with equippable c5de005c-4bdc-26a7-a47d-c295eaaae9d8
+[2026.12.08-09.10.28:118][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8/01bb38e1-da47-4e6a-9b3d-945fe4655707], @trace_id:280db31b4c275fba3cc303a2bb8b06d8 Response Code: [200], Seconds Since Query [0.245000]
+[2026.12.08-09.10.28:118][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8/de7caa6b-adf7-4588-bbd1-143831e786c6], @trace_id:83628ed54b64b7137cb65084fef3c45e Response Code: [200], Seconds Since Query [0.245000]
+[2026.12.08-09.10.28:119][635]LogPersonalizationManagerV2: Warning: Skin 24aee897-4cdc-b0fd-e596-1ba90fa6d1b2 incompatible with equippable c5de005c-4bdc-26a7-a47d-c295eaaae9d8
+[2026.12.08-09.10.28:120][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Contracts_FetchActiveRecruitmentEvent], URL [GET https://pd.eu.a.pvp.net/contracts/v1/agents/activeRecruitmentEvent], @trace_id:c0701e1d4a9b32d98ff6aeb0dc3b0d77 Response Code: [204], Seconds Since Query [0.234000]
+[2026.12.08-09.10.28:120][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8/d5f120f8-ff8c-4aac-92ea-f2b5acbe9475], @trace_id:97fd06d14fc47b8858e158a52405815b Response Code: [200], Seconds Since Query [0.247000]
+[2026.12.08-09.10.28:122][635]LogPersonalizationManagerV2: Warning: Skin 24aee897-4cdc-b0fd-e596-1ba90fa6d1b2 incompatible with equippable c5de005c-4bdc-26a7-a47d-c295eaaae9d8
+[2026.12.08-09.10.28:123][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetEntitlements], URL [GET https://pd.eu.a.pvp.net/store/v1/entitlements/fe4ba55c-c965-5971-8b22-fa4fcf711de8/03a572de-4234-31ed-d344-ababa488f981], @trace_id:810b087e44f9bc48dc1d3f907a779173 Response Code: [200], Seconds Since Query [0.250000]
+[2026.12.08-09.10.28:124][635]LogPersonalizationManagerV2: Warning: Skin 24aee897-4cdc-b0fd-e596-1ba90fa6d1b2 incompatible with equippable c5de005c-4bdc-26a7-a47d-c295eaaae9d8
+[2026.12.08-09.10.28:124][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Contracts_FetchContracts], URL [GET https://pd.eu.a.pvp.net/contracts/v1/contracts/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:a810caca4c52b1aab8dc4c8d9f6daa40 Response Code: [200], Seconds Since Query [0.238000]
+[2026.12.08-09.10.28:124][635]LogContractsManager: Error: ValidateRecruitmentEvent: GetActiveRecruitmentEventData() returned nullptr even though recruitment event is enabled, failing init
+[2026.12.08-09.10.28:124][635]LogContractsManager: Error: Initialization failed with error RecruitmentInitConfigurationFailure
+[2026.12.08-09.10.28:124][635]LogPlatformInitializerV2: Error: Failed to initialize: ContractsManager (error: RecruitmentInitConfigurationFailure) after 0.239s
+[2026.12.08-09.10.28:124][635]LogPlatformInitializerV2: Initializing: ContractsViewController
+[2026.12.08-09.10.28:124][635]LogPlatformInitializerV2: Initialized: ContractsViewController in 0.000s
+[2026.12.08-09.10.28:126][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Bloomline_FetchValidQueues], URL [GET https://pd.eu.a.pvp.net/bloomline/v0/config/valid-queues], @trace_id:902d314540019537101886adfc6132c5 Response Code: [200], Seconds Since Query [0.228000]
+[2026.12.08-09.10.28:126][635]LogBloomlineManager: Initialization ongoing. Awaiting initial fetch of player bloomline data.
+[2026.12.08-09.10.28:126][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [playerLoadoutUpdate], URL [GET https://pd.eu.a.pvp.net/personalization/v3/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8/playerloadout], @trace_id:dd2bbb0b443d3eabc2a457b3a63b27c4 Response Code: [200], Seconds Since Query [0.233000]
+[2026.12.08-09.10.28:127][635]LogPlatformInitializerV2: Initialized: PersonalizationManagerV2 in 0.235s
+[2026.12.08-09.10.28:129][635]LogPlatformInitializerV2: Initializing: MatchDetailsManager
+[2026.12.08-09.10.28:129][635]LogPlatformInitializerV2: Initialized: MatchDetailsManager in 0.001s
+[2026.12.08-09.10.28:129][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Store_GetGiftPurchaserEligibility], URL [GET https://pd.eu.a.pvp.net/store/v1/gifts/fe4ba55c-c965-5971-8b22-fa4fcf711de8/purchasereligibility], @trace_id:2d15442448cf5081e1092dba8912f9f9 Response Code: [200], Seconds Since Query [0.240000]
+[2026.12.08-09.10.28:130][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [MMR_FetchPlayer], URL [GET https://pd.eu.a.pvp.net/mmr/v1/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:5b91ce3e479023a73dc2038f4ebde56a Response Code: [200], Seconds Since Query [0.234000]
+[2026.12.08-09.10.28:131][635]LogPlatformInitializerV2: Initialized: MMRManager in 0.238s
+[2026.12.08-09.10.28:132][635]LogPlatformInitializerV2: Initializing: PlayerFeedbackManager
+[2026.12.08-09.10.28:132][635]LogPlatformInitializerV2: Initialized: PlayerFeedbackManager in 0.000s
+[2026.12.08-09.10.28:132][635]LogPlatformInitializerV2: Initializing: NPELoader
+[2026.12.08-09.10.28:132][635]LogPlatformInitializerV2: Initialized: NPELoader in 0.000s
+[2026.12.08-09.10.28:132][635]LogPlatformInitializerV2: Initializing: PurchaseManager
+[2026.12.08-09.10.28:132][635]LogPlatformInitializerV2: Initialized: PurchaseManager in 0.000s
+[2026.12.08-09.10.28:132][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Bloomline_FetchPlayer], URL [GET https://pd.eu.a.pvp.net/bloomline/v0/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:8d4fe97340394cd1ab465587820a15a3 Response Code: [200], Seconds Since Query [0.233000]
+[2026.12.08-09.10.28:132][635]LogBloomlineManager: FetchBloomlineDataForPlayer->OnBloomlinePlayerFetched: Calling OnSuccess.ExecuteIfBound() for passed in OnSuccess callback
+[2026.12.08-09.10.28:169][635]LogPlatformInitializerV2: Initialized: BloomlineManager in 0.273s
+[2026.12.08-09.10.28:169][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_GetPremierConferences], URL [GET https://pd.eu.a.pvp.net/premier/v1/affinities/eu/conferences], @trace_id:42e9a38e4a5b6cd96323339dd162418a Response Code: [200], Seconds Since Query [0.270000]
+[2026.12.08-09.10.28:169][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_GetActivePremierSeason], URL [GET https://pd.eu.a.pvp.net/premier/v1/affinities/eu/premier-seasons/active], @trace_id:538809bc40d770b2ed7a948d2893e5f6 Response Code: [200], Seconds Since Query [0.270000]
+[2026.12.08-09.10.28:203][635]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_FetchPremierSeasons], URL [GET https://pd.eu.a.pvp.net/premier/v1/affinities/eu/premier-seasons], @trace_id:51566ecd4f16b410b68f0d929cc0dc47 Response Code: [200], Seconds Since Query [0.304000]
+[2026.12.08-09.10.28:264][635]LogPremierSeasonsModel: Premier Active Season ID: 08d281c5-4426-3aaa-3316-ebaf5f2c858a
+[2026.12.08-09.10.29:199][812]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Chat Session has not loaded: Settings
+[2026.12.08-09.10.29:216][813]LogPlatformInitializerV2: Initialized: TextChatManagerV2 in 1.812s
+[2026.12.08-09.10.29:216][813]LogPlatformInitializerV2: Initializing: PregameManager
+[2026.12.08-09.10.29:217][813]LogPlatformInitializerV2: Initializing: CoreGameManager
+[2026.12.08-09.10.29:219][813]LogCoreGameManager: Warning: RefreshPlayer invoked while loop state is not INGAME.
+[2026.12.08-09.10.29:219][813]LogPlatformInitializerV2: Initializing: WhisperChatManager
+[2026.12.08-09.10.29:219][813]LogPlatformInitializerV2: Initialized: WhisperChatManager in 0.000s
+[2026.12.08-09.10.29:219][813]LogPlatformInitializerV2: Initializing: RosterManager
+[2026.12.08-09.10.29:285][825]LogThreadedChatManager: Warning: We are not in a party chat room
+[2026.12.08-09.10.29:295][827]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_GetPlayer_V2], URL [GET https://pd.eu.a.pvp.net/premier/v2/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:cf5192f44f7c278909ba3ea339b11d63 Response Code: [200], Seconds Since Query [0.075000]
+[2026.12.08-09.10.29:295][827]LogPlatformInitializerV2: Initialized: RosterManager in 0.076s
+[2026.12.08-09.10.29:327][833]LogPlatformCommon: Platform HTTP Query End. QueryName: [Pregame_GetPlayer], URL [GET https://glz-eu-1.eu.a.pvp.net/pregame/v1/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:5890db34459bacb086ca9ca94b5ee3ac Response Code: [404], Seconds Since Query [0.110000]
+[2026.12.08-09.10.29:327][833]LogPlatformCommon: Warning: Platform HTTP: Pregame_GetPlayer: Query  HTTP response error occurred. Error Code 404 Body: {
+    "httpStatus":  404,
+    "errorCode":  "RESOURCE_NOT_FOUND",
+    "message":  "resource not found"
+}
+[2026.12.08-09.10.29:327][833]LogPregameManager: Error: Player Request encountered a network error: AmbassadorError:{ HTTPStatus: 404, ErrorCode: "RESOURCE_NOT_FOUND", Message:"resource not found", Details:"" }
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Initialized: PregameManager in 0.111s
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Initializing: PlayerLoginLocationHistoryManager
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Initialized: PlayerLoginLocationHistoryManager in 0.000s
+[2026.12.08-09.10.29:328][833]LogPlatformCommon: Platform HTTP Query End. QueryName: [CoreGame_FetchPlayer], URL [GET https://glz-eu-1.eu.a.pvp.net/core-game/v1/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8], @trace_id:6758bef842140dcc38610183b0bb382a Response Code: [404], Seconds Since Query [0.108000]
+[2026.12.08-09.10.29:328][833]LogPlatformCommon: Warning: Platform HTTP: CoreGame_FetchPlayer: Query  HTTP response error occurred. Error Code 404 Body: {
+    "httpStatus": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "resource not found"
+}
+[2026.12.08-09.10.29:328][833]LogCoreGameManager: Error: Encountered an error handling refresh player request. Status: 404.
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Initialized: CoreGameManager in 0.110s
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Initializing: BTEManager
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Initialized: BTEManager in 0.000s
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Initializing: VanguardManager
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Error: Failed to initialize: VanguardManager (error: VanguardInitFail) after 0.001s
+[2026.12.08-09.10.29:328][833]LogPlatformInitializerV2: Status is now: InitFailure
+[2026.12.08-09.10.29:329][833]LogShooterBlueprintLibrary: Warning: Warning from None: Hata Kodu: VAN -83
+[2026.12.08-09.10.29:329][833]LogShooterBlueprintLibrary: Warning: Warning from None: -83
+[2026.12.08-09.10.29:329][833]LogShooterBlueprintLibrary: Warning: Warning from None: Hata Kodu: VAN -83
+[2026.12.08-09.10.29:329][833]LogShooterBlueprintLibrary: Warning: Warning from None: -83
+[2026.12.08-09.10.29:338][833]LogAresClientEvents: Error: Marking Platform Faulted for Reason: VanguardFail
+[2026.12.08-09.10.29:338][833]LogGameFlowStateManager: Reconcile called with the current state: Initialization. No action taken.
+[2026.12.08-09.10.29:338][833]LogPlatformInitializerV2: Error: Failed to initialize: VanguardManager (error: VanguardInitFail) after 0.011s
+[2026.12.08-09.10.29:340][833]LogPlatformInitializerV2: Initialized: VanguardManager in 0.013s
+[2026.12.08-09.10.29:545][867]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_GetRoster_V2], URL [GET https://pd.eu.a.pvp.net/premier/v2/rosters/94ef3766-a831-453f-91cb-18ab37ad44dc], @trace_id:c27e07a74a4e7db8f370fab4c2a5446f Response Code: [200], Seconds Since Query [0.250000]
+[2026.12.08-09.10.29:618][879]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_GetMUCToken_Proxy], URL [GET https://pd.eu.a.pvp.net/premier/v1/rsp/rosters/v1/val-premier-eu/roster/94ef3766-a831-453f-91cb-18ab37ad44dc/muctoken], @trace_id:8a29b58f4a510da3777ca1b3b6168c37 Response Code: [200], Seconds Since Query [0.071000]
+[2026.12.08-09.10.29:689][891]LogPlatformCommon: Platform HTTP Query End. QueryName: [Premier_GetMUCToken_Proxy], URL [GET https://pd.eu.a.pvp.net/premier/v1/rsp/rosters/v1/val-premier-eu/roster/94ef3766-a831-453f-91cb-18ab37ad44dc/muctoken], @trace_id:8108a9de4ca34484fabe599573c99222 Response Code: [200], Seconds Since Query [0.071000]
+[2026.12.08-09.10.30:087][955]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: presence logging, muc 94ef3766-a831-453f-91cb-18ab37ad44dc@val-premier-eu.eu1.pvp.net removed from join queue
+[2026.12.08-09.10.30:294][988]LogTextChatRoomV2: Error: Sending out another request for participants of room 467a93ae-d287-5b95-b18d-d253e89ca0c8@eu2.pvp.net, because information appears to have never arrived.
+[2026.12.08-09.10.30:294][988]LogTextChatRoomV2: Error: Sending out another request for participants of room e2005c05-5940-5139-8bbb-a1874d89048c@eu1.pvp.net, because information appears to have never arrived.
+[2026.12.08-09.10.30:294][988]LogTextChatRoomV2: Error: Sending out another request for participants of room 0dacc760-e365-5e2d-8811-935c15782231@eu1.pvp.net, because information appears to have never arrived.
+[2026.12.08-09.10.30:294][988]LogTextChatRoomV2: Error: Sending out another request for participants of room 9ed4b18e-8764-5c45-88a2-de1e9a211361@eu1.pvp.net, because information appears to have never arrived.
+[2026.12.08-09.10.30:294][988]LogTextChatRoomV2: Error: Sending out another request for participants of room 552d7821-4620-5f6d-a6ca-ae66cef72872@eu1.pvp.net, because information appears to have never arrived.
+[2026.12.08-09.10.30:295][988]LogTextChatRoomV2: Error: Sending out another request for participants of room bebed2b4-6248-5434-bfb5-73638a3e053c@eu2.pvp.net, because information appears to have never arrived.
+[2026.12.08-09.10.30:295][988]LogTextChatRoomV2: Error: Sending out another request for participants of room 8d935d9e-9597-5dfa-a114-706a3139db23@eu2.pvp.net, because information appears to have never arrived.
+[2026.12.08-09.10.37:732][138]LogPlatformCommon: Platform HTTP Query End. QueryName: [Session_Heartbeat], URL [POST https://glz-eu-1.eu.a.pvp.net/session/v1/sessions/fe4ba55c-c965-5971-8b22-fa4fcf711de8/heartbeat], @trace_id:3097af4b4b3b8e5713f546b9b9e5f2eb Response Code: [200], Seconds Since Query [0.084000]
+[2026.12.08-09.10.48:992][930]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-aps1-prod.eu-gp-mumbai-1, not reporting stats.
+[2026.12.08-09.10.49:006][932]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-euc1-prod.eu-gp-frankfurt-1, not reporting stats.
+[2026.12.08-09.10.49:024][935]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-eun1-prod.eu-gp-stockholm-1, not reporting stats.
+[2026.12.08-09.10.49:777][ 56]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-eus2-prod.eu-gp-madrid-1, not reporting stats.
+[2026.12.08-09.10.49:989][ 90]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-euw2-prod.eu-gp-london-1, not reporting stats.
+[2026.12.08-09.10.50:008][ 93]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-euw3-prod.eu-gp-paris-1, not reporting stats.
+[2026.12.08-09.10.50:021][ 95]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-ist1-prod.eu-gp-istanbul-2, not reporting stats.
+[2026.12.08-09.10.50:777][212]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-ksa1-prod.eu-gp-riyadh-1, not reporting stats.
+[2026.12.08-09.10.50:993][246]LogPingManager: Warning: Failure to ping endpoint aresriot.aws-waw1-prod.eu-gp-warsaw-1, not reporting stats.
+[2026.12.08-09.10.50:994][246]LogPlatformInitializerV2: Initialized: PingManager in 23.345s
+[2026.12.08-09.10.51:112][265]LogPlatformCommon: Platform HTTP Query End. QueryName: [Party_FetchPlayer], URL [GET https://glz-eu-1.eu.a.pvp.net/parties/v1/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8?aresriot.aws-afs1-prod.eu-gp-capetown-1=183&aresriot.aws-apne1-prod.eu-gp-tokyo-1=281&aresriot.aws-aps1-prod.eu-gp-mumbai-1=164&aresriot.aws-euc1-prod.eu-gp-frankfurt-1=44&aresriot.aws-eun1-prod.eu-gp-stockholm-1=65&aresriot.aws-eus2-prod.eu-gp-madrid-1=77&aresriot.aws-euw2-prod.eu-gp-london-1=55&aresriot.aws-euw3-prod.eu-gp-paris-1=51&aresriot.aws-ist1-prod.eu-gp-istanbul-2=12&aresriot.aws-ksa1-prod.eu-gp-riyadh-1=126&aresriot.aws-waw1-prod.eu-gp-warsaw-1=62], @trace_id:f2c5e6654397e79b51ce5a86eec0728a Response Code: [200], Seconds Since Query [0.118000]
+[2026.12.08-09.10.51:131][268]LogPlatformCommon: Platform HTTP Query End. QueryName: [Latency_Stats], URL [POST https://shared.eu.a.pvp.net/latency/v1/ingestMulti], @trace_id:9ed0902b4ce3cce277f64ea85c32e64c Response Code: [204], Seconds Since Query [0.137000]
+[2026.12.08-09.10.51:182][276]LogPlatformCommon: Platform HTTP Query End. QueryName: [Party_FetchParty], URL [GET https://glz-eu-1.eu.a.pvp.net/parties/v1/parties/a1c928eb-da31-4d50-93ca-1d5366a44a3d], @trace_id:6db147f940bc1b8874fcbfa276cad97a Response Code: [200], Seconds Since Query [0.070000]
+[2026.12.08-09.10.51:182][276]LogGameFlowStateManager: Reconcile called with the current state: Initialization. No action taken.
+[2026.12.08-09.10.51:187][276]LogPlatformInitializerV2: Initialized: PartyManager in 23.539s
+[2026.12.08-09.10.51:289][289]LogPlatformCommon: Platform HTTP Query End. QueryName: [Party_FetchMUCToken], URL [GET https://glz-eu-1.eu.a.pvp.net/parties/v2/parties/a1c928eb-da31-4d50-93ca-1d5366a44a3d/muctoken], @trace_id:a126e6a844d0ab73300c1ba3c4a2f27a Response Code: [200], Seconds Since Query [0.106000]
+[2026.12.08-09.10.51:571][331]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: presence logging, muc a1c928eb-da31-4d50-93ca-1d5366a44a3d@ares-parties.eu2.pvp.net removed from join queue
+[2026.12.08-09.10.53:302][520]LogFlushGuard: Display: Decreasing the severity of the FlushGuard from [EFlushSeverity::Check] => [EFlushSeverity::None]
+[2026.12.08-09.10.53:302][520]LogPlatformInitializerV2: Initialized: PreloadManager in 25.902s
+[2026.12.08-09.11.06:032][514]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.11.06:032][514]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.11.06:032][514]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.11.06:033][514]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.11.08:040][817]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.11.08:042][817]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.11.08:042][817]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.11.08:042][817]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.11.17:807][341]LogPlatformCommon: Platform HTTP Query End. QueryName: [Session_Heartbeat], URL [POST https://glz-eu-1.eu.a.pvp.net/session/v1/sessions/fe4ba55c-c965-5971-8b22-fa4fcf711de8/heartbeat], @trace_id:8a100af147abc17611dec0aeb62da7ca Response Code: [200], Seconds Since Query [0.069000]
+[2026.12.08-09.11.23:598][347]LogPlatformCommon: Platform HTTP Query End. QueryName: [Config_FetchConfig], URL [GET https://shared.eu.a.pvp.net/v1/config/eu], @trace_id:378b64a845a23f984b6fa3b9269208df Response Code: [200], Seconds Since Query [0.098000]
+[2026.12.08-09.11.51:332][494]LogPlatformCommon: Platform HTTP Query End. QueryName: [AGS_GetActivity], URL [POST https://euc-prod.pp.sgp.pvp.net/activities/v1/lookup], @trace_id:47ab984d4385989d6a59e3a338b183c6 Response Code: [200], Seconds Since Query [0.137000]
+[2026.12.08-09.11.51:390][506]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] activity-gateway: on behalf of product 'valorant' patchline 'live': error 'activity_gateway_get_join_code_failure': in plugin library function GetJoinCodeSharedV1: Failed to get AGS join code: No join code found
+[2026.12.08-09.11.57:896][998]LogPlatformCommon: Platform HTTP Query End. QueryName: [Session_Heartbeat], URL [POST https://glz-eu-1.eu.a.pvp.net/session/v1/sessions/fe4ba55c-c965-5971-8b22-fa4fcf711de8/heartbeat], @trace_id:66f11aa44811ca5a1e846485c6698d09 Response Code: [200], Seconds Since Query [0.086000]
+[2026.12.08-09.12.07:724][215]LogRGILatencyMarkers: Warning: Latency marker (null) occurred before latency marker InputSample for frame 18214.
+[2026.12.08-09.12.07:728][215]LogTelemetryManager: Telemetry worker stopped. Flushing unfinished tasks.
+[2026.12.08-09.12.07:728][215]LogTelemetryManager: Flush completed successfully.
+[2026.12.08-09.12.07:745][215]LogScript: Warning: Script Msg: No world was found for object (/Engine/Transient.AresGameEngine_2147482591:BPAresGameInstance_C_2147482543.BPAresClientGameInstance_C_2147482474.AresRGIFriendsClient_2147482433) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.08-09.12.07:747][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: RSO authorization deleted
+[2026.12.08-09.12.07:749][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] player-preferences: in plugin library function ReadyCheck: Unauthorized: Player must be signed in.
+[2026.12.08-09.12.07:749][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] riot-messaging-service: Login session has gone away.
+[2026.12.08-09.12.07:750][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] scd: SCD not enabled.
+[2026.12.08-09.12.07:752][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] scd: SCD not enabled.
+[2026.12.08-09.12.07:756][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: RSO access token deleted
+[2026.12.08-09.12.07:756][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: xmpp socket closed: 8
+[2026.12.08-09.12.07:756][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: entitlements token deleted
+[2026.12.08-09.12.07:757][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: entitlements token deleted
+[2026.12.08-09.12.07:757][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Player display name deleted
+[2026.12.08-09.12.07:757][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Validator failed for XMPP_CONNECTION_STATE_COMMAND: Ignoring stale connection state for superseded attempt
+[2026.12.08-09.12.07:757][215]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] eula: : Failed to get current privacy policy content: Cancelled
+[2026.12.08-09.12.07:757][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Validator failed for CONVERSATIONS_LEAVE_FORBIDDEN: not connected to chat, service unavailable
+[2026.12.08-09.12.07:757][215]LogRiotGamesApiClient: Error: [RiotGamesApi LogMessage] rso-auth: error 'authorization_delete_failure': in plugin endpoint function HandleAuthorizationDelete during operation RevokeTokens: Failed to delete RSO authorization 512 server_error: Unable to connect to server
+[2026.12.08-09.12.07:758][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: call failed with error - multi-game presence not found
+[2026.12.08-09.12.07:808][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Validator failed for FETCH_PLAYER_AFFINITY_TOKEN_COMMAND: Cannot get affinity without access token.
+[2026.12.08-09.12.07:809][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Validator failed for FETCH_PLAYER_AFFINITY_TOKEN_COMMAND: Cannot get affinity without access token.
+[2026.12.08-09.12.07:809][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] chat: chat: Validator failed for FETCH_PLAYER_AFFINITY_TOKEN_COMMAND: Cannot get affinity without access token.
+[2026.12.08-09.12.08:360][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:360][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: teamfighttactics, live, tr_TR, presence_details_format_minimal, blocking: yes
+[2026.12.08-09.12.08:360][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:360][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: teamfighttactics, live, en_US, presence_details_format_minimal, blocking: yes
+[2026.12.08-09.12.08:440][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:440][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: teamfighttactics, live, tr_TR, presence_details_format_minimal, blocking: yes
+[2026.12.08-09.12.08:440][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:440][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: teamfighttactics, live, en_US, presence_details_format_minimal, blocking: yes
+[2026.12.08-09.12.08:596][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:597][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.12.08:597][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:597][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.12.08:682][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:682][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.12.08:682][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:682][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.12.08:930][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:930][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.12.08:930][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.08:930][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.12.09:009][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.09:010][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, tr_TR, INGAME, blocking: yes
+[2026.12.08-09.12.09:010][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: content path not found for product rgapi, patchline 
+[2026.12.08-09.12.09:010][215]LogRiotGamesApiClient: Warning: [RiotGamesApi LogMessage] product-localization: translation not found: valorant, live, en_US, INGAME, blocking: yes
+[2026.12.08-09.12.11:309][215]LogShooterGameUserSettings: Monitor info changed:
+[2026.12.08-09.12.11:309][215]LogShooterGameUserSettings:   [0] MONITOR\SAM7178\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001 (1920x1080)
+[2026.12.08-09.12.11:309][215]LogShooterGameUserSettings:    - 1920 x 1080 (120 Hz)
+[2026.12.08-09.12.11:309][215]LogShooterGameUserSettings:    - 1680 x 1050 (60 Hz)
+[2026.12.08-09.12.11:309][215]LogShooterGameUserSettings:    - 1600 x 900 (60 Hz)
+[2026.12.08-09.12.11:309][215]LogShooterGameUserSettings:    - 1280 x 1024 (75 Hz)
+[2026.12.08-09.12.11:309][215]LogShooterGameUserSettings:    - 1440 x 900 (60 Hz)
+[2026.12.08-09.12.11:309][215]LogShooterGameUserSettings:    - 1280 x 800 (60 Hz)
+[2026.12.08-09.12.11:310][215]LogShooterGameUserSettings:    - 1152 x 864 (75 Hz)
+[2026.12.08-09.12.11:310][215]LogShooterGameUserSettings:    - 1280 x 720 (60 Hz)
+[2026.12.08-09.12.11:310][215]LogShooterGameUserSettings:    - 1024 x 768 (75 Hz)
+[2026.12.08-09.12.11:412][215]LogShooterGameUserSettings: Monitor info changed:
+[2026.12.08-09.12.11:412][215]LogShooterGameUserSettings:   [0] MONITOR\SAM7178\{4d36e96e-e325-11ce-bfc1-08002be10318}\0001 (1920x1080)
+[2026.12.08-09.12.11:412][215]LogShooterGameUserSettings:    - 1920 x 1080 (120 Hz)
+[2026.12.08-09.12.11:413][215]LogShooterGameUserSettings:    - 1680 x 1050 (60 Hz)
+[2026.12.08-09.12.11:413][215]LogShooterGameUserSettings:    - 1600 x 900 (60 Hz)
+[2026.12.08-09.12.11:413][215]LogShooterGameUserSettings:    - 1280 x 1024 (75 Hz)
+[2026.12.08-09.12.11:413][215]LogShooterGameUserSettings:    - 1440 x 900 (60 Hz)
+[2026.12.08-09.12.11:413][215]LogShooterGameUserSettings:    - 1280 x 800 (60 Hz)
+[2026.12.08-09.12.11:413][215]LogShooterGameUserSettings:    - 1152 x 864 (75 Hz)
+[2026.12.08-09.12.11:413][215]LogShooterGameUserSettings:    - 1280 x 720 (60 Hz)
+[2026.12.08-09.12.11:414][215]LogShooterGameUserSettings:    - 1024 x 768 (75 Hz)
+[2026.12.08-09.12.11:477][215]LogAudio: Error: AresPlay2DEventGlobal could not find global SoundHandler.
+[2026.12.08-09.12.11:477][215]LogScript: Warning: Script Msg: No world was found for object (/Engine/Transient.AresGameEngine_2147482591:BPAresGameInstance_C_2147482543.BPAresClientGameInstance_C_2147482474.GlobalAudioManagerBP_C_2147481852) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.08-09.12.11:715][215]LogUnseenContentViewModel: Error: UnseenContentManager is not available
+[2026.12.08-09.12.12:207][215]LogTelemetryManager: Telemetry worker stopped. Flushing unfinished tasks.
+[2026.12.08-09.12.12:207][215]LogTelemetryManager: Flush completed successfully.
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module AIModule (547)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module NavigationSystem (546)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module WmfMediaFactory (543)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module WebMMediaFactory (541)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module WebMMedia (539)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module OpusDecoderElectra (537)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module OpenExrWrapper (535)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module ImgMediaFactory (533)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraPlayerFactory (531)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module AvfMediaFactory (529)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module FractureEngine (527)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module CharacterAI (525)
+[2026.12.08-09.12.12:603][215]LogModuleManager: Warning: Shutting down and abandoning module SessionServices (523)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module MovieSceneTracks (521)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module MovieScene (519)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module StreamingPauseRendering (517)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module BinkAudioDecoder (515)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module AudioMixerXAudio2 (513)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module AudioMixer (512)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module AudioMixerCore (511)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module TypedElementRuntime (507)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module TypedElementFramework (505)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module ImageWriteQueue (503)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module ValGameStateLibrary (501)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module TADSlack (499)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module RGIQRCode (497)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module ProvisionerEvents (495)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module EsportsEvents (493)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module DynamicVolume (491)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module AresTechArt (489)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module TakeMovieScene (487)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module RemoteControlProtocol (485)
+[2026.12.08-09.12.12:604][215]LogModuleManager: Warning: Shutting down and abandoning module RemoteControlCommon (483)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module WebRemoteControl (481)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module RemoteControlLogic (479)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module RemoteControl (477)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module RemoteControlInterception (475)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module VTSPlugin (473)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module UmbraCulling (471)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module TraceUtilities (469)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module Reflex (467)
+[2026.12.08-09.12.12:605][215]LogModuleManager: Warning: Shutting down and abandoning module ModelViewViewModel (465)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module HoudiniEngineRuntime (463)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module GooglePAD (461)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module DynamicMesh (459)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module GeometryAlgorithms (457)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module CommonInput (455)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module CommonUI (453)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module AudioWidgets (451)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module AdvancedWidgets (450)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module AudioCapture (447)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module AudioCaptureWasapi (446)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module AssetTags (443)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module ArchVisCharacter (441)
+[2026.12.08-09.12.12:606][215]LogModuleManager: Warning: Shutting down and abandoning module AppleImageUtils (439)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module ActorLayerUtilities (437)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module RGIInputLatency (435)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module RGIDisplayRefreshRate (433)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module PlayerFeedbackToolModule (431)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module PerformanceDxInfo (429)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module LoginFlow (427)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module PlayTimeLimit (425)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module Rejoin (423)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module Hotfix (421)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module PatchCheck (419)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module Lobby (417)
+[2026.12.08-09.12.12:607][215]LogModuleManager: Warning: Shutting down and abandoning module Party (415)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module Qos (413)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module TemplateSequence (409)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module SequencerScripting (407)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module MediaPlate (405)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module MediaCompositing (403)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module ImgMedia (401)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module InterchangeCommonParser (399)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module InterchangeDispatcher (397)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module InterchangeExport (395)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module InterchangeMessages (393)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module GLTFCore (391)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module WebSocketNetworking (389)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module StructUtilsEngine (387)
+[2026.12.08-09.12.12:608][215]LogModuleManager: Warning: Shutting down and abandoning module OpenImageDenoise (385)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module LocalizableMessageBlueprint (383)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module LocalizableMessage (381)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module JWT (379)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module GeometryCollectionNodes (377)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module GeometryCollectionTracks (375)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module DataflowNodes (373)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module DataflowEnginePlugin (371)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module ChaosUserDataPT (369)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module BackChannel (367)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module AutomationUtils (365)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module UObjectPlugin (363)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module ControlRigSpline (361)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module AINavigation (359)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module AICopilot (357)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module SDFutureExtensions (355)
+[2026.12.08-09.12.12:609][215]LogModuleManager: Warning: Shutting down and abandoning module ModularGameplayActors (353)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module GameplayMessageRuntime (351)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGITonemapping (349)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGIServerHttpRouter (347)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGISentryEventSubmitter (345)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGIPatchlineData (343)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGIMetrics (341)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGICore (339)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGICoreUObject (337)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module CoreSDKUtils (335)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RiotGamesApi (333)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGISocialShared (331)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGISocialNotifications (329)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGIPermissions (327)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGIPermissionsRiotGamesApi (325)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGIOPHttp (323)
+[2026.12.08-09.12.12:610][215]LogModuleManager: Warning: Shutting down and abandoning module RGIHotfix (321)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module RGIFriends (319)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module RGIFriendsRiotGamesApi (317)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module OnlineSubsystemRiotTests (315)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module RedTalariaUrls (313)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module RGISlackRuntime (311)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module RGISlackRunnerBugReport (309)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module RGISlackRunner (307)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module ShooterWwiseAudio (305)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module RGILatencyMarkers (303)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module InputTooling (301)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module ShooterCore (299)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module ShooterContent (297)
+[2026.12.08-09.12.12:611][215]LogModuleManager: Warning: Shutting down and abandoning module ShooterGame (295)
+[2026.12.08-09.12.12:612][215]LogModuleManager: Warning: Shutting down and abandoning module TADVideoRecording (293)
+[2026.12.08-09.12.12:612][215]LogModuleManager: Warning: Shutting down and abandoning module SlackPlugin (291)
+[2026.12.08-09.12.12:612][215]LogModuleManager: Warning: Shutting down and abandoning module WebBrowserWidget (289)
+[2026.12.08-09.12.12:612][215]LogModuleManager: Warning: Shutting down and abandoning module WebBrowser (288)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module Synthesis (285)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module SoundFields (283)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module SignificanceManager (281)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module RigVM (279)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module ProceduralMeshComponent (277)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module MsQuicRuntime (275)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module MetasoundEngineTest (273)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module MetasoundEngine (271)
+[2026.12.08-09.12.12:714][215]LogModuleManager: Warning: Shutting down and abandoning module WaveTable (270)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module AudioCodecEngine (268)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module MetasoundStandardNodes (265)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module MetasoundFrontend (263)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module MetasoundGenerator (261)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module MetasoundGraphCore (259)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module GameplayAbilities (257)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module SQLiteCore (255)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module DataRegistry (253)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module CustomMeshComponent (251)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module CableComponent (249)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module AudioSynesthesia (247)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module AudioAnalyzer (246)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module AudioSynesthesiaCore (243)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module SignalProcessing (242)
+[2026.12.08-09.12.12:715][215]LogModuleManager: Warning: Shutting down and abandoning module ApexDestruction (239)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module ActorSequence (237)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module UdpMessaging (235)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module TcpMessaging (233)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module ImgMediaEngine (231)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module InterchangePipelines (229)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module InterchangeImport (227)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module InterchangeFactoryNodes (225)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module InterchangeNodes (223)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module StructUtils (221)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module ModularGameplay (219)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module Gauntlet (217)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module PBIK (215)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module FullBodyIK (213)
+[2026.12.08-09.12.12:716][215]LogModuleManager: Warning: Shutting down and abandoning module ChaosCaching (211)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module EnhancedInput (209)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module FacialAnimation (207)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module AnimationSharing (205)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module GameplayCameras (203)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module IKRig (201)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module ControlRig (199)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module Constraints (198)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module LevelSequence (196)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module Paper2D (193)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module RGIPlayerController (191)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module RGIVideoRecording (189)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module RGISlack (187)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module RGIJiraSubmitter (185)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module RGIJiraSubmitterCore (183)
+[2026.12.08-09.12.12:717][215]LogModuleManager: Warning: Shutting down and abandoning module Wwise (181)
+[2026.12.08-09.12.12:718][215]LogModuleManager: Warning: Shutting down and abandoning module AkAudio (180)
+[2026.12.08-09.12.12:757][215]LogModuleManager: Warning: Shutting down and abandoning module WwiseConcurrency (179)
+[2026.12.08-09.12.12:757][215]LogModuleManager: Warning: Shutting down and abandoning module WwiseProcessing (177)
+[2026.12.08-09.12.12:758][215]LogModuleManager: Warning: Shutting down and abandoning module WwiseFileHandler (175)
+[2026.12.08-09.12.12:758][215]LogModuleManager: Warning: Shutting down and abandoning module WwiseResourceLoader (173)
+[2026.12.08-09.12.12:758][215]LogModuleManager: Warning: Shutting down and abandoning module WwiseSoundEngine (171)
+[2026.12.08-09.12.12:758][215]LogModuleManager: Warning: Shutting down and abandoning module WindowsMoviePlayer (167)
+[2026.12.08-09.12.12:758][215]LogModuleManager: Warning: Shutting down and abandoning module WebMMoviePlayer (165)
+[2026.12.08-09.12.12:758][215]LogModuleManager: Warning: Shutting down and abandoning module AndroidFileServer (163)
+[2026.12.08-09.12.12:758][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraPlayerPlugin (161)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraPlayerRuntime (159)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraCDM (158)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraSubtitles (156)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraHTTPStream (154)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraCodecFactory (152)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraSamples (150)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraBase (148)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraPlayerPluginHandler (145)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ElectraDecoders (143)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module NetworkReplayStreaming (141)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module PacketHandler (139)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module ClothingSystemRuntimeNv (137)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module MediaAssets (135)
+[2026.12.08-09.12.12:759][215]LogModuleManager: Warning: Shutting down and abandoning module Overlay (133)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module UMG (131)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module Slate (129)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module SlateCore (127)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module MRMesh (125)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module Messaging (123)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module HeadMountedDisplay (121)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module Networking (119)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module Core (117)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module TelemetryUtils (114)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module AntiLag2 (111)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module ImageWrapper (109)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module InputCore (107)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module ChaosSolverEngine (105)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module FieldSystemEngine (104)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module Chaos (101)
+[2026.12.08-09.12.12:760][215]LogModuleManager: Warning: Shutting down and abandoning module GeometryCore (100)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module WindowsPlatformFeatures (97)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module GameplayMediaEncoder (96)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module AVEncoder (95)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module D3D11RHI (91)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module WindowsDeviceProfileSelector (89)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module ExampleDeviceProfileSelector (87)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module ChunkDownloader (85)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module RTPPlugin (83)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module LauncherChunkInstaller (81)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module OnlineSubsystem (79)
+[2026.12.08-09.12.12:761][215]LogModuleManager: Warning: Shutting down and abandoning module HTTP (72)
+[2026.12.08-09.12.12:761][215]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 2 outstanding Http Requests:
+[2026.12.08-09.12.12:761][215]LogHttp: Warning: 	verb=[POST] url=[https://glz-eu-1.eu.a.pvp.net/session/v1/sessions/fe4ba55c-c965-5971-8b22-fa4fcf711de8/disconnect] refs=[1] status=Processing
+[2026.12.08-09.12.12:762][215]LogHttp: Warning: 	verb=[DELETE] url=[https://glz-eu-1.eu.a.pvp.net/parties/v1/players/fe4ba55c-c965-5971-8b22-fa4fcf711de8] refs=[1] status=Processing
+[2026.12.08-09.12.12:782][215]LogModuleManager: Warning: Shutting down and abandoning module SSL (71)
+[2026.12.08-09.12.12:784][215]LogModuleManager: Warning: Shutting down and abandoning module OnlineSubsystemUtils (67)
+[2026.12.08-09.12.12:784][215]LogModuleManager: Warning: Shutting down and abandoning module OnlineServicesCommonEngineUtils (65)
+[2026.12.08-09.12.12:784][215]LogModuleManager: Warning: Shutting down and abandoning module OnlineServicesCommon (63)
+[2026.12.08-09.12.12:784][215]LogModuleManager: Warning: Shutting down and abandoning module OnlineServicesInterface (61)
+[2026.12.08-09.12.12:784][215]LogModuleManager: Warning: Shutting down and abandoning module WmfMedia (59)
+[2026.12.08-09.12.12:785][215]LogModuleManager: Warning: Shutting down and abandoning module Media (58)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module ExrReaderGpu (55)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module EncoderNVENC (53)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module EncoderAMF (51)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module KawaiiPhysics (49)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module ChaosCloth (47)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module VariantManagerContent (45)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module GLTFExporter (43)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module BlueprintComponentReference (41)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module ACLPlugin (39)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module AISupportModule (37)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module PlatformUI (35)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module AntiLag2Settings (33)
+[2026.12.08-09.12.12:786][215]LogModuleManager: Warning: Shutting down and abandoning module PythonScriptPluginPreload (31)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module PlatformCryptoOpenSSL (29)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module PlatformCryptoTypes (27)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module IoStoreOnDemand (25)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module RenderCore (22)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module Landscape (20)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module SlateRHIRenderer (18)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module AnimGraphRuntime (16)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module Renderer (14)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module Engine (12)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module CoreUObject (10)
+[2026.12.08-09.12.12:787][215]LogModuleManager: Warning: Shutting down and abandoning module SandboxFile (8)
+[2026.12.08-09.12.12:788][215]LogModuleManager: Warning: Shutting down and abandoning module PlatformCrypto (6)
+[2026.12.08-09.12.12:788][215]LogModuleManager: Warning: Shutting down and abandoning module PakFile (4)
+[2026.12.08-09.12.13:086][215]LogModuleManager: Warning: Shutting down and abandoning module RSA (3)
+[2026.12.08-09.12.13:137][215]Log file closed, 12/08/26 12:12:13

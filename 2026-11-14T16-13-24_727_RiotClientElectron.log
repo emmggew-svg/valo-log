@@ -1,0 +1,55 @@
+[2026-12-14 16:13:24.855] [info]                        Starting RiotClientUx electron with args {
+  appPort: 53454,
+  remotingAuthToken: 'EADxkR-kLntqBWpvCpBKKg',
+  logDir: 'C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs',
+  userDataRoot: 'C:/Users/emmgg/AppData/Local/Riot Games/Riot Client',
+  crashpadEnvironment: 'KeystoneFoundationLiveWin',
+  appPid: 12560,
+  machineId: 'QX2PZgtdNkuucQksjAId2Q==',
+  allowChromeDevTools: false,
+  enableHardwareAcceleration: true,
+  launchProduct: 'valorant',
+  sessionId: '04b70c66-42fb-d04d-87fe-f53a184aad1f'
+}
+[2026-12-14 16:13:24.859] [info]                        Logging to C:\Users\emmgg\AppData\Local\Riot Games\Riot Client\Logs\Riot Client Electron Logs\2026-11-14T16-13-24_727_RiotClientElectron.log
+[2026-12-14 16:13:24.860] [info]                        RC_TEST_MODE environment variable: undefined
+[2026-12-14 16:13:24.861] [info]                        NODE_ENV production
+[2026-12-14 16:13:24.862] [info]                        isDevelopment false
+[2026-12-14 16:13:24.868] [info]  (InstallSettings)     Fetching RiotClientSettings.yaml from: C:\Users\emmgg\AppData\Local\Riot Games\Riot Client\Config\RiotClientSettings.yaml
+[2026-12-14 16:13:25.110] [info]                        Starting server for production...
+[2026-12-14 16:13:25.158] [info]                        Static server started on port 53478
+[2026-12-14 16:13:25.161] [info]                        Creating socket..
+[2026-12-14 16:13:25.173] [info]                        Watchdog check - appPid: 12560, RC_TEST_MODE: undefined
+[2026-12-14 16:13:25.174] [info]                        [E2E][watchdog-path] { appPid: 12560, rcTestMode: false, starting: true }
+[2026-12-14 16:13:25.175] [info]                        Starting RCSWatchdog...
+[2026-12-14 16:13:25.177] [info]  (RCSWatchdog)         Interval set to check if process 12560 is running every 1000ms
+[2026-12-14 16:13:25.178] [info]                        RCSWatchdog started successfully
+[2026-12-14 16:13:25.273] [info]  (SplashScreenManager) Displaying splash screen from val-splash2.html for 2700ms
+[2026-12-14 16:13:25.299] [info]                        app.isPackaged true
+[2026-12-14 16:13:25.331] [info]                        Loading page from http://127.0.0.1:53478/index.html
+[2026-12-14 16:13:25.423] [info]  (TelemetryCollector)  Started time sample for phase:ux_electron_loaded_to_interactive
+[2026-12-14 16:13:25.454] [info]                        Starting CookieJarService
+[2026-12-14 16:13:25.510] [info]  (TelemetryCollector)  Ending time sample for phase:ux_launch_to_electron_loaded
+[2026-12-14 16:13:25.879] [info]  (SentryService)       Resources initialized and set in Sentry
+[2026-12-14 16:13:25.898] [error]                       Firebase credentials are missing or empty
+[2026-12-14 16:13:25.954] [info]                        [main] Feature flag /client-feature-flags/v1/flags/youtube_embed_referer/enabled updated: true
+[2026-12-14 16:13:25.959] [info]                        [main] Link tagging domain denylist updated: {"errorCode":"RPC_ERROR","httpStatus":202,"implementationDetails":{},"message":"Accepted: Subscribe to endpoint to be notified when config is available"}
+[2026-12-14 16:13:26.126] [info]  (SplashScreenManager) Splash screen is ready to show
+[2026-12-14 16:13:30.407] [info]  (SplashScreenManager) Waited for 5132ms which is above 2700ms. Max showtime reached. Closing splash screen immediately
+[2026-12-14 16:13:30.409] [info]  (ipcRenderer)         get-args {
+  appPort: 53454,
+  remotingAuthToken: 'EADxkR-kLntqBWpvCpBKKg',
+  logDir: 'C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Logs',
+  userDataRoot: 'C:/Users/emmgg/AppData/Local/Riot Games/Riot Client',
+  crashpadEnvironment: 'KeystoneFoundationLiveWin',
+  appPid: 12560,
+  machineId: 'QX2PZgtdNkuucQksjAId2Q==',
+  allowChromeDevTools: false,
+  enableHardwareAcceleration: true,
+  launchProduct: 'valorant',
+  sessionId: '04b70c66-42fb-d04d-87fe-f53a184aad1f'
+}
+[2026-12-14 16:13:30.479] [info]  (SplashScreenManager) Splash screen is closed
+[2026-12-14 16:13:30.575] [info]  (DataBinding)         port: 53454, token: EADxkR-kLntqBWpvCpBKKg
+[2026-12-14 16:13:30.588] [info]  (DataBinding)         created
+[2026-12-14 16:13:30.950] [info]  (SplashScreenManager) Waited for 5675ms which is above 2700ms. Max showtime reached. Closing splash screen immediately

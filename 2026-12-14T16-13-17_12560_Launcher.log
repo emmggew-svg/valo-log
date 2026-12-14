@@ -1,0 +1,68 @@
+000000.000| ALWAYS| Logging started at 2026-12-14T16:13:17.297
+000000.002| ALWAYS| App Root: C:/Riot Games/Riot Client
+000000.003| ALWAYS| Command line arguments:
+    --launch-product=valorant
+    --launch-patchline=live
+    --force-auto-patch
+    --shard=valorant:live:eu
+    --locale=tr_TR
+    --session-id=04b70c66-42fb-d04d-87fe-f53a184aad1f
+    --install-flow
+    --agent-pid=15156
+    --agent-port=53433
+    --agent-auth-token=<redacted>
+000000.032|   OKAY| Initializing Open Telemetry
+000000.032|   OKAY| Initialize Open Telemetry Logger
+000000.032|   OKAY| Open Telemetry Logger provider set successfully.
+000000.032|  ERROR| Reading self-update install settings: Error opening file: Error code 3: Sistem belirtilen yolu bulamıyor.
+000000.032| ALWAYS| Launcher Build CL:5424
+000000.032|   OKAY| Launcher enabled with the following metadata:
+000000.032|   OKAY|   appName:   Riot Client Launcher
+000000.033|   OKAY|   version:   144.0.3.5424
+000000.033|   OKAY|   machineId: QX2PZgtdNkuucQksjAId2Q==
+000000.033|   OKAY|   os:        windows
+000000.033|   OKAY|   osVersion: 11 Home Single Language, x64
+000000.033|   OKAY|   sessionId: 04b70c66-42fb-d04d-87fe-f53a184aad1f
+000000.033|   OKAY| Could not deserialize RiotClientSettings.yaml
+000000.033| ALWAYS| Creating config directory C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Config
+000000.033| ALWAYS| Locking mutex file C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Config/lockfile_
+000000.034| ALWAYS| Lock file was not detected at C:/Users/emmgg/AppData/Local/Riot Games/Riot Client/Config/lockfile
+000000.046|   OKAY| Set default locale to en_US. Current locale is tr_TR.
+000001.044| ALWAYS| SplashScreen: OnInitialize
+000001.045| ALWAYS| NativeScreenManager: Setting window size to 392x488.
+000001.045| ALWAYS| NativeScreenManager: Keeping window hidden.
+000001.045| ALWAYS| NativeScreenManager: Centering screen on monitor.
+000001.045| ALWAYS| NativeScreenManager: Keeping window hidden.
+000001.046| ALWAYS| NativeScreenManager: Successfully transitioned to new screen (not draggable).
+000001.051| ALWAYS| InstallRemotingServer: starting remoting server on port 53435
+000001.053|   OKAY| RemotingServer: listening on port 53435
+000001.055|   WARN| Reading self-update install settings: Error opening file: Error code 2: Sistem belirtilen dosyayı bulamıyor.
+000001.074|   OKAY| Requesting config from https://clientconfig.rpg.riotgames.com/api/v1/config/public?region=NA1&os=windows&app=Riot%20Client&version=144.0.3.5424&patchline=KeystoneFoundationLiveWin&namespace=keystone.self_update
+000001.157| ALWAYS| Previous Patch level 65 from 'C:/ProgramData/Riot Games/Metadata/Riot Client/Riot Client.level'
+000001.157| ALWAYS| Current Patch level 65
+000001.157| ALWAYS| currentLevel 65 prevLevel 65 normal
+000001.186|   OKAY| Loading patch database C:/ProgramData/Riot Games/Metadata/Riot Client/Riot Client.db
+000001.188|   OKAY| Patch database scanned in 0.0 secs with 130 files
+000001.190|   OKAY| Scanned filesystem in 0.0 secs with 130 existing files and 7 directories
+000001.191|   OKAY| Verification completed after 0.0 secs with 130 existing files (7 directories) and excluded 0 paths after 0.0 CPU-secs
+000001.191|   OKAY| Check completed in 0.0 secs
+000001.193|   OKAY| Verification completed successfully for install at C:/Riot Games/Riot Client
+000001.195| ALWAYS| Validated install at 'C:/Riot Games/Riot Client' at release '99F0FD940E858E43'; skipping update
+000001.196| ALWAYS| No XBGP registry key found, writing key.
+000001.196| ALWAYS| InstallRemotingServer: Starting agent
+000002.060| ALWAYS| SplashScreen: Splash screen now visible.
+000002.060| ALWAYS| NativeScreenManager: Window visibility changed from false to true.
+000002.961| ALWAYS| InstallRemotingServer: Connecting to https://127.0.0.1:53448
+000002.968| ALWAYS| InstallRemotingServer: Connection succeeded!
+000002.970| ALWAYS| InstallRemotingServer: Connection is valid!
+000002.997| ALWAYS| InstallRemotingServer: Agent launched and connection established
+000002.997| ALWAYS| InstallRemotingServer: Successfully elevated installer agent.
+000003.034| ALWAYS| No update required, launching Foundation.
+000003.036| ALWAYS| Detected success result; exiting launcher thread
+000003.036| ALWAYS| Finished waiting for launcher threads.
+000003.036| ALWAYS| UxLoop complete.
+000003.036| ALWAYS| InstallRemotingServer: InstallRemotingServer: stopping remoting server
+000003.037| ALWAYS| InstallRemotingServer: Stopping agent
+000003.241|   OKAY| Skipping TimeSampleEvent with phase: foundation_loaded, duration: 3256176
+000003.243|   OKAY| Wrote direct launch installs file at C:/ProgramData/Riot Games/RiotClientInstalls.json
+000003.243| ALWAYS| Launching foundation from C:/Riot Games/Riot Client/RiotClientFoundation.dll.

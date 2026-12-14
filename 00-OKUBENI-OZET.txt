@@ -1,0 +1,74 @@
+﻿VALORANT "OYUNDAN ATILMA" LOG PAKETI
+Toplandığı tarih: 14.12.2026
+Bilgisayar: C:\Users\emmgg
+
+------------------------------------------------------------
+KLASÖR İÇERİĞİ
+------------------------------------------------------------
+01-VALORANT-Oyun-Loglari
+   ShooterGame.log ve 10 adet yedek (backup) oturum logu + cef3 (arayüz) logları
+   8-11 Aralık 2026 tarihleri arasında 11 oyun oturumu
+   Ayrıca Config klasöründen GameUserSettings.ini / RiotUserSettings.ini kopyaları
+
+02-Riot-Client-Loglari
+   Riot Client, Launcher ve Agent logları (kurulum / kaldırma kayıtları)
+
+03-Sistem-Olaylari
+   Windows System günlüğünden vgc ve vgk (Vanguard) servis olayları (82 kayıt)
+
+
+------------------------------------------------------------
+KISA ÖZET / TEŞHİS
+------------------------------------------------------------
+1) OYUN ÇÖKMÜYOR:
+   - C:\Users\emmgg\AppData\Local\VALORANT\Saved\Crashes klasörü BOŞ, hiç crash dump yok.
+   - 11 oturumun tamamı "Log file closed" satırı ile düzgün kapanmış.
+   - Windows Olay Günlüğü'nde VALORANT-Win64-Shipping.exe için
+     Application Error / Hang kaydı yok.
+
+2) ASIL SEBEP: VANGUARD (anti-cheat) ARIZASI
+   Oyun loglarında atılma satırı:
+     LogShooterPlayerController: Warning: [Client] dön Disconnect Reason: PlatformFault. Context: VanguardFail
+     LogNet: Error: UEngine::BroadcastNetworkFailure: FailureType = ConnectionLost,
+             ErrorString = Your connection to the host has been lost.
+   Ayrıca 08.12 12:10 oturumunda Vanguard hiç başlamamış:
+     LogPlatformInitializerV2: Error: Failed to initialize: VanguardManager (error: VanguardInitFail)
+
+   Oturum bazında VanguardFail:
+     08.12 11:25-11:34  -> 2 kez
+     08.12 11:54-11:58  -> 2 kez
+     08.12 12:10-12:12  -> 1 kez (VanguardInitFail)
+     08.12 12:34-12:38  -> 2 kez
+     08.12 12:46-12:50  -> 2 kez
+     08.12 18:04-18:08  -> 2 kez
+     10.12 22:41-22:46  -> 2 kez
+     11.12 01:02-01:07  -> 2 kez
+     10.12 23:35-00:01  -> temiz (26 dk)
+     11.12 11:40-11:45  -> Host closed the connection (sunucu kapattı)
+   => Oturumların çoğu 2-5 dakika sürüyor; "sürekli atıyordu" şikayetiyle uyumlu.
+
+3) SİSTEM TARAFI DOĞRULAMA (03-Sistem-Olaylari)
+   vgc servisi 30.11 - 11.12 arasında sürekli çöküp yeniden başlamış:
+     7023 - "vgc hizmet şu hata ile sona erdi: Yanlış işlev."
+     7009 / 7011 - 30 saniye zaman aşımı
+     7031 - beklenmedik şekilde sona erdi (yeniden başlatma)
+     7043 - düzgün kapatılmadı
+   vgk çekirdek sürücüsü sürekli yüklenip kaldırılmış (FilterManager).
+
+4) ŞU ANKİ DURUM (14.12.2026)
+   - 11.12 12:06'da Vanguard kaldırılmaya çalışılmış ve YARIM KALMIŞ:
+       Launcher log: ERROR | The Vanguard uninstaller exited before
+       triggering self-uninstall; uninstall failed
+   - C:\Program Files\Riot Vanguard klasörü YOK, vgc/vgk servisleri YOK
+     => Vanguard tamamen silinmiş durumda.
+   - C:\Riot Games\VALORANT klasörü de YOK (oyun 11.12'de kaldırılmış).
+   - 14.12 16:13'te Riot Client --install-flow ile yeniden kurulum başlatılmış.
+
+------------------------------------------------------------
+ÖNERİ
+------------------------------------------------------------
+- VALORANT kurulumunu bitir, ardından Vanguard'ı yeniden kur/onar
+  (Riot Client > sağ üst menü > "Riot Vanguard'ı yeniden yükle").
+- Kurulumdan sonra bilgisayarı yeniden başlat (vgk sürücüsü boot'ta yüklenir).
+- Vanguard servisi çalışmıyorken oyuna girmeyin; aynı VanguardFail ile atılır.
+- Sorun sürerse Riot destek: https://support-valorant.riotgames.com
